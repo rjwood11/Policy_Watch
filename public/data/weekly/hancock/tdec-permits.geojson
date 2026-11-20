@@ -6,24 +6,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.36586899999998,
-          36.47195300000004
+          -83.16336299999995,
+          36.584831000000065
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS23.061",
-        "PERMITTEE_NAME": "Carl Ray Cope",
+        "PERMIT_NUMBER": "NRS23.235",
+        "PERMITTEE_NAME": "Tom Visser",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1683158400000,
+        "ISSUANCE_DATE": 1695600000000,
+        "EFFECTIVE_DATE": 1695600000000,
         "EXPIRATION_DATE": 1743984000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Hancock",
-        "SITE_LOCATION": "199 Cope Hollow Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.061",
-        "LATITUDE": 36.471953,
-        "LONGITUDE": -83.36586899999999,
+        "SITE_LOCATION": "6029 Vardy Blackwater Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.235",
+        "LATITUDE": 36.584831,
+        "LONGITUDE": -83.16336299999999,
         "permit_status": "Active"
       }
     },
@@ -32,25 +32,51 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.26999999999998,
-          36.51580000000007
+          -83.37383199999994,
+          36.53375500000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS22.230",
-        "PERMITTEE_NAME": "Paul Dallemagne ",
+        "PERMIT_NUMBER": "NRS23.212",
+        "PERMITTEE_NAME": "Jeff Walker",
         "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1692748800000,
+        "EFFECTIVE_DATE": 1692748800000,
+        "EXPIRATION_DATE": 1850515200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Hancock",
+        "SITE_LOCATION": "157 WALKER LANE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.212",
+        "LATITUDE": 36.533755,
+        "LONGITUDE": -83.373832,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.25878199999994,
+          36.512830000000065
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2506.003",
+        "PERMITTEE_NAME": "Hancock County",
+        "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1674000000000,
-        "EXPIRATION_DATE": 1743984000000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Hancock",
-        "SITE_LOCATION": "421 Mabe Hollow Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.230",
-        "LATITUDE": 36.5158,
-        "LONGITUDE": -83.27,
-        "permit_status": "Active"
+        "SITE_LOCATION": "Mill Dam Rd. at East Intersection with Back Valley Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.003",
+        "LATITUDE": 36.51283,
+        "LONGITUDE": -83.258782,
+        "permit_status": "Pending"
       }
     },
     {
@@ -58,76 +84,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.19444199999998,
-          36.54486000000003
+          -83.23545099999996,
+          36.53288300000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR26.033",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR053788",
+        "PERMITTEE_NAME": "Henry Wynn",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1772150400000,
-        "EFFECTIVE_DATE": 1772150400000,
-        "EXPIRATION_DATE": 1905033600000,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1753315200000,
+        "EFFECTIVE_DATE": 1753315200000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Hancock",
-        "SITE_LOCATION": "SR-33, Culvert Replacement, LM 13.6",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.033",
-        "LATITUDE": 36.54486,
-        "LONGITUDE": -83.194442,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.30529999999999,
-          36.48740000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2606.062",
-        "PERMITTEE_NAME": "Greg Skonie NRCS Designed Repair of Eroding Streambanks and shorelines",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1779926400000,
-        "EFFECTIVE_DATE": 1779926400000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Hancock",
-        "SITE_LOCATION": "485 Hen Johnson Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.062",
-        "LATITUDE": 36.4874,
-        "LONGITUDE": -83.3053,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.11890299999999,
-          36.55020200000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR26.059",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1774483200000,
-        "EFFECTIVE_DATE": 1774483200000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Hancock",
-        "SITE_LOCATION": "SR-33, Culvert Replacement, LM 18.9",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.059",
-        "LATITUDE": 36.550202,
-        "LONGITUDE": -83.118903,
+        "SITE_LOCATION": "1132 Campbell Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053788",
+        "LATITUDE": 36.532883,
+        "LONGITUDE": -83.235451,
         "permit_status": "Active"
       }
     },
@@ -154,32 +128,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056364",
         "LATITUDE": 36.511257,
         "LONGITUDE": -83.257603,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.23545099999996,
-          36.53288300000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053788",
-        "PERMITTEE_NAME": "Henry Wynn",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1753315200000,
-        "EFFECTIVE_DATE": 1753315200000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Hancock",
-        "SITE_LOCATION": "1132 Campbell Dr.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053788",
-        "LATITUDE": 36.532883,
-        "LONGITUDE": -83.235451,
         "permit_status": "Active"
       }
     },
@@ -240,32 +188,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.30259999999998,
-          36.501100000000065
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS20.285",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1606089600000,
-        "EXPIRATION_DATE": 1743897600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Hancock",
-        "SITE_LOCATION": "SR-33, LM 5.35",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.285",
-        "LATITUDE": 36.5011,
-        "LONGITUDE": -83.3026,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -83.15479999999997,
           36.547300000000064
         ]
@@ -292,24 +214,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.37383199999994,
-          36.53375500000004
+          -83.30259999999998,
+          36.501100000000065
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS23.212",
-        "PERMITTEE_NAME": "Jeff Walker",
+        "PERMIT_NUMBER": "NRS20.285",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1692748800000,
-        "EFFECTIVE_DATE": 1692748800000,
-        "EXPIRATION_DATE": 1850515200000,
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1606089600000,
+        "EXPIRATION_DATE": 1743897600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Hancock",
-        "SITE_LOCATION": "157 WALKER LANE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.212",
-        "LATITUDE": 36.533755,
-        "LONGITUDE": -83.373832,
+        "SITE_LOCATION": "SR-33, LM 5.35",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.285",
+        "LATITUDE": 36.5011,
+        "LONGITUDE": -83.3026,
         "permit_status": "Active"
       }
     },
@@ -344,58 +266,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.40556299999997,
-          36.59730700000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162206",
-        "PERMITTEE_NAME": "Hancock County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Hancock",
-        "SITE_LOCATION": "Atlanthus Hill Road south of VA/TN line. Tazwell, Hancock County",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162206",
-        "LATITUDE": 36.597307,
-        "LONGITUDE": -83.405563,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.16336299999995,
-          36.584831000000065
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.235",
-        "PERMITTEE_NAME": "Tom Visser",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1695600000000,
-        "EFFECTIVE_DATE": 1695600000000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Hancock",
-        "SITE_LOCATION": "6029 Vardy Blackwater Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.235",
-        "LATITUDE": 36.584831,
-        "LONGITUDE": -83.16336299999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -83.21939999999995,
           36.52810000000005
         ]
@@ -414,6 +284,58 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.200",
         "LATITUDE": 36.5281,
         "LONGITUDE": -83.21940000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.36586899999998,
+          36.47195300000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS23.061",
+        "PERMITTEE_NAME": "Carl Ray Cope",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1683158400000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Hancock",
+        "SITE_LOCATION": "199 Cope Hollow Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.061",
+        "LATITUDE": 36.471953,
+        "LONGITUDE": -83.36586899999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.26999999999998,
+          36.51580000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS22.230",
+        "PERMITTEE_NAME": "Paul Dallemagne ",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1674000000000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Hancock",
+        "SITE_LOCATION": "421 Mabe Hollow Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.230",
+        "LATITUDE": 36.5158,
+        "LONGITUDE": -83.27,
         "permit_status": "Active"
       }
     },
@@ -448,6 +370,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.40556299999997,
+          36.59730700000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162206",
+        "PERMITTEE_NAME": "Hancock County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Hancock",
+        "SITE_LOCATION": "Atlanthus Hill Road south of VA/TN line. Tazwell, Hancock County",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162206",
+        "LATITUDE": 36.597307,
+        "LONGITUDE": -83.405563,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.30529999999999,
+          36.48740000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2606.062",
+        "PERMITTEE_NAME": "Greg Skonie NRCS Designed Repair of Eroding Streambanks and shorelines",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1779926400000,
+        "EFFECTIVE_DATE": 1779926400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Hancock",
+        "SITE_LOCATION": "485 Hen Johnson Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.062",
+        "LATITUDE": 36.4874,
+        "LONGITUDE": -83.3053,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.11890299999999,
+          36.55020200000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR26.059",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1774483200000,
+        "EFFECTIVE_DATE": 1774483200000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Hancock",
+        "SITE_LOCATION": "SR-33, Culvert Replacement, LM 18.9",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.059",
+        "LATITUDE": 36.550202,
+        "LONGITUDE": -83.118903,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -83.17691799999994,
           36.467746000000034
         ]
@@ -474,24 +474,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.26515499999994,
-          36.505944000000056
+          -83.29376899999994,
+          36.56386200000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2606.071",
-        "PERMITTEE_NAME": "NRCS-Designed Repair of Eroding Streambanks and Shorelines",
+        "PERMIT_NUMBER": "NR2606.095",
+        "PERMITTEE_NAME": "Richard Fenton",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1779926400000,
-        "EFFECTIVE_DATE": 1779926400000,
+        "ISSUANCE_DATE": 1787184000000,
+        "EFFECTIVE_DATE": 1787184000000,
         "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Hancock",
-        "SITE_LOCATION": "Tazewell Hwy.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.071",
-        "LATITUDE": 36.505944,
-        "LONGITUDE": -83.265155,
+        "SITE_LOCATION": "4833 Mulberry Gap Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.095",
+        "LATITUDE": 36.563862,
+        "LONGITUDE": -83.293769,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.19444199999998,
+          36.54486000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR26.033",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1772150400000,
+        "EFFECTIVE_DATE": 1772150400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Hancock",
+        "SITE_LOCATION": "SR-33, Culvert Replacement, LM 13.6",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.033",
+        "LATITUDE": 36.54486,
+        "LONGITUDE": -83.194442,
         "permit_status": "Active"
       }
     },
@@ -526,25 +552,51 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.29376899999994,
-          36.56386200000003
+          -83.26032299999997,
+          36.51069700000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2606.095",
-        "PERMITTEE_NAME": "Richard Fenton",
+        "PERMIT_NUMBER": "NR2606.070",
+        "PERMITTEE_NAME": "Tony Seal Property NRCS Project",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1787184000000,
-        "EFFECTIVE_DATE": 1787184000000,
+        "ISSUANCE_DATE": 1779926400000,
+        "EFFECTIVE_DATE": 1779926400000,
         "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Hancock",
-        "SITE_LOCATION": "4833 Mulberry Gap Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.095",
-        "LATITUDE": 36.563862,
-        "LONGITUDE": -83.293769,
+        "SITE_LOCATION": "2251 Back Valley Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.070",
+        "LATITUDE": 36.510697,
+        "LONGITUDE": -83.260323,
         "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.21613399999995,
+          36.53425100000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162398",
+        "PERMITTEE_NAME": "Hancock County Health Department",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Hancock",
+        "SITE_LOCATION": "1506 Main Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162398",
+        "LATITUDE": 36.534251,
+        "LONGITUDE": -83.216134,
+        "permit_status": "Pending"
       }
     },
     {
@@ -656,39 +708,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.21613399999995,
-          36.53425100000004
+          -83.26515499999994,
+          36.505944000000056
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR162398",
-        "PERMITTEE_NAME": "Hancock County Health Department",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Hancock",
-        "SITE_LOCATION": "1506 Main Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162398",
-        "LATITUDE": 36.534251,
-        "LONGITUDE": -83.216134,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.26032299999997,
-          36.51069700000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2606.070",
-        "PERMITTEE_NAME": "Tony Seal Property NRCS Project",
+        "PERMIT_NUMBER": "NR2606.071",
+        "PERMITTEE_NAME": "NRCS-Designed Repair of Eroding Streambanks and Shorelines",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": 1779926400000,
@@ -696,37 +722,11 @@
         "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Hancock",
-        "SITE_LOCATION": "2251 Back Valley Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.070",
-        "LATITUDE": 36.510697,
-        "LONGITUDE": -83.260323,
+        "SITE_LOCATION": "Tazewell Hwy.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.071",
+        "LATITUDE": 36.505944,
+        "LONGITUDE": -83.265155,
         "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.25878199999994,
-          36.512830000000065
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2506.003",
-        "PERMITTEE_NAME": "Hancock County",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Hancock",
-        "SITE_LOCATION": "Mill Dam Rd. at East Intersection with Back Valley Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.003",
-        "LATITUDE": 36.51283,
-        "LONGITUDE": -83.258782,
-        "permit_status": "Pending"
       }
     }
   ]
