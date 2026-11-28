@@ -87,8 +87,8 @@
         "CWPName": "CITY OF PIPERTON WASTEWATER TREATMENT PLANT",
         "SourceID": "TN0080764",
         "RegistryID": "110064625909",
-        "FacLat": "35.062923",
-        "FacLong": "-89.587464",
+        "FacLat": "35.045524",
+        "FacLong": "-89.621613",
         "PermitName": "City of Piperton",
         "CWPStatus": "No Violation Identified",
         "CWPSNCStatus": null,
@@ -116,8 +116,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.587464,
-          35.062923
+          -89.621613,
+          35.045524
         ]
       }
     },
@@ -327,8 +327,8 @@
         "CWPName": "PILOT TRAVEL CENTERS, LLC DBA PILOT TRAVEL CENTERS 149",
         "SourceID": "TN0074799",
         "RegistryID": "110022290616",
-        "FacLat": "35.39037",
-        "FacLong": "-89.41159",
+        "FacLat": "35.38954",
+        "FacLong": "-89.40993",
         "PermitName": "Pilot Travel Centers LLC",
         "CWPStatus": "No Violation Identified",
         "CWPSNCStatus": null,
@@ -356,8 +356,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.41159,
-          35.39037
+          -89.40993,
+          35.38954
         ]
       }
     },
@@ -485,46 +485,6 @@
       "type": "Feature",
       "properties": {
         "CWPName": "THE TROXEL COMPANY",
-        "SourceID": "TN0000451",
-        "RegistryID": "110009789407",
-        "FacLat": "35.052958",
-        "FacLong": "-89.440706",
-        "PermitName": "The Troxel Company",
-        "CWPStatus": "No Violation Identified",
-        "CWPSNCStatus": null,
-        "CWPVioStatus": null,
-        "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "1",
-        "CWPViolStatus": "No",
-        "CWPQtrsWithSNC": "0",
-        "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "___V_________",
-        "ViolFlag": "1",
-        "CurrVioFlag": "0",
-        "CurrSvFlag": "0",
-        "EffExceeds": "1",
-        "VioLastYear": "0",
-        "echo_source_id": "TN0000451",
-        "echo_display_name": "THE TROXEL COMPANY",
-        "echo_violation_count": 1.0,
-        "echo_current_violation": false,
-        "echo_significant_violation": false,
-        "echo_latest_violation": "Violation 9 quarters ago",
-        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110009789407",
-        "echo_status_label": "Recent violation"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.440706,
-          35.052958
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "CWPName": "THE TROXEL COMPANY",
         "SourceID": "TNR050877",
         "RegistryID": "110070002453",
         "FacLat": "35.052326",
@@ -558,6 +518,46 @@
         "coordinates": [
           -89.44347,
           35.052326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "CWPName": "THE TROXEL COMPANY",
+        "SourceID": "TN0000451",
+        "RegistryID": "110009789407",
+        "FacLat": "35.052958",
+        "FacLong": "-89.440706",
+        "PermitName": "The Troxel Company",
+        "CWPStatus": "No Violation Identified",
+        "CWPSNCStatus": null,
+        "CWPVioStatus": null,
+        "CWPSNCStatusDate": "06/30/2026",
+        "CWPQtrsWithNC": "1",
+        "CWPViolStatus": "No",
+        "CWPQtrsWithSNC": "0",
+        "CWPSNCEventDesc": null,
+        "CWP13qtrsComplHistory": "___V_________",
+        "ViolFlag": "1",
+        "CurrVioFlag": "0",
+        "CurrSvFlag": "0",
+        "EffExceeds": "1",
+        "VioLastYear": "0",
+        "echo_source_id": "TN0000451",
+        "echo_display_name": "THE TROXEL COMPANY",
+        "echo_violation_count": 1.0,
+        "echo_current_violation": false,
+        "echo_significant_violation": false,
+        "echo_latest_violation": "Violation 9 quarters ago",
+        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110009789407",
+        "echo_status_label": "Recent violation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.440706,
+          35.052958
         ]
       }
     },

@@ -364,6 +364,46 @@
     {
       "type": "Feature",
       "properties": {
+        "CWPName": "ROGERS GROUP, INC.",
+        "SourceID": "TN0070717",
+        "RegistryID": "110071645558",
+        "FacLat": "35.649502",
+        "FacLong": "-84.153554",
+        "PermitName": "Rogers Group, Inc.",
+        "CWPStatus": "Violation Identified",
+        "CWPSNCStatus": null,
+        "CWPVioStatus": null,
+        "CWPSNCStatusDate": "06/30/2026",
+        "CWPQtrsWithNC": "1",
+        "CWPViolStatus": "Yes",
+        "CWPQtrsWithSNC": "0",
+        "CWPSNCEventDesc": null,
+        "CWP13qtrsComplHistory": "____________V",
+        "ViolFlag": "1",
+        "CurrVioFlag": "1",
+        "CurrSvFlag": "0",
+        "EffExceeds": "0",
+        "VioLastYear": "1",
+        "echo_source_id": "TN0070717",
+        "echo_display_name": "ROGERS GROUP, INC.",
+        "echo_violation_count": 1.0,
+        "echo_current_violation": true,
+        "echo_significant_violation": false,
+        "echo_latest_violation": "Violation Identified",
+        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110071645558",
+        "echo_status_label": "Current violation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.153554,
+          35.649502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "CWPName": "TENNESSEE VALLEY AUTHORITY FORT LOUDON HYDRO PLANT",
         "SourceID": "TN0027430",
         "RegistryID": "110028255965",
@@ -438,46 +478,6 @@
         "coordinates": [
           -84.34996,
           35.73156
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "CWPName": "TRI-COUNTY CRUSHED STONE, LLC",
-        "SourceID": "TN0070717",
-        "RegistryID": "110071645558",
-        "FacLat": "35.649502",
-        "FacLong": "-84.153554",
-        "PermitName": "Tri-County Crushed Stone, LLC",
-        "CWPStatus": "Violation Identified",
-        "CWPSNCStatus": null,
-        "CWPVioStatus": null,
-        "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "1",
-        "CWPViolStatus": "Yes",
-        "CWPQtrsWithSNC": "0",
-        "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "____________V",
-        "ViolFlag": "1",
-        "CurrVioFlag": "1",
-        "CurrSvFlag": "0",
-        "EffExceeds": "0",
-        "VioLastYear": "1",
-        "echo_source_id": "TN0070717",
-        "echo_display_name": "TRI-COUNTY CRUSHED STONE, LLC",
-        "echo_violation_count": 1.0,
-        "echo_current_violation": true,
-        "echo_significant_violation": false,
-        "echo_latest_violation": "Violation Identified",
-        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110071645558",
-        "echo_status_label": "Current violation"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.153554,
-          35.649502
         ]
       }
     },

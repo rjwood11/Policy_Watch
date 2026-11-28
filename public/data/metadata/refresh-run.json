@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-11-21",
+  "checkedAt": "2026-11-28",
   "failures": [
-    "Solid waste landfill permit locations: TDEC returned HTTP 403 Forbidden for https://tdeconline.tn.gov/arcgis/rest/services/SWM_Permits/MapServer/0. No source data was received. Keep the previous complete permit cache and its successful-refresh date. Unattended GitHub updates require TDEC to allow this runner or provide an approved endpoint with the same complete permit coverage. See docs/tdec-feed-access.md.",
+    "county GIS inputs: '/vsizip//home/runner/work/Policy_Watch/Policy_Watch/data/raw/congress-districts-f_565o_j/districts.zip' does not exist in the file system, and is not recognized as a supported dataset name.",
     "Decentralized wastewater permit details: TDEC returned HTTP 403 Forbidden for https://tdeconline.tn.gov/arcgis/rest/services/DWR_Public/MapServer/1/query. No source data was received. Keep the previous complete permit cache and its successful-refresh date. Unattended GitHub updates require TDEC to allow this runner or provide an approved endpoint with the same complete permit coverage. See docs/tdec-feed-access.md."
   ]
 }
