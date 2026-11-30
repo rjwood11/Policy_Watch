@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { GlossaryText } from "@/components/GlossaryText";
+import { CountySearch } from "@/components/CountySearch";
 import { assetPath } from "@/lib/assetPath";
 import type { CountyIndexRecord, CountyRecord } from "@/lib/data";
 
@@ -178,7 +179,7 @@ function ActiveCountyPanel({
   if (!county) {
     return (
       <div className="mt-2 rounded-md border border-ink/10 bg-white/90 px-4 py-3 text-sm">
-        <p className="font-semibold text-ink">Hover or search for a county</p>
+        <p className="font-semibold text-ink">Tap a county or search above</p>
         <p className="mt-1 text-xs leading-5 text-ink/60">
           The selected county&apos;s HUC6 basin and local map context will appear here.
         </p>
@@ -233,7 +234,6 @@ export function TennesseeMap({
   const [huc6Layer, setHuc6Layer] = useState<GeoJsonCollection | null>(null);
   const [hoveredCounty, setHoveredCounty] = useState<string | null>(null);
   const [selectedCounty, setSelectedCounty] = useState<string | null>(null);
-  const [searchTerm, setSearchTerm] = useState("");
 
   useEffect(() => {
     let cancelled = false;
@@ -261,14 +261,6 @@ export function TennesseeMap({
     () => Object.fromEntries(countyDetails.map((county) => [county.name, county])),
     [countyDetails]
   );
-  const allCountyNames = useMemo(() => counties.map((county) => county.name).sort(), [counties]);
-  const searchResults = useMemo(() => {
-    const query = searchTerm.trim().toLowerCase();
-    if (!query) {
-      return [];
-    }
-    return allCountyNames.filter((name) => name.toLowerCase().includes(query)).slice(0, 8);
-  }, [allCountyNames, searchTerm]);
 
   const activeCountyName = hoveredCounty ?? selectedCounty;
   const activeCountyDetail = activeCountyName ? countyDetailLookup[activeCountyName] : undefined;
@@ -295,6 +287,9 @@ export function TennesseeMap({
           <p className="text-xs font-semibold uppercase tracking-normal text-river">Statewide map</p>
           <h2 className="mt-1 text-2xl font-semibold">Select a County to Explore Local Issues</h2>
         </div>
+      </div>
+      <div className="border-b border-ink/10 bg-white/80 p-4 sm:p-5">
+        <CountySearch counties={counties} />
       </div>
       <div className="grid gap-4 p-4 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <div className="relative rounded-lg border border-ink/15 bg-[#dbe7de] p-2">
@@ -359,44 +354,7 @@ export function TennesseeMap({
             <Link href="/glossary#huc6" className="mt-2 inline-block text-xs">What do these acronyms mean?</Link>
           </div>
 
-          <div className="rounded-lg border border-ink/10 bg-white p-4">
-            <p className="text-xs font-semibold uppercase tracking-normal text-river">County search</p>
-            <input
-              type="search"
-              value={searchTerm}
-              onChange={(event) => setSearchTerm(event.target.value)}
-              placeholder="Search Tennessee counties"
-              className="mt-4 w-full rounded-md border border-ink/15 bg-sand px-4 py-3 text-sm text-ink outline-none ring-0"
-            />
-            {searchResults.length > 0 ? (
-              <ul className="mt-3 space-y-2 text-sm">
-                {searchResults.map((name) => {
-                  const county = countyLookup[name];
-                  return (
-                    <li key={name}>
-                      <button
-                        type="button"
-                        className="w-full rounded-md border border-ink/10 bg-white px-4 py-3 text-left text-ink transition hover:border-gold/45"
-                        onClick={() => {
-                          setSelectedCounty(name);
-                          setHoveredCounty(null);
-                          setSearchTerm(name);
-                          if (county) {
-                            router.push(`/counties/${county.slug}`);
-                          }
-                        }}
-                      >
-                        <span className="block font-medium">{name} County</span>
-                        <span className="block text-xs text-ink/60">
-                          {county?.isFeatured ? "Featured county page" : "County summary page"}
-                        </span>
-                      </button>
-                    </li>
-                  );
-                })}
-              </ul>
-            ) : null}
-          </div>
+
 
           <div className="rounded-lg border border-ink/10 bg-white p-4">
             <p className="text-xs font-semibold uppercase tracking-normal text-river">Legend</p>

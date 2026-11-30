@@ -58,8 +58,8 @@ export default function HomePage() {
 
   return (
     <div className="shell space-y-6 py-6">
-      <section className="card border-river/30 bg-white p-7 md:p-9">
-        <h1 className="max-w-none whitespace-nowrap text-xs font-bold leading-tight tracking-normal text-black min-[380px]:text-sm sm:text-2xl md:text-3xl lg:text-4xl">
+      <section className="card border-river/30 bg-white p-4 sm:p-7 md:p-9">
+        <h1 className="max-w-none text-xl font-bold leading-tight tracking-normal text-black sm:text-2xl md:text-3xl lg:text-4xl">
           Harpeth Conservancy&apos;s Water Policy Watch
         </h1>
         <p className="mt-2 text-xs text-ink/60">

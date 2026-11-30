@@ -2,6 +2,7 @@
 
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
+import { MobileDisclosure } from "@/components/MobileDisclosure";
 import { GlossaryText } from "@/components/GlossaryText";
 import maplibregl, {
   type GeoJSONSource,
@@ -2726,17 +2727,111 @@ function CountyDetailMapView({
 
   return (
     <section id="county-map" className="card scroll-mt-6 overflow-hidden">
-      <div className="border-b border-ink/10 p-6">
+      <div className="border-b border-ink/10 p-4 sm:p-6">
         <p className="text-xs uppercase tracking-normal text-river">County map</p>
         <h2 className="mt-2 text-2xl font-semibold">{map.name} County interactive map</h2>
-        <p className="mt-3 max-w-3xl text-sm leading-6 text-ink/75">
+        <p className="mt-2 text-sm leading-6 text-ink/75 lg:hidden">Explore water, permits, and policy layers. Open Layers to choose what appears on the map.</p>
+        <p className="mt-3 hidden max-w-3xl text-sm leading-6 text-ink/75 lg:block">
           <GlossaryText text="Address search, EPA assessment status, legislative districts, protected areas, drinking water utility areas, decentralized wastewater systems, landfill locations, TDEC permit records, EPA ECHO compliance signals, and HUC8 watershed areas are now layered on an interactive map." />
         </p>
         <Link href="/glossary" className="mt-2 inline-block text-sm">Acronyms and map terms explained</Link>
       </div>
 
-      <div className="grid gap-6 p-6 lg:grid-cols-[1.45fr_0.75fr]">
-        <div className="space-y-4">
+      <div className="grid min-w-0 gap-4 p-3 sm:p-6 lg:gap-6 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.75fr)]">
+        <aside className="contents lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:block lg:space-y-4">
+
+          <div className="order-1 rounded-lg border border-ink/10 bg-white/90 px-4 py-2 lg:p-5">
+            <MobileDisclosure title={`Layers · ${Object.values(visibleLayers).filter(Boolean).length} selected`}>
+              <p className="hidden text-xs uppercase tracking-normal text-river lg:block">Layers</p>
+              <div className="mt-4 space-y-2">
+                <LayerToggle
+                  checked={visibleLayers.impaired}
+                  label="EPA impaired status"
+                  onChange={(checked) => setVisibleLayers((current) => ({ ...current, impaired: checked }))}
+                />
+                <LayerToggle
+                  checked={visibleLayers.districts}
+                  label="Legislative districts"
+                  onChange={(checked) => setVisibleLayers((current) => ({ ...current, districts: checked }))}
+                />
+                <LayerToggle
+                  checked={visibleLayers.utilities}
+                  label="Drinking water utilities"
+                  onChange={(checked) => setVisibleLayers((current) => ({ ...current, utilities: checked }))}
+                />
+                <LayerToggle
+                  checked={visibleLayers.protected}
+                  label="Protected areas"
+                  onChange={(checked) => setVisibleLayers((current) => ({ ...current, protected: checked }))}
+                />
+                <LayerToggle
+                  checked={visibleLayers.landfills}
+                  label="Landfills"
+                  onChange={(checked) => setVisibleLayers((current) => ({ ...current, landfills: checked }))}
+                />
+                <LayerToggle
+                  checked={visibleLayers.wastewater}
+                  label="Decentralized wastewater"
+                  onChange={(checked) => setVisibleLayers((current) => ({ ...current, wastewater: checked }))}
+                />
+                {(map.superfundSites?.features.length ?? 0) > 0 ? (
+                  <LayerToggle
+                    checked={visibleLayers.superfund}
+                    label="Superfund sites"
+                    onChange={(checked) => setVisibleLayers((current) => ({ ...current, superfund: checked }))}
+                  />
+                ) : null}
+                <LayerToggle
+                  checked={visibleLayers.permits}
+                  label="TDEC permits"
+                  onChange={(checked) => setVisibleLayers((current) => ({ ...current, permits: checked }))}
+                />
+                <LayerToggle
+                  checked={visibleLayers.echo}
+                  label="ECHO violations"
+                  descriptionId={visibleLayers.echo ? "echo-layer-explanation" : undefined}
+                  onChange={(checked) => setVisibleLayers((current) => ({ ...current, echo: checked }))}
+                />
+                {visibleLayers.echo ? (
+                  <div className="rounded-md border border-ink/10 bg-sand/60 p-3 text-xs leading-5 text-ink/75" id="echo-layer-explanation">
+                    <p className="font-semibold text-ink">What do ECHO violations mean?</p>
+                    <p className="mt-2">
+                      <GlossaryText text="ECHO (Enforcement and Compliance History Online) is EPA's compliance database. These markers show Clean Water Act discharge permits with recent noncompliance. Flags can reflect pollutant-limit exceedances, missed monitoring reports, or other permit requirements." />
+                    </p>
+                    <p className="mt-2">
+                      Counts represent quarters with noncompliance over roughly three years, rather
+                      than individual incidents. Current and past violations differ; a marker alone
+                      does not establish current river conditions. Open a marker&apos;s detailed report
+                      for the reported issues and dates.
+                    </p>
+                    <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1">
+                      <a href="https://echo.epa.gov/help/facility-search/water-search-results-help" target="_blank" rel="noreferrer">EPA explanation</a>
+                      <Link href="/glossary#echo">Acronym glossary</Link>
+                    </div>
+                  </div>
+                ) : null}
+                <LayerToggle
+                  checked={visibleLayers.watershed}
+                  label="Watershed area"
+                  onChange={(checked) => setVisibleLayers((current) => ({ ...current, watershed: checked }))}
+                />
+                <LayerToggle
+                  checked={visibleLayers.landuse}
+                  label="Land use / land cover"
+                  onChange={(checked) => setVisibleLayers((current) => ({ ...current, landuse: checked }))}
+                />
+                {visibleLayers.landuse && landUseStatus ? (
+                  <p className="text-xs leading-5 text-ink/65" role="status">{landUseStatus}</p>
+                ) : null}
+              </div>
+            </MobileDisclosure>
+          </div>
+
+          <div className="order-3">
+            <CountyMapLegend groups={legendGroups.filter((group) => visibleLayers[group.key])} />
+          </div>
+        </aside>
+        <div className="order-2 min-w-0 space-y-4 lg:col-start-1 lg:row-start-1">
           <form onSubmit={handleAddressSearch} className="rounded-lg border border-ink/10 bg-white/90 p-5">
             <label htmlFor={`address-search-${map.slug}`} className="text-xs uppercase tracking-normal text-river">
               Address search
@@ -2781,158 +2876,68 @@ function CountyDetailMapView({
             <div ref={containerRef} className="h-[560px] min-h-[420px] w-full" />
           </div>
 
-          <div className="grid gap-4 md:grid-cols-2">
-            <div className="rounded-lg border border-ink/10 bg-white/90 p-5">
-              <p className="text-xs uppercase tracking-normal text-river">ECHO permit violations</p>
-              {echoViolationRecords.length > 0 ? (
-                <>
-                  <div className="mt-4 max-h-72 space-y-2 overflow-auto pr-1">
-                    {echoViolationRecords.slice(0, 8).map((feature, index) => {
-                      const properties = feature.properties;
-                      const permitId = propertyText(properties, "echo_source_id") || propertyText(properties, "SourceID");
-                      const count = propertyNumber(properties, "echo_violation_count");
+        </div>
+        <div className="order-4 grid min-w-0 gap-4 md:grid-cols-2 lg:col-start-1 lg:row-start-2">
+          <div className="rounded-lg border border-ink/10 bg-white/90 p-5">
+            <p className="text-xs uppercase tracking-normal text-river">ECHO permit violations</p>
+            {echoViolationRecords.length > 0 ? (
+              <>
+                <div className="mt-4 max-h-72 space-y-2 overflow-auto pr-1">
+                  {echoViolationRecords.slice(0, 8).map((feature, index) => {
+                    const properties = feature.properties;
+                    const permitId = propertyText(properties, "echo_source_id") || propertyText(properties, "SourceID");
+                    const count = propertyNumber(properties, "echo_violation_count");
 
-                      return (
-                        <button
-                          type="button"
-                          key={`${permitId}-${propertyText(properties, "RegistryID")}-${index}`}
-                          onClick={() => zoomToEchoFeature(feature)}
-                          className="w-full rounded-lg border border-ink/10 bg-sand px-3 py-2 text-left text-sm text-ink transition hover:border-gold/45"
-                        >
-                          <span className="block truncate font-medium">
-                            {permitId || propertyText(properties, "echo_display_name")}
-                          </span>
-                          <span className="mt-1 block text-xs leading-5 text-ink/65">
-                            {count} noncompliance quarter{count === 1 ? "" : "s"} - <GlossaryText text={propertyText(properties, "echo_latest_violation")} />
-                          </span>
-                        </button>
-                      );
-                    })}
-                  </div>
-                  {echoViolationRecords.length > 8 ? (
-                    <p className="mt-3 text-xs leading-5 text-ink/60">
-                      Showing 8 of {echoViolationRecords.length.toLocaleString()} ECHO records. Use the map markers for
-                      the full county layer.
-                    </p>
-                  ) : null}
-                </>
-              ) : (
-                <p className="mt-4 text-sm leading-6 text-ink/65">
-                  No current or recent ECHO CWA permit violations are listed for this county.
-                </p>
-              )}
-            </div>
+                    return (
+                      <button
+                        type="button"
+                        key={`${permitId}-${propertyText(properties, "RegistryID")}-${index}`}
+                        onClick={() => zoomToEchoFeature(feature)}
+                        className="w-full rounded-lg border border-ink/10 bg-sand px-3 py-2 text-left text-sm text-ink transition hover:border-gold/45"
+                      >
+                        <span className="block truncate font-medium">
+                          {permitId || propertyText(properties, "echo_display_name")}
+                        </span>
+                        <span className="mt-1 block text-xs leading-5 text-ink/65">
+                          {count} noncompliance quarter{count === 1 ? "" : "s"} - <GlossaryText text={propertyText(properties, "echo_latest_violation")} />
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+                {echoViolationRecords.length > 8 ? (
+                  <p className="mt-3 text-xs leading-5 text-ink/60">
+                    Showing 8 of {echoViolationRecords.length.toLocaleString()} ECHO records. Use the map markers for
+                    the full county layer.
+                  </p>
+                ) : null}
+              </>
+            ) : (
+              <p className="mt-4 text-sm leading-6 text-ink/65">
+                No current or recent ECHO CWA permit violations are listed for this county.
+              </p>
+            )}
+          </div>
 
-            <div className="rounded-lg border border-ink/10 bg-white/90 p-5 text-sm leading-6 text-ink/70">
-              <p className="text-xs uppercase tracking-normal text-river">Map inclusions</p>
-              <p className="mt-4">{epaStatusLabel}</p>
-              <p className="mt-2">{utilityStatusLabel}</p>
-              <p className="mt-2">{protectedAreaStatusLabel}</p>
-              <p className="mt-2">{landfillStatusLabel}</p>
-              <p className="mt-2">
-                {wastewaterFeatures.length} decentralized wastewater survey permit locations in {map.name} County
-                {map.decentralizedWastewaterUpdatedAt ? `; retrieved ${map.decentralizedWastewaterUpdatedAt}` : ""}.
-                {wastewaterFeatures.length === 0 ? " No systems are listed here in this TDEC survey; other systems may exist." : " Click a purple point for the SOP number, system name, and listed permittee."}
-              </p>
-              <p className="mt-2">
-                {map.superfundSites?.features.length ?? 0} EPA Superfund sites associated with {map.name} County
-                {map.superfundUpdatedAt ? `; retrieved ${map.superfundUpdatedAt}` : ""}.
-              </p>
-              <p className="mt-2">{permitStatusLabel}</p>
-              <p className="mt-2">{echoStatusLabel}</p>
-            </div>
+          <div className="rounded-lg border border-ink/10 bg-white/90 p-5 text-sm leading-6 text-ink/70">
+            <p className="text-xs uppercase tracking-normal text-river">Map inclusions</p>
+            <p className="mt-4">{epaStatusLabel}</p>
+            <p className="mt-2">{utilityStatusLabel}</p>
+            <p className="mt-2">{protectedAreaStatusLabel}</p>
+            <p className="mt-2">{landfillStatusLabel}</p>
+            <p className="mt-2">
+              {wastewaterFeatures.length} decentralized wastewater survey permit locations in {map.name} County
+              {map.decentralizedWastewaterUpdatedAt ? `; retrieved ${map.decentralizedWastewaterUpdatedAt}` : ""}.
+              {wastewaterFeatures.length === 0 ? " No systems are listed here in this TDEC survey; other systems may exist." : " Click a purple point for the SOP number, system name, and listed permittee."}
+            </p>
+            <p className="mt-2">
+              {map.superfundSites?.features.length ?? 0} EPA Superfund sites associated with {map.name} County
+              {map.superfundUpdatedAt ? `; retrieved ${map.superfundUpdatedAt}` : ""}.
+            </p>
+            <p className="mt-2">{permitStatusLabel}</p>
+            <p className="mt-2">{echoStatusLabel}</p>
           </div>
         </div>
-
-        <aside className="space-y-4">
-
-          <div className="rounded-lg border border-ink/10 bg-white/90 p-5">
-            <p className="text-xs uppercase tracking-normal text-river">Layers</p>
-            <div className="mt-4 space-y-2">
-              <LayerToggle
-                checked={visibleLayers.impaired}
-                label="EPA impaired status"
-                onChange={(checked) => setVisibleLayers((current) => ({ ...current, impaired: checked }))}
-              />
-              <LayerToggle
-                checked={visibleLayers.districts}
-                label="Legislative districts"
-                onChange={(checked) => setVisibleLayers((current) => ({ ...current, districts: checked }))}
-              />
-              <LayerToggle
-                checked={visibleLayers.utilities}
-                label="Drinking water utilities"
-                onChange={(checked) => setVisibleLayers((current) => ({ ...current, utilities: checked }))}
-              />
-              <LayerToggle
-                checked={visibleLayers.protected}
-                label="Protected areas"
-                onChange={(checked) => setVisibleLayers((current) => ({ ...current, protected: checked }))}
-              />
-              <LayerToggle
-                checked={visibleLayers.landfills}
-                label="Landfills"
-                onChange={(checked) => setVisibleLayers((current) => ({ ...current, landfills: checked }))}
-              />
-              <LayerToggle
-                checked={visibleLayers.wastewater}
-                label="Decentralized wastewater"
-                onChange={(checked) => setVisibleLayers((current) => ({ ...current, wastewater: checked }))}
-              />
-              {(map.superfundSites?.features.length ?? 0) > 0 ? (
-                <LayerToggle
-                  checked={visibleLayers.superfund}
-                  label="Superfund sites"
-                  onChange={(checked) => setVisibleLayers((current) => ({ ...current, superfund: checked }))}
-                />
-              ) : null}
-              <LayerToggle
-                checked={visibleLayers.permits}
-                label="TDEC permits"
-                onChange={(checked) => setVisibleLayers((current) => ({ ...current, permits: checked }))}
-              />
-              <LayerToggle
-                checked={visibleLayers.echo}
-                label="ECHO violations"
-                descriptionId={visibleLayers.echo ? "echo-layer-explanation" : undefined}
-                onChange={(checked) => setVisibleLayers((current) => ({ ...current, echo: checked }))}
-              />
-              {visibleLayers.echo ? (
-                <div className="rounded-md border border-ink/10 bg-sand/60 p-3 text-xs leading-5 text-ink/75" id="echo-layer-explanation">
-                  <p className="font-semibold text-ink">What do ECHO violations mean?</p>
-                  <p className="mt-2">
-                    <GlossaryText text="ECHO (Enforcement and Compliance History Online) is EPA's compliance database. These markers show Clean Water Act discharge permits with recent noncompliance. Flags can reflect pollutant-limit exceedances, missed monitoring reports, or other permit requirements." />
-                  </p>
-                  <p className="mt-2">
-                    Counts represent quarters with noncompliance over roughly three years, rather
-                    than individual incidents. Current and past violations differ; a marker alone
-                    does not establish current river conditions. Open a marker&apos;s detailed report
-                    for the reported issues and dates.
-                  </p>
-                  <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1">
-                    <a href="https://echo.epa.gov/help/facility-search/water-search-results-help" target="_blank" rel="noreferrer">EPA explanation</a>
-                    <Link href="/glossary#echo">Acronym glossary</Link>
-                  </div>
-                </div>
-              ) : null}
-              <LayerToggle
-                checked={visibleLayers.watershed}
-                label="Watershed area"
-                onChange={(checked) => setVisibleLayers((current) => ({ ...current, watershed: checked }))}
-              />
-              <LayerToggle
-                checked={visibleLayers.landuse}
-                label="Land use / land cover"
-                onChange={(checked) => setVisibleLayers((current) => ({ ...current, landuse: checked }))}
-              />
-              {visibleLayers.landuse && landUseStatus ? (
-                <p className="text-xs leading-5 text-ink/65" role="status">{landUseStatus}</p>
-              ) : null}
-            </div>
-          </div>
-
-          <CountyMapLegend groups={legendGroups.filter((group) => visibleLayers[group.key])} />
-        </aside>
       </div>
     </section>
   );

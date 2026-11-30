@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CountyDetailMap } from "@/components/CountyDetailMap";
 import { GlossaryText } from "@/components/GlossaryText";
+import { MobileDisclosure } from "@/components/MobileDisclosure";
 import type { CountyRecord, StateRank } from "@/lib/data";
 import { getCounty, getCountyIndex, getDataSources } from "@/lib/data";
 import { getCountyIntroduction } from "@/lib/countyIntroductions";
@@ -238,39 +239,41 @@ function DistrictSummaryList({
 
 function CountyContextTile({ county }: { county: CountyRecord }) {
   return (
-    <article className="card p-6">
-      <p className="text-xs uppercase tracking-normal text-river">County context</p>
-      <dl className="mt-4 space-y-3 text-sm">
-        <div className="border-b border-ink/10 pb-3">
-          <dt className="font-medium text-ink"><GlossaryText text="HUC8 watersheds" /></dt>
-          <dd className="mt-1 text-ink/70">{county.watersheds.join(", ")}</dd>
-        </div>
-        <div className="border-b border-ink/10 pb-3">
-          <dt className="font-medium text-ink">Legislative districts</dt>
-          <dd className="mt-1 text-ink/70">
-            <DistrictSummaryList
-              districts={county.legislativeDistricts}
-              formatter={stateLegislatorDisplay}
-              collapsedNoun="state legislative districts"
-              expandedLabel="legislators"
-            />
-          </dd>
-        </div>
-        <div>
-          <dt className="font-medium text-ink">Congressional districts · 2026 plan</dt>
-          <dd className="mt-1 text-ink/70">
-            <DistrictSummaryList
-              districts={county.congressionalDistricts}
-              formatter={congressionalRepresentativeDisplay}
-              collapsedNoun="congressional districts"
-              expandedLabel="representatives"
-            />
-          </dd>
-        </div>
-      </dl>
-      <p className="mt-4 text-xs leading-5 text-ink/70">{LEGISLATOR_ROSTER_NOTE}</p>
-      <p className="mt-2 text-xs text-ink/60">Officials reviewed {LEGISLATOR_REVIEWED_AT}</p>
-      <p className="mt-4 text-xs uppercase tracking-normal text-river">Last rebuilt {county.buildDate}</p>
+    <article className="card p-4 lg:p-6">
+      <MobileDisclosure title="Watersheds & elected officials">
+        <p className="hidden text-xs uppercase tracking-normal text-river lg:block">County context</p>
+        <dl className="mt-4 space-y-3 text-sm">
+          <div className="border-b border-ink/10 pb-3">
+            <dt className="font-medium text-ink"><GlossaryText text="HUC8 watersheds" /></dt>
+            <dd className="mt-1 text-ink/70">{county.watersheds.join(", ")}</dd>
+          </div>
+          <div className="border-b border-ink/10 pb-3">
+            <dt className="font-medium text-ink">Legislative districts</dt>
+            <dd className="mt-1 text-ink/70">
+              <DistrictSummaryList
+                districts={county.legislativeDistricts}
+                formatter={stateLegislatorDisplay}
+                collapsedNoun="state legislative districts"
+                expandedLabel="legislators"
+              />
+            </dd>
+          </div>
+          <div>
+            <dt className="font-medium text-ink">Congressional districts · 2026 plan</dt>
+            <dd className="mt-1 text-ink/70">
+              <DistrictSummaryList
+                districts={county.congressionalDistricts}
+                formatter={congressionalRepresentativeDisplay}
+                collapsedNoun="congressional districts"
+                expandedLabel="representatives"
+              />
+            </dd>
+          </div>
+        </dl>
+        <p className="mt-4 text-xs leading-5 text-ink/70">{LEGISLATOR_ROSTER_NOTE}</p>
+        <p className="mt-2 text-xs text-ink/60">Officials reviewed {LEGISLATOR_REVIEWED_AT}</p>
+        <p className="mt-4 text-xs uppercase tracking-normal text-river">Last rebuilt {county.buildDate}</p>
+      </MobileDisclosure>
     </article>
   );
 }
@@ -285,12 +288,12 @@ function SectionJumpNav() {
   ];
 
   return (
-    <nav className="card flex flex-wrap gap-2 p-3" aria-label="County page sections">
+    <nav className="card flex gap-2 overflow-x-auto p-2 lg:flex-wrap lg:p-3" aria-label="County page sections">
       {sections.map((section) => (
         <Link
           key={section.href}
           href={section.href}
-          className="rounded-md border border-ink/10 bg-sand px-4 py-2 text-sm font-medium text-ink no-underline transition hover:border-gold/45 hover:bg-white"
+          className="flex min-h-11 shrink-0 items-center rounded-md border border-ink/10 bg-sand px-3 py-2 text-sm font-medium text-ink no-underline transition hover:border-gold/45 hover:bg-white"
         >
           {section.label}
         </Link>
@@ -394,25 +397,31 @@ export default async function CountyPage({
   const scenicIndicator = findIndicator(county, "scenic-river-miles");
 
   return (
-    <div className="shell space-y-8 py-10">
+    <div className="shell space-y-4 py-4 lg:space-y-8 lg:py-10">
       <div className="flex flex-wrap items-center gap-2 text-sm text-ink/70">
         <Link href="/">Home</Link>
         <span>/</span>
         <span>{county.name}</span>
       </div>
 
-      <section className="grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
-        <div className="card border-river/30 bg-white p-7 text-black md:p-9">
-          <h1 className="text-5xl font-bold leading-tight tracking-normal text-black sm:text-6xl lg:text-7xl">
+      <section className="grid gap-3 lg:gap-6 lg:grid-cols-[1.15fr_0.85fr]">
+        <div className="card border-river/30 bg-white p-4 text-black sm:p-7 md:p-9">
+          <h1 className="text-3xl font-bold leading-tight tracking-normal text-black sm:text-5xl lg:text-7xl">
             {county.name} County
           </h1>
-          <p className="mt-4 text-xl font-semibold text-river">
+          <p className="mt-2 text-sm font-semibold text-river lg:mt-4 lg:text-xl">
             {countyRegionSubtitle(county)}
           </p>
-          <p className="mt-5 max-w-3xl text-sm leading-7 text-ink/75">{introduction.summary}</p>
-          <p className="mt-2 text-xs text-ink/60">
-            County background: <a href={introduction.sourceUrl} target="_blank" rel="noreferrer">Wikipedia</a>
-          </p>
+          <dl className="mt-3 grid grid-cols-2 gap-3 border-t border-ink/10 pt-3 text-xs lg:hidden">
+            <div><dt className="text-ink/65">Impaired river miles</dt><dd className="mt-1 text-base font-semibold text-ink">{county.streamMiles.impaired.toFixed(1)} mi</dd></div>
+            <div><dt className="text-ink/65">Active water permits</dt><dd className="mt-1 text-base font-semibold text-ink">{county.permittingSummary.activePermits.toLocaleString()}</dd></div>
+          </dl>
+          <MobileDisclosure title={`About ${county.name} County`}>
+            <p className="mt-3 max-w-3xl text-sm leading-7 text-ink/75 lg:mt-5">{introduction.summary}</p>
+            <p className="mt-2 text-xs text-ink/60">
+              County background: <a href={introduction.sourceUrl} target="_blank" rel="noreferrer">Wikipedia</a>
+            </p>
+          </MobileDisclosure>
         </div>
         <CountyContextTile county={county} />
       </section>
