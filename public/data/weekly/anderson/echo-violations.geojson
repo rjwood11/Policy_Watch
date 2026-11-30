@@ -205,46 +205,6 @@
       "type": "Feature",
       "properties": {
         "CWPName": "EAGLE BEND MANUFACTURING INC.",
-        "SourceID": "TN0064564",
-        "RegistryID": "110000578321",
-        "FacLat": "36.0901",
-        "FacLong": "-84.11894",
-        "PermitName": "Eagle Bend Mfg. Inc.",
-        "CWPStatus": "No Violation Identified",
-        "CWPSNCStatus": null,
-        "CWPVioStatus": null,
-        "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "1",
-        "CWPViolStatus": "No",
-        "CWPQtrsWithSNC": "0",
-        "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "___V_________",
-        "ViolFlag": "1",
-        "CurrVioFlag": "0",
-        "CurrSvFlag": "0",
-        "EffExceeds": "1",
-        "VioLastYear": "0",
-        "echo_source_id": "TN0064564",
-        "echo_display_name": "EAGLE BEND MANUFACTURING INC.",
-        "echo_violation_count": 1.0,
-        "echo_current_violation": false,
-        "echo_significant_violation": false,
-        "echo_latest_violation": "Violation 9 quarters ago",
-        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110000578321",
-        "echo_status_label": "Recent violation"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.11894,
-          36.0901
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "CWPName": "EAGLE BEND MANUFACTURING INC.",
         "SourceID": "TNR050016",
         "RegistryID": "110000578321",
         "FacLat": "36.0901",
@@ -272,6 +232,46 @@
         "echo_latest_violation": "SNC DMR Non-Receipt Violation (06/30/2026)",
         "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110000578321",
         "echo_status_label": "Current violation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.11894,
+          36.0901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "CWPName": "EAGLE BEND MANUFACTURING INC.",
+        "SourceID": "TN0064564",
+        "RegistryID": "110000578321",
+        "FacLat": "36.0901",
+        "FacLong": "-84.11894",
+        "PermitName": "Eagle Bend Mfg. Inc.",
+        "CWPStatus": "No Violation Identified",
+        "CWPSNCStatus": null,
+        "CWPVioStatus": null,
+        "CWPSNCStatusDate": "06/30/2026",
+        "CWPQtrsWithNC": "1",
+        "CWPViolStatus": "No",
+        "CWPQtrsWithSNC": "0",
+        "CWPSNCEventDesc": null,
+        "CWP13qtrsComplHistory": "___V_________",
+        "ViolFlag": "1",
+        "CurrVioFlag": "0",
+        "CurrSvFlag": "0",
+        "EffExceeds": "1",
+        "VioLastYear": "0",
+        "echo_source_id": "TN0064564",
+        "echo_display_name": "EAGLE BEND MANUFACTURING INC.",
+        "echo_violation_count": 1.0,
+        "echo_current_violation": false,
+        "echo_significant_violation": false,
+        "echo_latest_violation": "Violation 9 quarters ago",
+        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110000578321",
+        "echo_status_label": "Recent violation"
       },
       "geometry": {
         "type": "Point",
@@ -567,8 +567,8 @@
         "CWPName": "NORRIS WTP",
         "SourceID": "TN0004553",
         "RegistryID": "110009705916",
-        "FacLat": "36.20896",
-        "FacLong": "-84.05492",
+        "FacLat": "36.211468",
+        "FacLong": "-84.053807",
         "PermitName": "City of Norris WTP",
         "CWPStatus": "No Violation Identified",
         "CWPSNCStatus": null,
@@ -596,8 +596,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.05492,
-          36.20896
+          -84.053807,
+          36.211468
         ]
       }
     },
@@ -614,11 +614,11 @@
         "CWPSNCStatus": null,
         "CWPVioStatus": "Other Violation",
         "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "7",
+        "CWPQtrsWithNC": "8",
         "CWPViolStatus": "Yes",
         "CWPQtrsWithSNC": "0",
         "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "__V_V_V_VVVV_",
+        "CWP13qtrsComplHistory": "__V_V_V_VVVVV",
         "ViolFlag": "1",
         "CurrVioFlag": "1",
         "CurrSvFlag": "0",
@@ -626,7 +626,7 @@
         "VioLastYear": "1",
         "echo_source_id": "TN0024155",
         "echo_display_name": "OAK RIDGE TURTLE PARK STP",
-        "echo_violation_count": 7.0,
+        "echo_violation_count": 8.0,
         "echo_current_violation": true,
         "echo_significant_violation": false,
         "echo_latest_violation": "Violation Identified",

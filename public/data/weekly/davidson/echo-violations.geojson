@@ -407,18 +407,18 @@
         "CWPName": "BOUNTY CLUB",
         "SourceID": "TNR246752",
         "RegistryID": "110071710075",
-        "FacLat": "36.251515",
-        "FacLong": "-86.809571",
+        "FacLat": "36.2422",
+        "FacLong": "-86.8082",
         "PermitName": "The Farm Nashville, LLC",
         "CWPStatus": "Violation Identified",
         "CWPSNCStatus": null,
         "CWPVioStatus": "Reportable Noncompliance",
         "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "1",
+        "CWPQtrsWithNC": "2",
         "CWPViolStatus": "Yes",
         "CWPQtrsWithSNC": "0",
         "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "___________V_",
+        "CWP13qtrsComplHistory": "___________VV",
         "ViolFlag": "1",
         "CurrVioFlag": "1",
         "CurrSvFlag": "0",
@@ -426,7 +426,7 @@
         "VioLastYear": "1",
         "echo_source_id": "TNR246752",
         "echo_display_name": "BOUNTY CLUB",
-        "echo_violation_count": 1.0,
+        "echo_violation_count": 2.0,
         "echo_current_violation": true,
         "echo_significant_violation": false,
         "echo_latest_violation": "Violation Identified",
@@ -436,8 +436,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.809571,
-          36.251515
+          -86.8082,
+          36.2422
         ]
       }
     },
@@ -447,8 +447,8 @@
         "CWPName": "CARLEX GLASS AMERICA, LLC",
         "SourceID": "TN0003573",
         "RegistryID": "110000370982",
-        "FacLat": "36.18062",
-        "FacLong": "-86.87712",
+        "FacLat": "36.18364",
+        "FacLong": "-86.87813",
         "PermitName": "Carlex Glass America, LLC",
         "CWPStatus": "Violation Identified",
         "CWPSNCStatus": null,
@@ -476,8 +476,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.87712,
-          36.18062
+          -86.87813,
+          36.18364
         ]
       }
     },
@@ -1654,11 +1654,11 @@
         "CWPSNCStatus": null,
         "CWPVioStatus": "Other Violation",
         "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "3",
+        "CWPQtrsWithNC": "2",
         "CWPViolStatus": "Yes",
         "CWPQtrsWithSNC": "0",
         "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "__V________VV",
+        "CWP13qtrsComplHistory": "__V________V_",
         "ViolFlag": "1",
         "CurrVioFlag": "1",
         "CurrSvFlag": "0",
@@ -1666,7 +1666,7 @@
         "VioLastYear": "1",
         "echo_source_id": "TN0080630",
         "echo_display_name": "NASHVILLE ZOO AKA GRASSMERE",
-        "echo_violation_count": 3.0,
+        "echo_violation_count": 2.0,
         "echo_current_violation": true,
         "echo_significant_violation": false,
         "echo_latest_violation": "Violation Identified",
@@ -2087,8 +2087,8 @@
         "CWPName": "SISKIN STEEL AND SUPPLY, INC.",
         "SourceID": "TNR058950",
         "RegistryID": "110070026222",
-        "FacLat": "36.2055",
-        "FacLong": "-86.86592",
+        "FacLat": "36.204841",
+        "FacLong": "-86.86851",
         "PermitName": "Siskin Steel",
         "CWPStatus": "Significant/Category I Noncompliance",
         "CWPSNCStatus": "Failure to Report DMR - Not Received",
@@ -2116,8 +2116,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.86592,
-          36.2055
+          -86.86851,
+          36.204841
         ]
       }
     },
