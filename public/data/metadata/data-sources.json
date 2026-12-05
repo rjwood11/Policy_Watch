@@ -8,7 +8,7 @@
     "lastUpdated": "2026-11-21",
     "notes": "Prototype exports a simplified Tennessee-only county layer from the national TIGER/Line shapefile.",
     "refreshStatus": "Refresh failed; previous data retained",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-12-05"
   },
   {
     "dataset": "HUC6 basins",
@@ -19,7 +19,7 @@
     "lastUpdated": "2026-11-21",
     "notes": "Prototype filters the official WBD basin layer to hydrologic units whose state list includes Tennessee and labels statewide map polygons by the WBD name field.",
     "refreshStatus": "Refresh failed; previous data retained",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-12-05"
   },
   {
     "dataset": "HUC8 watersheds",
@@ -30,7 +30,7 @@
     "lastUpdated": "2026-11-21",
     "notes": "Prototype filters the official WBD subbasin layer to hydrologic units whose state list includes Tennessee.",
     "refreshStatus": "Refresh failed; previous data retained",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-12-05"
   },
   {
     "dataset": "Legislative districts",
@@ -41,7 +41,7 @@
     "lastUpdated": "2026-11-21",
     "notes": "State House and Senate boundaries come from TNMap. Congressional boundaries use the Comptroller's May 2026 plan adopted for the November 2026 election. County maps and county overlap lists are rebuilt together. Legislator names are maintained separately from boundary-service attributes.",
     "refreshStatus": "Refresh failed; previous data retained",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-12-05"
   },
   {
     "dataset": "ACS indicators",
@@ -52,7 +52,7 @@
     "lastUpdated": "2026-11-21",
     "notes": "Source: U.S. Census Bureau, 2020\u20132024 American Community Survey five-year estimates. Population uses B01003_001E. Poverty rate is calculated as B17001_002E / B17001_001E \u00d7 100 and displayed to one decimal place; county rankings use that displayed precision. Median household income (B19013_001E) is retrieved but is not displayed. This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.",
     "refreshStatus": "Refresh failed; previous data retained",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-12-05"
   },
   {
     "dataset": "Justice40 / CEJST local snapshot",
@@ -83,7 +83,7 @@
     "lastUpdated": "2026-08-27",
     "notes": "County maps query the public EPA geospatial service by county bounding box at runtime and display coded ATTAINS impairment causes when available. Maps fall back to the local 2026 303(d) layer if the service is unavailable.",
     "refreshStatus": "Live service available; queried when used",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-12-05"
   },
   {
     "dataset": "DWR monitoring stations",
@@ -115,7 +115,7 @@
     "lastUpdated": "2026-11-14",
     "notes": "County maps include only solid waste permit records whose PERMIT_TYPE is CLASS I, CLASS II, CLASS III, CLASS IV, or COAL ASH. Convenience centers, recycling centers, transfer stations, tire storage, processing, land application, and special waste records are excluded. Multiple permit records at the same site are aggregated into one landfill point and clipped to a padded county context viewport.",
     "refreshStatus": "Refresh failed; previous data retained",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-12-05"
   },
   {
     "dataset": "EPA ECHO CWA permit compliance",
@@ -123,10 +123,10 @@
     "sourceName": "EPA ECHO CWA REST Services get_facilities and get_qid",
     "sourceUrl": "https://echodata.epa.gov/echo/cwa_rest_services.get_facilities",
     "refreshFrequency": "Weekly check; latest available agency release",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-12-05",
     "notes": "County maps load committed ECHO CWA violation cache files first. Weekly refreshes update those files when ECHO responds and leave the last good cache in place when the service is unavailable.",
     "refreshStatus": "Current",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-12-05"
   },
   {
     "dataset": "Active permitted features",
@@ -147,7 +147,7 @@
     "lastUpdated": "2026-08-27",
     "notes": "Address searches are submitted from the client and filtered to the selected county bounding box before the map zooms to a result.",
     "refreshStatus": "Live service available; queried when used",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-12-05"
   },
   {
     "dataset": "Tennessee scenic rivers",
@@ -168,7 +168,7 @@
     "lastUpdated": "2026-11-21",
     "notes": "Refreshed from TDEC's online service. County summaries and map polygons are rebuilt together; service-line inventory values are joined by PWSID.",
     "refreshStatus": "Refresh failed; previous data retained",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-12-05"
   },
   {
     "dataset": "Lead service line inventory",
@@ -179,7 +179,7 @@
     "lastUpdated": "2026-11-21",
     "notes": "County map overlays join TDEC service-line inventory values to public water system service area polygons by PWSID. Popups include Total Lines, Lead Lines, Non-Lead Lines, GRR, and Unknown Lines.",
     "refreshStatus": "Refresh failed; previous data retained",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-12-05"
   },
   {
     "dataset": "Protected areas and conservation easements",
@@ -190,7 +190,7 @@
     "lastUpdated": "2026-11-21",
     "notes": "County map overlays use the Tennessee subset of the USGS PAD-US combined inventory, cached as raw GeoJSON during the local data build and clipped to the padded county viewport. Features include the PAD-US protection mechanism category, owner and manager labels, public access, GAP status, acres, easement holder, source name, and source date where available.",
     "refreshStatus": "Refresh failed; previous data retained",
-    "lastChecked": "2026-11-28"
+    "lastChecked": "2026-12-05"
   },
   {
     "dataset": "Elected officials",
@@ -204,25 +204,14 @@
     "notes": "State names follow the official House and Senate directories for the 115th General Assembly. U.S. House winners follow Tennessee Firefly's reporting of Secretary of State returns, pending certification; the incoming congressional term begins January 3, 2027. Boundary refreshes do not refresh member names. Detailed sources and changes are saved in data/metadata/legislative-update.json."
   },
   {
-    "dataset": "Land use / land cover",
-    "purpose": "Basic county land-cover context with category explanations on hover.",
-    "sourceName": "USGS Annual NLCD 2025",
-    "sourceUrl": "https://www.usgs.gov/centers/eros/science/annual-nlcd-data-access",
-    "refreshFrequency": "Monthly check for latest annual release",
-    "lastUpdated": "2026-11-11",
-    "notes": "Tennessee-only WCS subset, nearest-neighbor sampled at 300 Web Mercator meters (approximately 240\u2013250 ground meters), grouped into broad classes and masked to county boundaries. Local compressed PNGs are loaded only when enabled. Small features can be omitted; this is land cover, not zoning or an official urban/rural classification. The source observation year is 2025.",
-    "lastChecked": "2026-11-11",
-    "refreshStatus": "Current"
-  },
-  {
     "dataset": "Superfund sites",
     "purpose": "Locate EPA Superfund sites on county maps with listing status and site profiles.",
     "sourceName": "US EPA Superfund NPL Sites with Status Information",
     "sourceUrl": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Superfund_National_Priorities_List_(NPL)_Sites_with_Status_Information/FeatureServer/0",
     "refreshFrequency": "Weekly check; latest available agency release",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-12-05",
     "notes": "Point layer used in EPA's official Where You Live map. Includes current and deleted NPL sites; status is retained as published. County assignment follows EPA's County field, including multi-county sites. Markers are reference locations, not site or contamination boundaries. An empty county means no sites in this dataset, not an absence of all contaminated properties.",
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-05",
     "refreshStatus": "Current"
   },
   {
@@ -230,8 +219,8 @@
     "purpose": "Locate decentralized wastewater systems surveyed by TDEC.",
     "sourceName": "TDEC Division of Water Resources \u2014 SOP Drip Investigation Survey",
     "sourceUrl": "https://www.arcgis.com/apps/dashboards/c83fa34306ce4283b6cdec1f8e35259a",
-    "lastUpdated": "2026-11-28",
-    "lastChecked": "2026-11-28",
+    "lastUpdated": "2026-12-05",
+    "lastChecked": "2026-12-05",
     "refreshFrequency": "Weekly check; latest available agency release",
     "refreshStatus": "Current",
     "notes": "One marker per SOP or TN permit at its latest surveyed location; repeat visits are grouped. Full system names use the survey's coded-value labels. The dashboard's removal filter is preserved. Survey points may locate drip fields rather than treatment buildings and do not establish current operating status. This survey is not a complete statewide plant inventory. No photos, attachments, inspector names, or inspection narratives are downloaded. Agency data last edited: 2026-03-18."
@@ -242,9 +231,20 @@
     "sourceName": "TDEC DWR public water resources permits",
     "sourceUrl": "https://tdeconline.tn.gov/arcgis/rest/services/DWR_Public/MapServer/1/query",
     "lastUpdated": "2026-11-14",
-    "lastChecked": "2026-11-28",
+    "lastChecked": "2026-12-05",
     "refreshFrequency": "Weekly check; latest available agency release",
     "refreshStatus": "Refresh failed; previous data retained",
     "notes": "Joined by exact normalized SOP/TN permit number, across all permit actions. Permittee is the agency's listed entity, not independently verified legal ownership. Unmatched systems retain their survey names with no inferred owner. When TDEC rejects access, earlier permit details and their retrieval dates are retained independently of survey updates."
+  },
+  {
+    "dataset": "Land use / land cover",
+    "purpose": "Basic county land-cover context with category explanations on hover.",
+    "sourceName": "USGS Annual NLCD 2025",
+    "sourceUrl": "https://www.usgs.gov/centers/eros/science/annual-nlcd-data-access",
+    "refreshFrequency": "Monthly check for latest annual release",
+    "lastUpdated": "2026-12-05",
+    "notes": "Tennessee-only WCS subset, nearest-neighbor sampled at 300 Web Mercator meters (approximately 240\u2013250 ground meters), grouped into broad classes and masked to county boundaries. Local compressed PNGs are loaded only when enabled. Small features can be omitted; this is land cover, not zoning or an official urban/rural classification. The source observation year is 2025.",
+    "lastChecked": "2026-12-05",
+    "refreshStatus": "Current"
   }
 ]
