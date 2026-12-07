@@ -6,188 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.50939799999998,
-          35.11382900000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.287",
-        "PERMITTEE_NAME": "C.E Morrison",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1670457600000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Bluff Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.287",
-        "LATITUDE": 35.113828999999996,
-        "LONGITUDE": -87.50939799999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.34728099999995,
-          35.16527700000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "SOP-23030",
-        "PERMITTEE_NAME": "Bowser Properties, Inc.",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "SOP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "2549 Hwy 43 S.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOP-23030",
-        "LATITUDE": 35.165276999999996,
-        "LONGITUDE": -87.347281,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.28369999999995,
-          35.42440000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR059895",
-        "PERMITTEE_NAME": "Old South Wood Preserving LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1776038400000,
-        "EFFECTIVE_DATE": 1776038400000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "4907 US Highway 43 North",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059895",
-        "LATITUDE": 35.4244,
-        "LONGITUDE": -87.28370000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.30384899999996,
-          35.31910000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR182711",
-        "PERMITTEE_NAME": "H&R Investments GP",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "298 Lincoln Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182711",
-        "LATITUDE": 35.3191,
-        "LONGITUDE": -87.303849,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.42702899999995,
-          35.44981700000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS21.254",
-        "PERMITTEE_NAME": "Phillip Smith",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1644364800000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "37 Salem Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.254",
-        "LATITUDE": 35.449816999999996,
-        "LONGITUDE": -87.42702899999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.32526399999995,
-          35.27769500000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183255",
-        "PERMITTEE_NAME": "F9 Properties, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "300 Motivation Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183255",
-        "LATITUDE": 35.277695,
-        "LONGITUDE": -87.32526399999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.30619999999999,
-          35.28810000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183206",
-        "PERMITTEE_NAME": "Calara Land (TN), LLC.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "0 Good Hope Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183206",
-        "LATITUDE": 35.2881,
-        "LONGITUDE": -87.3062,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -87.30619999999999,
           35.28810000000004
         ]
@@ -240,58 +58,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.32349999999997,
-          35.197610000000054
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183294",
-        "PERMITTEE_NAME": "ClearSun Power LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "117 DUNN FALL RIVER RD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183294",
-        "LATITUDE": 35.19761,
-        "LONGITUDE": -87.32350000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.29126299999996,
-          35.32883000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS25.041",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1743724800000,
-        "EFFECTIVE_DATE": 1743724800000,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "SR-6 at Log Mile 27.03",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.041",
-        "LATITUDE": 35.328829999999996,
-        "LONGITUDE": -87.291263,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -87.31361699999997,
           35.26578900000004
         ]
@@ -318,24 +84,648 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.29346899999996,
-          35.237933000000055
+          -87.30619999999999,
+          35.28810000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR053747",
-        "PERMITTEE_NAME": "Lawrenceburg Vault Company",
+        "PERMIT_NUMBER": "TNR183206",
+        "PERMITTEE_NAME": "Calara Land (TN), LLC.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "0 Good Hope Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183206",
+        "LATITUDE": 35.2881,
+        "LONGITUDE": -87.3062,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.32526399999995,
+          35.27769500000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183255",
+        "PERMITTEE_NAME": "F9 Properties, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "300 Motivation Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183255",
+        "LATITUDE": 35.277695,
+        "LONGITUDE": -87.32526399999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.29352299999994,
+          35.380097000000035
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR050409",
+        "PERMITTEE_NAME": "Tennessee Valley Hardwoods, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1762128000000,
-        "EFFECTIVE_DATE": 1762128000000,
+        "ISSUANCE_DATE": 1760054400000,
+        "EFFECTIVE_DATE": 1760054400000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "168 HARVESTER AVENUE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053747",
-        "LATITUDE": 35.237933,
-        "LONGITUDE": -87.293469,
+        "SITE_LOCATION": "155 BRACE RD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050409",
+        "LATITUDE": 35.380097,
+        "LONGITUDE": -87.293523,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.50879999999995,
+          35.120400000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS22.303",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1675641600000,
+        "EFFECTIVE_DATE": 1675641600000,
+        "EXPIRATION_DATE": 1833321600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "Busby Rd Bridge over Shoal Creek; L.M. 6.24",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.303",
+        "LATITUDE": 35.120400000000004,
+        "LONGITUDE": -87.50880000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.30599999999998,
+          35.29490000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183077",
+        "PERMITTEE_NAME": "CRS Properties, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "Highway 43",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183077",
+        "LATITUDE": 35.2949,
+        "LONGITUDE": -87.306,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.33515999999997,
+          35.268463000000054
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR059084",
+        "PERMITTEE_NAME": "Assurance Operations Corporation",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1764028800000,
+        "EFFECTIVE_DATE": 1764028800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "2005 Liberty Avenue",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059084",
+        "LATITUDE": 35.268463,
+        "LONGITUDE": -87.33516,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.31525799999997,
+          35.28363900000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183042",
+        "PERMITTEE_NAME": "Duke & Gobble Properties, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "0 Hwy 43 North",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183042",
+        "LATITUDE": 35.283639,
+        "LONGITUDE": -87.315258,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.34728099999995,
+          35.16527700000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "SOP-23030",
+        "PERMITTEE_NAME": "Bowser Properties, Inc.",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "SOP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "2549 Hwy 43 S.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOP-23030",
+        "LATITUDE": 35.165276999999996,
+        "LONGITUDE": -87.347281,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.35833299999996,
+          35.26722200000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "507005",
+        "PERMITTEE_NAME": "Tennessee Department of Environment and Conservation (TDEC)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1774828800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1805068800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "51se Crawfish Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:507005",
+        "LATITUDE": 35.267222,
+        "LONGITUDE": -87.358333,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.33857999999998,
+          35.21331900000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS23.106",
+        "PERMITTEE_NAME": "The Lanning Family Property Trust",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "512 Hood Lakes Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.106",
+        "LATITUDE": 35.213319,
+        "LONGITUDE": -87.33858,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.60854699999999,
+          35.02195500000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192385",
+        "PERMITTEE_NAME": "Tennessee Valley Authority (TVA)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "Ducktown Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192385",
+        "LATITUDE": 35.021955,
+        "LONGITUDE": -87.608547,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.23829999999998,
+          35.22050000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR182403",
+        "PERMITTEE_NAME": "Bryan Brewer",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "4069 Pulaski Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182403",
+        "LATITUDE": 35.2205,
+        "LONGITUDE": -87.23830000000001,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.40523099999996,
+          35.297746000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2508.4058",
+        "PERMITTEE_NAME": "MAR Investments LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1757289600000,
+        "EFFECTIVE_DATE": 1757289600000,
+        "EXPIRATION_DATE": 1788739200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "Red Hill Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4058",
+        "LATITUDE": 35.297746,
+        "LONGITUDE": -87.405231,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.32911999999999,
+          35.27183100000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR050398",
+        "PERMITTEE_NAME": "Plasman US Holdco LLC dba Plasman",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1763769600000,
+        "EFFECTIVE_DATE": 1763769600000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "2200 HELTON DR",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050398",
+        "LATITUDE": 35.271831,
+        "LONGITUDE": -87.32911999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.34175599999998,
+          35.15009300000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR058117",
+        "PERMITTEE_NAME": "Jeff Ramsey dba Ramsey's Auto Salvage",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761436800000,
+        "EFFECTIVE_DATE": 1761436800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "142 OLD FLORENCE PULASKI ROAD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058117",
+        "LATITUDE": 35.150093,
+        "LONGITUDE": -87.34175599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.43396999999999,
+          35.12097000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2608.4106",
+        "PERMITTEE_NAME": "Texas Eastern Transmission LP",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1772064000000,
+        "EFFECTIVE_DATE": 1772064000000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "Jaxton Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2608.4106",
+        "LATITUDE": 35.12097,
+        "LONGITUDE": -87.43397,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.30619999999999,
+          35.28810000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2508.4077",
+        "PERMITTEE_NAME": "Calara Land (TN), LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1758067200000,
+        "EFFECTIVE_DATE": 1758067200000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "0 Good Hope Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4077",
+        "LATITUDE": 35.2881,
+        "LONGITUDE": -87.3062,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.44089799999995,
+          35.08271000000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183379",
+        "PERMITTEE_NAME": "Brad Slater",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "212 1st Ave N",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183379",
+        "LATITUDE": 35.08271,
+        "LONGITUDE": -87.44089799999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.23096999999996,
+          35.269670000000076
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183108",
+        "PERMITTEE_NAME": "BG Properties, LLC.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "975 Weakley Creek Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183108",
+        "LATITUDE": 35.26967,
+        "LONGITUDE": -87.23097,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.27494999999999,
+          35.218049000000065
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183364",
+        "PERMITTEE_NAME": "Brian Land",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "115 Bishop Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183364",
+        "LATITUDE": 35.218049,
+        "LONGITUDE": -87.27494999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.33075899999994,
+          35.27565400000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183339",
+        "PERMITTEE_NAME": "Doss Brothers, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "W O Smith St",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183339",
+        "LATITUDE": 35.275653999999996,
+        "LONGITUDE": -87.330759,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.43545999999998,
+          35.119470000000035
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2608.4105",
+        "PERMITTEE_NAME": "Texas Eastern Transmission, LP",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1772064000000,
+        "EFFECTIVE_DATE": 1772064000000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "Jaxton Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2608.4105",
+        "LATITUDE": 35.11947,
+        "LONGITUDE": -87.43545999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.30384899999996,
+          35.31910000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR182711",
+        "PERMITTEE_NAME": "H&R Investments GP",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "298 Lincoln Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182711",
+        "LATITUDE": 35.3191,
+        "LONGITUDE": -87.303849,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.28369999999995,
+          35.42440000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR059895",
+        "PERMITTEE_NAME": "Old South Wood Preserving LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1776038400000,
+        "EFFECTIVE_DATE": 1776038400000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "4907 US Highway 43 North",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059895",
+        "LATITUDE": 35.4244,
+        "LONGITUDE": -87.28370000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.42702899999995,
+          35.44981700000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS21.254",
+        "PERMITTEE_NAME": "Phillip Smith",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1644364800000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "37 Salem Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.254",
+        "LATITUDE": 35.449816999999996,
+        "LONGITUDE": -87.42702899999999,
         "permit_status": "Active"
       }
     },
@@ -422,24 +812,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.32795399999998,
-          35.26945500000005
+          -87.29346899999996,
+          35.237933000000055
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR055071",
-        "PERMITTEE_NAME": "Dyna-Pak Corporation",
+        "PERMIT_NUMBER": "TNR053747",
+        "PERMITTEE_NAME": "Lawrenceburg Vault Company",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1754956800000,
-        "EFFECTIVE_DATE": 1754956800000,
+        "ISSUANCE_DATE": 1762128000000,
+        "EFFECTIVE_DATE": 1762128000000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "112 Helton Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR055071",
-        "LATITUDE": 35.269455,
-        "LONGITUDE": -87.32795399999999,
+        "SITE_LOCATION": "168 HARVESTER AVENUE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053747",
+        "LATITUDE": 35.237933,
+        "LONGITUDE": -87.293469,
         "permit_status": "Active"
       }
     },
@@ -466,6 +856,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056190",
         "LATITUDE": 35.168793,
         "LONGITUDE": -87.267057,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.32795399999998,
+          35.26945500000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR055071",
+        "PERMITTEE_NAME": "Dyna-Pak Corporation",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1754956800000,
+        "EFFECTIVE_DATE": 1754956800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "112 Helton Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR055071",
+        "LATITUDE": 35.269455,
+        "LONGITUDE": -87.32795399999999,
         "permit_status": "Active"
       }
     },
@@ -760,13 +1176,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.35039999999998,
-          35.17420000000004
+          -87.32719999999995,
+          35.26500000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR182140",
-        "PERMITTEE_NAME": "Darryl Watson",
+        "PERMIT_NUMBER": "TNR182147",
+        "PERMITTEE_NAME": "Prime Real Estate Group",
         "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -774,11 +1190,37 @@
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Purcell Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182140",
-        "LATITUDE": 35.1742,
-        "LONGITUDE": -87.35040000000001,
+        "SITE_LOCATION": "Remke Avenue",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182147",
+        "LATITUDE": 35.265,
+        "LONGITUDE": -87.3272,
         "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.32309999999995,
+          35.278500000000065
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR059429",
+        "PERMITTEE_NAME": "Precision Laser & Mfg LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1758153600000,
+        "EFFECTIVE_DATE": 1758153600000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "80 Motivation Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059429",
+        "LATITUDE": 35.2785,
+        "LONGITUDE": -87.32310000000001,
+        "permit_status": "Active"
       }
     },
     {
@@ -838,13 +1280,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.32719999999995,
-          35.26500000000004
+          -87.35039999999998,
+          35.17420000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR182147",
-        "PERMITTEE_NAME": "Prime Real Estate Group",
+        "PERMIT_NUMBER": "TNR182140",
+        "PERMITTEE_NAME": "Darryl Watson",
         "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -852,37 +1294,11 @@
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Remke Avenue",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182147",
-        "LATITUDE": 35.265,
-        "LONGITUDE": -87.3272,
+        "SITE_LOCATION": "Purcell Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182140",
+        "LATITUDE": 35.1742,
+        "LONGITUDE": -87.35040000000001,
         "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.32309999999995,
-          35.278500000000065
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR059429",
-        "PERMITTEE_NAME": "Precision Laser & Mfg LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1758153600000,
-        "EFFECTIVE_DATE": 1758153600000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "80 Motivation Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059429",
-        "LATITUDE": 35.2785,
-        "LONGITUDE": -87.32310000000001,
-        "permit_status": "Active"
       }
     },
     {
@@ -1020,32 +1436,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.47368999999998,
-          35.15627000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS20.135",
-        "PERMITTEE_NAME": "William M Legg II",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1596412800000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1751155200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "west side of West Point rd at intersection of West Point rd. and Hughes rd.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.135",
-        "LATITUDE": 35.15627,
-        "LONGITUDE": -87.47368999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -87.34394999999995,
           35.26019000000008
         ]
@@ -1064,84 +1454,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182550",
         "LATITUDE": 35.26019,
         "LONGITUDE": -87.34394999999999,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.51369999999997,
-          35.03670000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS21.030",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1612483200000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "SR-277, Culvert Replacement at LM 6.2, UT to Wolf Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.030",
-        "LATITUDE": 35.0367,
-        "LONGITUDE": -87.5137,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.48647299999999,
-          35.13912700000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS21.225",
-        "PERMITTEE_NAME": "Michael McLain",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1650499200000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "1695 Westpoint Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.225",
-        "LATITUDE": 35.139126999999995,
-        "LONGITUDE": -87.48647299999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.29793899999999,
-          35.33227100000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR182589",
-        "PERMITTEE_NAME": "George Vrailas",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Brewer Road and Lee Avenue",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182589",
-        "LATITUDE": 35.332271,
-        "LONGITUDE": -87.297939,
         "permit_status": "Pending"
       }
     },
@@ -1176,24 +1488,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.33075899999994,
-          35.27565400000003
+          -87.47368999999998,
+          35.15627000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183339",
-        "PERMITTEE_NAME": "Doss Brothers, Inc.",
+        "PERMIT_NUMBER": "NRS20.135",
+        "PERMITTEE_NAME": "William M Legg II",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1596412800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1751155200000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "W O Smith St",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183339",
-        "LATITUDE": 35.275653999999996,
-        "LONGITUDE": -87.330759,
+        "SITE_LOCATION": "west side of West Point rd at intersection of West Point rd. and Hughes rd.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.135",
+        "LATITUDE": 35.15627,
+        "LONGITUDE": -87.47368999999999,
         "permit_status": "Active"
       }
     },
@@ -1202,24 +1514,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.30619999999999,
-          35.28810000000004
+          -87.29793899999999,
+          35.33227100000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2508.4078",
-        "PERMITTEE_NAME": "Calara Land (TN), LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1758067200000,
-        "EFFECTIVE_DATE": 1758067200000,
-        "EXPIRATION_DATE": 1905033600000,
+        "PERMIT_NUMBER": "TNR182589",
+        "PERMITTEE_NAME": "George Vrailas",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "0 Good Hope Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4078",
-        "LATITUDE": 35.2881,
-        "LONGITUDE": -87.3062,
+        "SITE_LOCATION": "Brewer Road and Lee Avenue",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182589",
+        "LATITUDE": 35.332271,
+        "LONGITUDE": -87.297939,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.48647299999999,
+          35.13912700000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS21.225",
+        "PERMITTEE_NAME": "Michael McLain",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1650499200000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "1695 Westpoint Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.225",
+        "LATITUDE": 35.139126999999995,
+        "LONGITUDE": -87.48647299999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.51369999999997,
+          35.03670000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS21.030",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1612483200000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "SR-277, Culvert Replacement at LM 6.2, UT to Wolf Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.030",
+        "LATITUDE": 35.0367,
+        "LONGITUDE": -87.5137,
         "permit_status": "Active"
       }
     },
@@ -1254,13 +1618,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.30662999999998,
-          35.431114000000036
+          -87.36109999999996,
+          35.00180000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183275",
-        "PERMITTEE_NAME": "Brian Tucker",
+        "PERMIT_NUMBER": "TNR183151",
+        "PERMITTEE_NAME": "Brad Smith",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1268,10 +1632,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "319 CHURCH ST",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183275",
-        "LATITUDE": 35.431114,
-        "LONGITUDE": -87.30663,
+        "SITE_LOCATION": "882 State Line Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183151",
+        "LATITUDE": 35.0018,
+        "LONGITUDE": -87.36110000000001,
         "permit_status": "Active"
       }
     },
@@ -1280,65 +1644,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.32911999999999,
-          35.27183100000008
+          -87.28369999999995,
+          35.42440000000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR050398",
-        "PERMITTEE_NAME": "Plasman US Holdco LLC dba Plasman",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1763769600000,
-        "EFFECTIVE_DATE": 1763769600000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "2200 HELTON DR",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050398",
-        "LATITUDE": 35.271831,
-        "LONGITUDE": -87.32911999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.33515999999997,
-          35.268463000000054
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR059084",
-        "PERMITTEE_NAME": "Assurance Operations Corporation",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1764028800000,
-        "EFFECTIVE_DATE": 1764028800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "2005 Liberty Avenue",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059084",
-        "LATITUDE": 35.268463,
-        "LONGITUDE": -87.33516,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.30599999999998,
-          35.29490000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183077",
-        "PERMITTEE_NAME": "CRS Properties, LLC",
+        "PERMIT_NUMBER": "TNR183149",
+        "PERMITTEE_NAME": "Eric Stoll",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1346,10 +1658,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Highway 43",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183077",
-        "LATITUDE": 35.2949,
-        "LONGITUDE": -87.306,
+        "SITE_LOCATION": "4907 US Highway 43 North",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183149",
+        "LATITUDE": 35.4244,
+        "LONGITUDE": -87.28370000000001,
         "permit_status": "Active"
       }
     },
@@ -1358,13 +1670,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.60854699999999,
-          35.02195500000005
+          -87.45702799999998,
+          35.066572000000065
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR192385",
-        "PERMITTEE_NAME": "Tennessee Valley Authority (TVA)",
+        "PERMIT_NUMBER": "TNR183148",
+        "PERMITTEE_NAME": "Crockett Flats 1 LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1372,88 +1684,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Ducktown Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192385",
-        "LATITUDE": 35.021955,
-        "LONGITUDE": -87.608547,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.32479199999995,
-          35.45402500000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS25.115",
-        "PERMITTEE_NAME": "East Tennessee Natural Gas, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1756857600000,
-        "EFFECTIVE_DATE": 1756857600000,
-        "EXPIRATION_DATE": 1914537600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Drakes Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.115",
-        "LATITUDE": 35.454025,
-        "LONGITUDE": -87.324792,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.37375799999995,
-          35.24433600000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183383",
-        "PERMITTEE_NAME": "BrinkHill Construction, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "407 West Point Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183383",
-        "LATITUDE": 35.244336,
-        "LONGITUDE": -87.373758,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.30619999999999,
-          35.28810000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2508.4077",
-        "PERMITTEE_NAME": "Calara Land (TN), LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1758067200000,
-        "EFFECTIVE_DATE": 1758067200000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "0 Good Hope Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4077",
-        "LATITUDE": 35.2881,
-        "LONGITUDE": -87.3062,
+        "SITE_LOCATION": "Kitty Meyer Ln",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183148",
+        "LATITUDE": 35.066572,
+        "LONGITUDE": -87.457028,
         "permit_status": "Active"
       }
     },
@@ -1514,84 +1748,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.35833299999996,
-          35.26722200000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "507005",
-        "PERMITTEE_NAME": "Tennessee Department of Environment and Conservation (TDEC)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1774828800000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1805068800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "51se Crawfish Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:507005",
-        "LATITUDE": 35.267222,
-        "LONGITUDE": -87.358333,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.23829999999998,
-          35.22050000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR182403",
-        "PERMITTEE_NAME": "Bryan Brewer",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "4069 Pulaski Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182403",
-        "LATITUDE": 35.2205,
-        "LONGITUDE": -87.23830000000001,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.35779999999994,
-          35.242200000000025
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.105",
-        "PERMITTEE_NAME": "Lawrenceburg Golf & Country Club",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1664323200000,
-        "EFFECTIVE_DATE": 1664323200000,
-        "EXPIRATION_DATE": 1822003200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "US 64, west of Lawrenceburg",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.105",
-        "LATITUDE": 35.242200000000004,
-        "LONGITUDE": -87.3578,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -87.37902199999996,
           35.24309600000004
         ]
@@ -1618,24 +1774,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.43396999999999,
-          35.12097000000006
+          -87.30137199999996,
+          35.27352500000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2608.4106",
-        "PERMITTEE_NAME": "Texas Eastern Transmission LP",
+        "PERMIT_NUMBER": "TNR183132",
+        "PERMITTEE_NAME": "Northeast Lawrence Utility District",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1772064000000,
-        "EFFECTIVE_DATE": 1772064000000,
-        "EXPIRATION_DATE": 1905033600000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Jaxton Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2608.4106",
-        "LATITUDE": 35.12097,
-        "LONGITUDE": -87.43397,
+        "SITE_LOCATION": "Mattox Town Rd, Tingle Trapp Road, Weakly Creek Road ",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183132",
+        "LATITUDE": 35.273525,
+        "LONGITUDE": -87.301372,
         "permit_status": "Active"
       }
     },
@@ -1644,24 +1800,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.43545999999998,
-          35.119470000000035
+          -87.31046499999997,
+          35.280043000000035
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2608.4105",
-        "PERMITTEE_NAME": "Texas Eastern Transmission, LP",
+        "PERMIT_NUMBER": "NR2608.4145",
+        "PERMITTEE_NAME": "City of Lawrenceburg",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1772064000000,
-        "EFFECTIVE_DATE": 1772064000000,
+        "ISSUANCE_DATE": 1785801600000,
+        "EFFECTIVE_DATE": 1785801600000,
         "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Jaxton Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2608.4105",
-        "LATITUDE": 35.11947,
-        "LONGITUDE": -87.43545999999999,
+        "SITE_LOCATION": "Springer Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2608.4145",
+        "LATITUDE": 35.280043,
+        "LONGITUDE": -87.310465,
         "permit_status": "Active"
       }
     },
@@ -1670,24 +1826,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.33857999999998,
-          35.21331900000007
+          -87.32976399999995,
+          35.27766100000008
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS23.106",
-        "PERMITTEE_NAME": "The Lanning Family Property Trust",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
+        "PERMIT_NUMBER": "TNR183453",
+        "PERMITTEE_NAME": "Mitchell Jellison of Tennessee. LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "WO Smith Dr",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183453",
+        "LATITUDE": 35.277661,
+        "LONGITUDE": -87.329764,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.31046499999997,
+          35.280043000000035
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183484",
+        "PERMITTEE_NAME": "City of Lawrenceburg",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "Springer Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183484",
+        "LATITUDE": 35.280043,
+        "LONGITUDE": -87.310465,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.31516599999998,
+          35.23947700000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183505",
+        "PERMITTEE_NAME": "G & G Enterprises",
+        "PERMITTING_ACTION": "Pending",
+        "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
         "EFFECTIVE_DATE": null,
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "512 Hood Lakes Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.106",
-        "LATITUDE": 35.213319,
-        "LONGITUDE": -87.33858,
+        "SITE_LOCATION": "0 East Gaines Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183505",
+        "LATITUDE": 35.239477,
+        "LONGITUDE": -87.31516599999999,
         "permit_status": "Pending"
       }
     },
@@ -1696,76 +1904,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.50879999999995,
-          35.120400000000075
+          -87.33288199999998,
+          35.27950400000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS22.303",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR183452",
+        "PERMITTEE_NAME": "Mitchell Jellison of Tennessee LLC",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1675641600000,
-        "EFFECTIVE_DATE": 1675641600000,
-        "EXPIRATION_DATE": 1833321600000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Busby Rd Bridge over Shoal Creek; L.M. 6.24",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.303",
-        "LATITUDE": 35.120400000000004,
-        "LONGITUDE": -87.50880000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.29352299999994,
-          35.380097000000035
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR050409",
-        "PERMITTEE_NAME": "Tennessee Valley Hardwoods, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1760054400000,
-        "EFFECTIVE_DATE": 1760054400000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "155 BRACE RD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050409",
-        "LATITUDE": 35.380097,
-        "LONGITUDE": -87.293523,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.29704399999997,
-          35.06943700000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2608.4165",
-        "PERMITTEE_NAME": "Daniel Luffman",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1793577600000,
-        "EFFECTIVE_DATE": 1793577600000,
-        "EXPIRATION_DATE": 1825027200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "3-13 Harlin Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2608.4165",
-        "LATITUDE": 35.069437,
-        "LONGITUDE": -87.297044,
+        "SITE_LOCATION": "Motivation Dr",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183452",
+        "LATITUDE": 35.279503999999996,
+        "LONGITUDE": -87.332882,
         "permit_status": "Active"
       }
     },
@@ -1826,110 +1982,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.33288199999998,
-          35.27950400000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183452",
-        "PERMITTEE_NAME": "Mitchell Jellison of Tennessee LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Motivation Dr",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183452",
-        "LATITUDE": 35.279503999999996,
-        "LONGITUDE": -87.332882,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.32976399999995,
-          35.27766100000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183453",
-        "PERMITTEE_NAME": "Mitchell Jellison of Tennessee. LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "WO Smith Dr",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183453",
-        "LATITUDE": 35.277661,
-        "LONGITUDE": -87.329764,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.31488599999994,
-          35.29566100000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183470",
-        "PERMITTEE_NAME": "Kevin Walsh / Scalepoint Infrastructure, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Flatwoods Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183470",
-        "LATITUDE": 35.295660999999996,
-        "LONGITUDE": -87.314886,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.31046499999997,
-          35.280043000000035
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183484",
-        "PERMITTEE_NAME": "City of Lawrenceburg",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Springer Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183484",
-        "LATITUDE": 35.280043,
-        "LONGITUDE": -87.310465,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -87.30262299999998,
           35.22417800000005
         ]
@@ -1956,24 +2008,232 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.31046499999997,
-          35.280043000000035
+          -87.30619999999999,
+          35.28810000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2608.4145",
-        "PERMITTEE_NAME": "City of Lawrenceburg",
+        "PERMIT_NUMBER": "TNR183210.01",
+        "PERMITTEE_NAME": "DSLD Homes (Southeast), LLC.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "0 Good Hope Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183210.01",
+        "LATITUDE": 35.2881,
+        "LONGITUDE": -87.3062,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.48647299999999,
+          35.13912700000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2608.4170",
+        "PERMITTEE_NAME": "Brandon McClain",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1785801600000,
-        "EFFECTIVE_DATE": 1785801600000,
+        "ISSUANCE_DATE": 1794528000000,
+        "EFFECTIVE_DATE": 1794528000000,
+        "EXPIRATION_DATE": 1825977600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "1695 Westpoint Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2608.4170",
+        "LATITUDE": 35.139126999999995,
+        "LONGITUDE": -87.48647299999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.35779999999994,
+          35.242200000000025
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS22.105",
+        "PERMITTEE_NAME": "Lawrenceburg Golf & Country Club",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1664323200000,
+        "EFFECTIVE_DATE": 1664323200000,
+        "EXPIRATION_DATE": 1822003200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "US 64, west of Lawrenceburg",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.105",
+        "LATITUDE": 35.242200000000004,
+        "LONGITUDE": -87.3578,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.50939799999998,
+          35.11382900000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS22.287",
+        "PERMITTEE_NAME": "C.E Morrison",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1670457600000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "Bluff Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.287",
+        "LATITUDE": 35.113828999999996,
+        "LONGITUDE": -87.50939799999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.30662999999998,
+          35.431114000000036
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183275",
+        "PERMITTEE_NAME": "Brian Tucker",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "319 CHURCH ST",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183275",
+        "LATITUDE": 35.431114,
+        "LONGITUDE": -87.30663,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.30619999999999,
+          35.28810000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2508.4078",
+        "PERMITTEE_NAME": "Calara Land (TN), LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1758067200000,
+        "EFFECTIVE_DATE": 1758067200000,
         "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Springer Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2608.4145",
-        "LATITUDE": 35.280043,
-        "LONGITUDE": -87.310465,
+        "SITE_LOCATION": "0 Good Hope Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4078",
+        "LATITUDE": 35.2881,
+        "LONGITUDE": -87.3062,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.32349999999997,
+          35.197610000000054
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183294",
+        "PERMITTEE_NAME": "ClearSun Power LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "117 DUNN FALL RIVER RD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183294",
+        "LATITUDE": 35.19761,
+        "LONGITUDE": -87.32350000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.29704399999997,
+          35.06943700000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2608.4165",
+        "PERMITTEE_NAME": "Daniel Luffman",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1793577600000,
+        "EFFECTIVE_DATE": 1793577600000,
+        "EXPIRATION_DATE": 1825027200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "3-13 Harlin Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2608.4165",
+        "LATITUDE": 35.069437,
+        "LONGITUDE": -87.297044,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.37375799999995,
+          35.24433600000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183383",
+        "PERMITTEE_NAME": "BrinkHill Construction, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lawrence",
+        "SITE_LOCATION": "407 West Point Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183383",
+        "LATITUDE": 35.244336,
+        "LONGITUDE": -87.373758,
         "permit_status": "Active"
       }
     },
@@ -2034,13 +2294,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.37401999999997,
-          35.03742600000004
+          -87.31488599999994,
+          35.29566100000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183381",
-        "PERMITTEE_NAME": "Bluestem Energy Solutions",
+        "PERMIT_NUMBER": "TNR183470",
+        "PERMITTEE_NAME": "Kevin Walsh / Scalepoint Infrastructure, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -2048,10 +2308,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "51 5 POINTS ROAD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183381",
-        "LATITUDE": 35.037425999999996,
-        "LONGITUDE": -87.37402,
+        "SITE_LOCATION": "Flatwoods Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183470",
+        "LATITUDE": 35.295660999999996,
+        "LONGITUDE": -87.314886,
         "permit_status": "Active"
       }
     },
@@ -2060,24 +2320,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.40523099999996,
-          35.297746000000075
+          -87.32479199999995,
+          35.45402500000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2508.4058",
-        "PERMITTEE_NAME": "MAR Investments LLC",
+        "PERMIT_NUMBER": "NRS25.115",
+        "PERMITTEE_NAME": "East Tennessee Natural Gas, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1757289600000,
-        "EFFECTIVE_DATE": 1757289600000,
-        "EXPIRATION_DATE": 1788739200000,
+        "ISSUANCE_DATE": 1756857600000,
+        "EFFECTIVE_DATE": 1756857600000,
+        "EXPIRATION_DATE": 1914537600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Red Hill Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4058",
-        "LATITUDE": 35.297746,
-        "LONGITUDE": -87.405231,
+        "SITE_LOCATION": "Drakes Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.115",
+        "LATITUDE": 35.454025,
+        "LONGITUDE": -87.324792,
         "permit_status": "Active"
       }
     },
@@ -2086,311 +2346,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.27494999999999,
-          35.218049000000065
+          -87.29126299999996,
+          35.32883000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183364",
-        "PERMITTEE_NAME": "Brian Land",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "115 Bishop Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183364",
-        "LATITUDE": 35.218049,
-        "LONGITUDE": -87.27494999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.44089799999995,
-          35.08271000000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183379",
-        "PERMITTEE_NAME": "Brad Slater",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "212 1st Ave N",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183379",
-        "LATITUDE": 35.08271,
-        "LONGITUDE": -87.44089799999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.34175599999998,
-          35.15009300000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR058117",
-        "PERMITTEE_NAME": "Jeff Ramsey dba Ramsey's Auto Salvage",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761436800000,
-        "EFFECTIVE_DATE": 1761436800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "142 OLD FLORENCE PULASKI ROAD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058117",
-        "LATITUDE": 35.150093,
-        "LONGITUDE": -87.34175599999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.23096999999996,
-          35.269670000000076
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183108",
-        "PERMITTEE_NAME": "BG Properties, LLC.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "975 Weakley Creek Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183108",
-        "LATITUDE": 35.26967,
-        "LONGITUDE": -87.23097,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.28369999999995,
-          35.42440000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183149",
-        "PERMITTEE_NAME": "Eric Stoll",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "4907 US Highway 43 North",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183149",
-        "LATITUDE": 35.4244,
-        "LONGITUDE": -87.28370000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.31525799999997,
-          35.28363900000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183042",
-        "PERMITTEE_NAME": "Duke & Gobble Properties, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "0 Hwy 43 North",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183042",
-        "LATITUDE": 35.283639,
-        "LONGITUDE": -87.315258,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.36109999999996,
-          35.00180000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183151",
-        "PERMITTEE_NAME": "Brad Smith",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "882 State Line Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183151",
-        "LATITUDE": 35.0018,
-        "LONGITUDE": -87.36110000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.45702799999998,
-          35.066572000000065
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183148",
-        "PERMITTEE_NAME": "Crockett Flats 1 LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Kitty Meyer Ln",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183148",
-        "LATITUDE": 35.066572,
-        "LONGITUDE": -87.457028,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.30137199999996,
-          35.27352500000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183132",
-        "PERMITTEE_NAME": "Northeast Lawrence Utility District",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "Mattox Town Rd, Tingle Trapp Road, Weakly Creek Road ",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183132",
-        "LATITUDE": 35.273525,
-        "LONGITUDE": -87.301372,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.48647299999999,
-          35.13912700000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2608.4170",
-        "PERMITTEE_NAME": "Brandon McClain",
+        "PERMIT_NUMBER": "NRS25.041",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1794528000000,
-        "EFFECTIVE_DATE": 1794528000000,
-        "EXPIRATION_DATE": 1825977600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "1695 Westpoint Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2608.4170",
-        "LATITUDE": 35.139126999999995,
-        "LONGITUDE": -87.48647299999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.30619999999999,
-          35.28810000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183210.01",
-        "PERMITTEE_NAME": "DSLD Homes (Southeast), LLC.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lawrence",
-        "SITE_LOCATION": "0 Good Hope Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183210.01",
-        "LATITUDE": 35.2881,
-        "LONGITUDE": -87.3062,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.31516599999998,
-          35.23947700000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183505",
-        "PERMITTEE_NAME": "G & G Enterprises",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
+        "ISSUANCE_DATE": 1743724800000,
+        "EFFECTIVE_DATE": 1743724800000,
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Lawrence",
-        "SITE_LOCATION": "0 East Gaines Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183505",
-        "LATITUDE": 35.239477,
-        "LONGITUDE": -87.31516599999999,
-        "permit_status": "Pending"
+        "SITE_LOCATION": "SR-6 at Log Mile 27.03",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.041",
+        "LATITUDE": 35.328829999999996,
+        "LONGITUDE": -87.291263,
+        "permit_status": "Active"
       }
     }
   ]

@@ -6,32 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.82176899999996,
-          35.953786000000036
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122701",
-        "PERMITTEE_NAME": "Hunter Crowson",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Germantown Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122701",
-        "LATITUDE": 35.953786,
-        "LONGITUDE": -88.82176899999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.79841899999997,
           35.83204600000005
         ]
@@ -76,58 +50,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050654",
         "LATITUDE": 35.853595,
         "LONGITUDE": -88.92457499999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.85195299999998,
-          36.05387700000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122574",
-        "PERMITTEE_NAME": "Tim Cooper ",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "67 Davis Grove Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122574",
-        "LATITUDE": 36.053877,
-        "LONGITUDE": -88.851953,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.95102999999995,
-          35.971490000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122564",
-        "PERMITTEE_NAME": "City of Trenton",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "10th Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122564",
-        "LATITUDE": 35.971489999999996,
-        "LONGITUDE": -88.95103,
         "permit_status": "Active"
       }
     },
@@ -188,6 +110,578 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.88472199999995,
+          35.98277800000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "277048",
+        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1793577600000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1820880000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "437nw Trib-no. Fork Forked Deer",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277048",
+        "LATITUDE": 35.982777999999996,
+        "LONGITUDE": -88.884722,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.05309999999997,
+          35.93450100000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122727",
+        "PERMITTEE_NAME": "Hai Pham",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Brazil-Elliot Store Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122727",
+        "LATITUDE": 35.934501,
+        "LONGITUDE": -89.0531,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.73506199999997,
+          35.92549900000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122737",
+        "PERMITTEE_NAME": "Milan Special School District",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "7060 E VAN HOOK ST",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122737",
+        "LATITUDE": 35.925498999999995,
+        "LONGITUDE": -88.735062,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.08692099999996,
+          35.959156000000064
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122802",
+        "PERMITTEE_NAME": "Philly Farm LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "236 Tyree Loop Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122802",
+        "LATITUDE": 35.959156,
+        "LONGITUDE": -89.08692099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.03333299999997,
+          36.03555600000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "277030",
+        "PERMITTEE_NAME": "Gibson County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1675209600000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1768262400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "428se North Fork Forked Deer R",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277030",
+        "LATITUDE": 36.035556,
+        "LONGITUDE": -89.033333,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.78913199999994,
+          35.802242000000035
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122795",
+        "PERMITTEE_NAME": "Mohamed Hamoud",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "640 West Church Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122795",
+        "LATITUDE": 35.802242,
+        "LONGITUDE": -88.789132,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.78939699999995,
+          35.816031000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123050",
+        "PERMITTEE_NAME": "CROSSWYND PARTNERS",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "STEEPLECHASE DRIVE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123050",
+        "LATITUDE": 35.816030999999995,
+        "LONGITUDE": -88.789397,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.92949999999996,
+          35.82040000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.003",
+        "PERMITTEE_NAME": "Delta Contracting Company, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1769385600000,
+        "EFFECTIVE_DATE": 1769385600000,
+        "EXPIRATION_DATE": 1904947200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Hadley Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.003",
+        "LATITUDE": 35.8204,
+        "LONGITUDE": -88.9295,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.93031499999995,
+          35.849428000000046
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS19.066",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1558051200000,
+        "EFFECTIVE_DATE": 1575417600000,
+        "EXPIRATION_DATE": 1716076800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "State Industrial Access road serving project phoenix (Tyson Foods), Duffy Branch",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS19.066",
+        "LATITUDE": 35.849427999999996,
+        "LONGITUDE": -88.930315,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.78671599999996,
+          35.935658000000046
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123088",
+        "PERMITTEE_NAME": "Shady Hills LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "21 Trenton Hwy",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123088",
+        "LATITUDE": 35.935658,
+        "LONGITUDE": -88.786716,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.99499999999995,
+          36.07200000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR053116",
+        "PERMITTEE_NAME": "FCA, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1767139200000,
+        "EFFECTIVE_DATE": 1767139200000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "130 Parkview Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053116",
+        "LATITUDE": 36.072,
+        "LONGITUDE": -88.995,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.09157999999996,
+          35.87066900000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS26.010",
+        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1777939200000,
+        "EFFECTIVE_DATE": 1777939200000,
+        "EXPIRATION_DATE": 1935619200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Hall Hay Loop",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS26.010",
+        "LATITUDE": 35.870669,
+        "LONGITUDE": -89.09158,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.79540999999995,
+          35.92647400000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR059812",
+        "PERMITTEE_NAME": "Waste Solutions of Tennessee, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1762128000000,
+        "EFFECTIVE_DATE": 1762128000000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "128 Gold Medal Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059812",
+        "LATITUDE": 35.926474,
+        "LONGITUDE": -88.79540999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.09157999999996,
+          35.87066900000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123156",
+        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Hall Hay Loop",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123156",
+        "LATITUDE": 35.870669,
+        "LONGITUDE": -89.09158,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.77705899999995,
+          35.96378500000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR056011",
+        "PERMITTEE_NAME": "45 Auto & Truck Salvage",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761004800000,
+        "EFFECTIVE_DATE": 1761004800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "176 BRADFORD HWY",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056011",
+        "LATITUDE": 35.963785,
+        "LONGITUDE": -88.777059,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.75858299999999,
+          35.913042000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR051595",
+        "PERMITTEE_NAME": "Milan Box Corporation",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1765411200000,
+        "EFFECTIVE_DATE": 1765411200000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "2090 WEST VAN HOOK STREET",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051595",
+        "LATITUDE": 35.913042,
+        "LONGITUDE": -88.758583,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.10175999999996,
+          36.01026000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.063",
+        "PERMITTEE_NAME": "Gibson County Highway Department",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1756771200000,
+        "EFFECTIVE_DATE": 1756771200000,
+        "EXPIRATION_DATE": 1788393600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Gumwoods Road over Branch of Camp Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.063",
+        "LATITUDE": 36.010259999999995,
+        "LONGITUDE": -89.10176,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.79540999999995,
+          35.92647400000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123117",
+        "PERMITTEE_NAME": "Waste Solutions of Tennessee, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "128 Gold Medal Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123117",
+        "LATITUDE": 35.926474,
+        "LONGITUDE": -88.79540999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.85195299999998,
+          36.05387700000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122574",
+        "PERMITTEE_NAME": "Tim Cooper ",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "67 Davis Grove Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122574",
+        "LATITUDE": 36.053877,
+        "LONGITUDE": -88.851953,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.85195299999998,
+          36.05387700000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122541",
+        "PERMITTEE_NAME": "Tim Cooper",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "67 Davis Grove Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122541",
+        "LATITUDE": 36.053877,
+        "LONGITUDE": -88.851953,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.94980299999997,
+          35.94461400000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR059919",
+        "PERMITTEE_NAME": "Big Bend Galvanizing, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1762473600000,
+        "EFFECTIVE_DATE": 1762473600000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "1000 INDUSTRIAL PARK DRIVE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059919",
+        "LATITUDE": 35.944614,
+        "LONGITUDE": -88.949803,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.95102999999995,
+          35.971490000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122564",
+        "PERMITTEE_NAME": "City of Trenton",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "10th Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122564",
+        "LATITUDE": 35.971489999999996,
+        "LONGITUDE": -88.95103,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.79776899999996,
           35.82438600000006
         ]
@@ -206,136 +700,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122555",
         "LATITUDE": 35.824386,
         "LONGITUDE": -88.797769,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.05816399999998,
-          36.051661000000024
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122466",
-        "PERMITTEE_NAME": "Minu Yang",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Fisher Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122466",
-        "LATITUDE": 36.051660999999996,
-        "LONGITUDE": -89.05816399999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.71321499999999,
-          35.896768000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TN0000060",
-        "PERMITTEE_NAME": "United States Department of the Army",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "Individual",
-        "ISSUANCE_DATE": 1760918400000,
-        "EFFECTIVE_DATE": 1761955200000,
-        "EXPIRATION_DATE": 1919635200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Roughly the Southern 2/3 of the larger 22,000 acres of the Former Milan Army Arsenal site",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TN0000060",
-        "LATITUDE": 35.896768,
-        "LONGITUDE": -88.71321499999999,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.74948999999998,
-          35.88178000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNG110084",
-        "PERMITTEE_NAME": "Southern Concrete Products, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "RMCP",
-        "ISSUANCE_DATE": 1675123200000,
-        "EFFECTIVE_DATE": 1675209600000,
-        "EXPIRATION_DATE": 1824940800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "2500 Graball Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110084",
-        "LATITUDE": 35.88178,
-        "LONGITUDE": -88.74949,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.94599999999997,
-          35.94500000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR058884",
-        "PERMITTEE_NAME": "MacLean Power TN, L.L.C.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761436800000,
-        "EFFECTIVE_DATE": 1761436800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "1465 Industrial Park Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058884",
-        "LATITUDE": 35.945,
-        "LONGITUDE": -88.946,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.91381899999999,
-          35.83079100000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR050164",
-        "PERMITTEE_NAME": "Conagra Brands, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1755734400000,
-        "EFFECTIVE_DATE": 1755734400000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "1500 North Central Avenue",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050164",
-        "LATITUDE": 35.830791,
-        "LONGITUDE": -88.91381899999999,
         "permit_status": "Active"
       }
     },
@@ -370,6 +734,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.74948999999998,
+          35.88178000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNG110084",
+        "PERMITTEE_NAME": "Southern Concrete Products, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "RMCP",
+        "ISSUANCE_DATE": 1675123200000,
+        "EFFECTIVE_DATE": 1675209600000,
+        "EXPIRATION_DATE": 1824940800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "2500 Graball Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110084",
+        "LATITUDE": 35.88178,
+        "LONGITUDE": -88.74949,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.71321499999999,
+          35.896768000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TN0000060",
+        "PERMITTEE_NAME": "United States Department of the Army",
+        "PERMITTING_ACTION": "Pending",
+        "PERMIT_TYPE": "Individual",
+        "ISSUANCE_DATE": 1760918400000,
+        "EFFECTIVE_DATE": 1761955200000,
+        "EXPIRATION_DATE": 1919635200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Roughly the Southern 2/3 of the larger 22,000 acres of the Former Milan Army Arsenal site",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TN0000060",
+        "LATITUDE": 35.896768,
+        "LONGITUDE": -88.71321499999999,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.91381899999999,
+          35.83079100000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR050164",
+        "PERMITTEE_NAME": "Conagra Brands, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1755734400000,
+        "EFFECTIVE_DATE": 1755734400000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "1500 North Central Avenue",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050164",
+        "LATITUDE": 35.830791,
+        "LONGITUDE": -88.91381899999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.94599999999997,
+          35.94500000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR058884",
+        "PERMITTEE_NAME": "MacLean Power TN, L.L.C.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761436800000,
+        "EFFECTIVE_DATE": 1761436800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "1465 Industrial Park Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058884",
+        "LATITUDE": 35.945,
+        "LONGITUDE": -88.946,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.92761999999999,
           35.820790000000045
         ]
@@ -388,58 +856,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051930",
         "LATITUDE": 35.820789999999995,
         "LONGITUDE": -88.92761999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.75967999999995,
-          35.89333000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR051854",
-        "PERMITTEE_NAME": "ASSA ABLOY Entrance Systems US Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761955200000,
-        "EFFECTIVE_DATE": 1761955200000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "9159 Telecom Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051854",
-        "LATITUDE": 35.89333,
-        "LONGITUDE": -88.75968,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.95070999999996,
-          35.967910000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053098",
-        "PERMITTEE_NAME": "United Parcel Service - Trenton",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1758672000000,
-        "EFFECTIVE_DATE": 1758672000000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "605 West 10th Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053098",
-        "LATITUDE": 35.967909999999996,
-        "LONGITUDE": -88.95071,
         "permit_status": "Active"
       }
     },
@@ -500,32 +916,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.91532999999998,
-          35.81535800000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR050002",
-        "PERMITTEE_NAME": "Core Agri, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1762300800000,
-        "EFFECTIVE_DATE": 1762300800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "400 S. CENTRAL",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050002",
-        "LATITUDE": 35.815357999999996,
-        "LONGITUDE": -88.91533,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.97415999999998,
           35.95650800000004
         ]
@@ -558,44 +948,18 @@
       },
       "properties": {
         "PERMIT_NUMBER": "TNR051648",
-        "PERMITTEE_NAME": "THUNDERBIRD STAMPING LLC",
-        "PERMITTING_ACTION": "Pending",
+        "PERMITTEE_NAME": "Thunderbird Stamping LLC",
+        "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1759449600000,
-        "EFFECTIVE_DATE": 1759449600000,
+        "ISSUANCE_DATE": 1795132800000,
+        "EFFECTIVE_DATE": 1795132800000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Gibson",
-        "SITE_LOCATION": "1641 N. 9th Ave.",
+        "SITE_LOCATION": "1641 N. 9TH AVE",
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051648",
         "LATITUDE": 35.832457,
         "LONGITUDE": -88.922832,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.80471999999997,
-          35.81013000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR120532",
-        "PERMITTEE_NAME": "Bellagio Partners",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "165 Hwy 152 West",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120532",
-        "LATITUDE": 35.81013,
-        "LONGITUDE": -88.80471999999999,
         "permit_status": "Active"
       }
     },
@@ -630,24 +994,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.00516399999998,
-          36.07185400000003
+          -88.91532999999998,
+          35.81535800000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNB021563",
-        "PERMITTEE_NAME": "Dyer STP",
+        "PERMIT_NUMBER": "TNR050002",
+        "PERMITTEE_NAME": "Core Agri, Inc.",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Biosolids",
-        "ISSUANCE_DATE": 1757635200000,
-        "EFFECTIVE_DATE": 1757635200000,
-        "EXPIRATION_DATE": 1914364800000,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1762300800000,
+        "EFFECTIVE_DATE": 1762300800000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Gibson",
-        "SITE_LOCATION": "199 Becton Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNB021563",
-        "LATITUDE": 36.071854,
-        "LONGITUDE": -89.005164,
+        "SITE_LOCATION": "400 S. CENTRAL",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050002",
+        "LATITUDE": 35.815357999999996,
+        "LONGITUDE": -88.91533,
         "permit_status": "Active"
       }
     },
@@ -656,13 +1020,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.79555499999998,
-          35.84250000000003
+          -89.05816399999998,
+          36.051661000000024
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR120640",
-        "PERMITTEE_NAME": "Jerry Blurton, Jr.",
+        "PERMIT_NUMBER": "TNR122466",
+        "PERMITTEE_NAME": "Minu Yang",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -670,10 +1034,88 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Gibson",
-        "SITE_LOCATION": "Bobbit Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120640",
-        "LATITUDE": 35.8425,
-        "LONGITUDE": -88.795555,
+        "SITE_LOCATION": "Fisher Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122466",
+        "LATITUDE": 36.051660999999996,
+        "LONGITUDE": -89.05816399999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.80471999999997,
+          35.81013000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR120532",
+        "PERMITTEE_NAME": "Bellagio Partners",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "165 Hwy 152 West",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120532",
+        "LATITUDE": 35.81013,
+        "LONGITUDE": -88.80471999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.75967999999995,
+          35.89333000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR051854",
+        "PERMITTEE_NAME": "ASSA ABLOY Entrance Systems US Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761955200000,
+        "EFFECTIVE_DATE": 1761955200000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "9159 Telecom Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051854",
+        "LATITUDE": 35.89333,
+        "LONGITUDE": -88.75968,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.95070999999996,
+          35.967910000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR053098",
+        "PERMITTEE_NAME": "United Parcel Service - Trenton",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1758672000000,
+        "EFFECTIVE_DATE": 1758672000000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "605 West 10th Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053098",
+        "LATITUDE": 35.967909999999996,
+        "LONGITUDE": -88.95071,
         "permit_status": "Active"
       }
     },
@@ -708,13 +1150,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.79579999999999,
-          35.84160000000003
+          -88.79555499999998,
+          35.84250000000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR120465",
-        "PERMITTEE_NAME": "B&H Development",
+        "PERMIT_NUMBER": "TNR120640",
+        "PERMITTEE_NAME": "Jerry Blurton, Jr.",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -723,9 +1165,35 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Gibson",
         "SITE_LOCATION": "Bobbit Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120465",
-        "LATITUDE": 35.8416,
-        "LONGITUDE": -88.7958,
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120640",
+        "LATITUDE": 35.8425,
+        "LONGITUDE": -88.795555,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.00516399999998,
+          36.07185400000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNB021563",
+        "PERMITTEE_NAME": "Dyer STP",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Biosolids",
+        "ISSUANCE_DATE": 1757635200000,
+        "EFFECTIVE_DATE": 1757635200000,
+        "EXPIRATION_DATE": 1914364800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "199 Becton Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNB021563",
+        "LATITUDE": 36.071854,
+        "LONGITUDE": -89.005164,
         "permit_status": "Active"
       }
     },
@@ -752,6 +1220,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120325",
         "LATITUDE": 35.9,
         "LONGITUDE": -88.8,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.79579999999999,
+          35.84160000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR120465",
+        "PERMITTEE_NAME": "B&H Development",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Bobbit Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120465",
+        "LATITUDE": 35.8416,
+        "LONGITUDE": -88.7958,
         "permit_status": "Active"
       }
     },
@@ -882,318 +1376,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOPC00232",
         "LATITUDE": 36.074284999999996,
         "LONGITUDE": -89.088769,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.92805599999997,
-          35.91138900000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277041",
-        "PERMITTEE_NAME": "Gibson County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1771977600000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1800921600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437nw Trib-no. Fork Forked Deer",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277041",
-        "LATITUDE": 35.911389,
-        "LONGITUDE": -88.928056,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.79999999999995,
-          35.92500000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277042",
-        "PERMITTEE_NAME": "Dudley Kizer Scout Camp, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1768867200000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1861401600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437ne Trib-no. Fork Forked Deer",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277042",
-        "LATITUDE": 35.925000000000004,
-        "LONGITUDE": -88.8,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.78277799999995,
-          35.86194400000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277044",
-        "PERMITTEE_NAME": "Gibson County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1789344000000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1881360000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437se Trib-no. Fork Forked Deer",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277044",
-        "LATITUDE": 35.861944,
-        "LONGITUDE": -88.782778,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.93249999999995,
-          35.93333300000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277045",
-        "PERMITTEE_NAME": "Gibson County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1790812800000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1882569600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437nw Trib-no. Fork Forked Deer",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277045",
-        "LATITUDE": 35.933333,
-        "LONGITUDE": -88.9325,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.85555599999998,
-          35.949167000000045
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277046",
-        "PERMITTEE_NAME": "Gibson County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1790812800000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1882569600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437ne Trib-no. Fork Forked Deer",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277046",
-        "LATITUDE": 35.949166999999996,
-        "LONGITUDE": -88.85555599999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.87027799999998,
-          35.957778000000076
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277047",
-        "PERMITTEE_NAME": "John Stahlschmidt",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1635292800000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1726185600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437ne Trib-no. Fork Forked Deer",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277047",
-        "LATITUDE": 35.957778,
-        "LONGITUDE": -88.870278,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.80166699999995,
-          35.85472200000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277049",
-        "PERMITTEE_NAME": "Gibson County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1750204800000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1816646400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437se Trib-no. Fork Forked Deer",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277049",
-        "LATITUDE": 35.854721999999995,
-        "LONGITUDE": -88.801667,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.87305599999996,
-          35.81138900000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277050",
-        "PERMITTEE_NAME": "Forest Lake Homeowners Association",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1792540800000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1849910400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437se Trib-sugar Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277050",
-        "LATITUDE": 35.811389,
-        "LONGITUDE": -88.87305599999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.85249999999996,
-          35.982222000000036
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277052",
-        "PERMITTEE_NAME": "Gibson County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1771977600000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1863820800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437ne Trib-no. Fork Forked Deer",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277052",
-        "LATITUDE": 35.982222,
-        "LONGITUDE": -88.8525,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.89916699999998,
-          35.90333300000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277053",
-        "PERMITTEE_NAME": "Gibson County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1739145600000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1831766400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437nw Trib-no. Fork Forked Deer",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277053",
-        "LATITUDE": 35.903332999999996,
-        "LONGITUDE": -88.89916699999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.84333299999997,
-          35.910000000000025
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277054",
-        "PERMITTEE_NAME": "Gibson County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1748822400000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1839024000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437ne Trib-no. Fork Forked Deer",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277054",
-        "LATITUDE": 35.910000000000004,
-        "LONGITUDE": -88.843333,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.88222199999996,
-          35.88972200000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277056",
-        "PERMITTEE_NAME": "Gibson County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1707350400000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1799712000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437nw Trib-wallsmith Branch",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277056",
-        "LATITUDE": 35.889722,
-        "LONGITUDE": -88.882222,
         "permit_status": "Active"
       }
     },
@@ -1592,24 +1774,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.94431199999997,
-          35.986605000000054
+          -88.92805599999997,
+          35.91138900000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS17.051",
-        "PERMITTEE_NAME": "Trenton Light and Water",
+        "PERMIT_NUMBER": "277041",
+        "PERMITTEE_NAME": "Gibson County",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1494547200000,
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1771977600000,
         "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1652227200000,
+        "EXPIRATION_DATE": 1800921600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Gibson",
-        "SITE_LOCATION": "407 North College Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS17.051",
-        "LATITUDE": 35.986605,
-        "LONGITUDE": -88.944312,
+        "SITE_LOCATION": "437nw Trib-no. Fork Forked Deer",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277041",
+        "LATITUDE": 35.911389,
+        "LONGITUDE": -88.928056,
         "permit_status": "Active"
       }
     },
@@ -1618,24 +1800,284 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.80149499999999,
-          36.038580000000024
+          -88.79999999999995,
+          35.92500000000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "277027",
-        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
+        "PERMIT_NUMBER": "277042",
+        "PERMITTEE_NAME": "Dudley Kizer Scout Camp, Inc.",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1790640000000,
+        "ISSUANCE_DATE": 1768867200000,
         "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1847491200000,
+        "EXPIRATION_DATE": 1861401600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Gibson",
-        "SITE_LOCATION": "436se Bear Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277027",
-        "LATITUDE": 36.038579999999996,
-        "LONGITUDE": -88.801495,
+        "SITE_LOCATION": "437ne Trib-no. Fork Forked Deer",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277042",
+        "LATITUDE": 35.925000000000004,
+        "LONGITUDE": -88.8,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.78277799999995,
+          35.86194400000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "277044",
+        "PERMITTEE_NAME": "Gibson County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1789344000000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1881360000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "437se Trib-no. Fork Forked Deer",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277044",
+        "LATITUDE": 35.861944,
+        "LONGITUDE": -88.782778,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.93249999999995,
+          35.93333300000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "277045",
+        "PERMITTEE_NAME": "Gibson County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1790812800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1882569600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "437nw Trib-no. Fork Forked Deer",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277045",
+        "LATITUDE": 35.933333,
+        "LONGITUDE": -88.9325,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.85555599999998,
+          35.949167000000045
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "277046",
+        "PERMITTEE_NAME": "Gibson County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1790812800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1882569600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "437ne Trib-no. Fork Forked Deer",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277046",
+        "LATITUDE": 35.949166999999996,
+        "LONGITUDE": -88.85555599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.87027799999998,
+          35.957778000000076
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "277047",
+        "PERMITTEE_NAME": "John Stahlschmidt",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1635292800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1726185600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "437ne Trib-no. Fork Forked Deer",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277047",
+        "LATITUDE": 35.957778,
+        "LONGITUDE": -88.870278,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.80166699999995,
+          35.85472200000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "277049",
+        "PERMITTEE_NAME": "Gibson County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1750204800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1816646400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "437se Trib-no. Fork Forked Deer",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277049",
+        "LATITUDE": 35.854721999999995,
+        "LONGITUDE": -88.801667,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.87305599999996,
+          35.81138900000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "277050",
+        "PERMITTEE_NAME": "Forest Lake Homeowners Association",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1792540800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1849910400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "437se Trib-sugar Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277050",
+        "LATITUDE": 35.811389,
+        "LONGITUDE": -88.87305599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.85249999999996,
+          35.982222000000036
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "277052",
+        "PERMITTEE_NAME": "Gibson County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1771977600000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1863820800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "437ne Trib-no. Fork Forked Deer",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277052",
+        "LATITUDE": 35.982222,
+        "LONGITUDE": -88.8525,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.89916699999998,
+          35.90333300000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "277053",
+        "PERMITTEE_NAME": "Gibson County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1739145600000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1831766400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "437nw Trib-no. Fork Forked Deer",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277053",
+        "LATITUDE": 35.903332999999996,
+        "LONGITUDE": -88.89916699999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.84333299999997,
+          35.910000000000025
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "277054",
+        "PERMITTEE_NAME": "Gibson County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1748822400000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1839024000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "437ne Trib-no. Fork Forked Deer",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277054",
+        "LATITUDE": 35.910000000000004,
+        "LONGITUDE": -88.843333,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.88222199999996,
+          35.88972200000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "277056",
+        "PERMITTEE_NAME": "Gibson County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1707350400000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1799712000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "437nw Trib-wallsmith Branch",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277056",
+        "LATITUDE": 35.889722,
+        "LONGITUDE": -88.882222,
         "permit_status": "Active"
       }
     },
@@ -1670,24 +2112,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.79382999999996,
-          35.819240000000036
+          -88.80149499999999,
+          36.038580000000024
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122062",
-        "PERMITTEE_NAME": "Crosswynd Partners - Joel McAlexander and Shane McAlexander",
+        "PERMIT_NUMBER": "277027",
+        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1790640000000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1847491200000,
         "TERMINATION_DATE": null,
         "COUNTY": "Gibson",
-        "SITE_LOCATION": "Blackman Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122062",
-        "LATITUDE": 35.81924,
-        "LONGITUDE": -88.79383,
+        "SITE_LOCATION": "436se Bear Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277027",
+        "LATITUDE": 36.038579999999996,
+        "LONGITUDE": -88.801495,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.94431199999997,
+          35.986605000000054
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS17.051",
+        "PERMITTEE_NAME": "Trenton Light and Water",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1494547200000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1652227200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "407 North College Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS17.051",
+        "LATITUDE": 35.986605,
+        "LONGITUDE": -88.944312,
         "permit_status": "Active"
       }
     },
@@ -1714,6 +2182,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121973",
         "LATITUDE": 35.816030999999995,
         "LONGITUDE": -88.789397,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.79382999999996,
+          35.819240000000036
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122062",
+        "PERMITTEE_NAME": "Crosswynd Partners - Joel McAlexander and Shane McAlexander",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Blackman Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122062",
+        "LATITUDE": 35.81924,
+        "LONGITUDE": -88.79383,
         "permit_status": "Active"
       }
     },
@@ -1774,25 +2268,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.75885999999997,
-          35.89981000000006
+          -88.85975599999995,
+          36.05366900000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR059886",
-        "PERMITTEE_NAME": "HIXSON LUMBER COMPANY, LLC",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1649808000000,
-        "EFFECTIVE_DATE": 1649808000000,
-        "EXPIRATION_DATE": 1751241600000,
+        "PERMIT_NUMBER": "TNR122229",
+        "PERMITTEE_NAME": "Shade Farm LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Gibson",
-        "SITE_LOCATION": "7095 Telecom Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059886",
-        "LATITUDE": 35.899809999999995,
-        "LONGITUDE": -88.75886,
-        "permit_status": "Pending"
+        "SITE_LOCATION": "68 Davis Grove Road ",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122229",
+        "LATITUDE": 36.053669,
+        "LONGITUDE": -88.85975599999999,
+        "permit_status": "Active"
       }
     },
     {
@@ -1826,25 +2320,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.85975599999995,
-          36.05366900000007
+          -88.75885999999997,
+          35.89981000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122229",
-        "PERMITTEE_NAME": "Shade Farm LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_NUMBER": "TNR059886",
+        "PERMITTEE_NAME": "HIXSON LUMBER COMPANY, LLC",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1649808000000,
+        "EFFECTIVE_DATE": 1649808000000,
+        "EXPIRATION_DATE": 1751241600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Gibson",
-        "SITE_LOCATION": "68 Davis Grove Road ",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122229",
-        "LATITUDE": 36.053669,
-        "LONGITUDE": -88.85975599999999,
-        "permit_status": "Active"
+        "SITE_LOCATION": "7095 Telecom Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059886",
+        "LATITUDE": 35.899809999999995,
+        "LONGITUDE": -88.75886,
+        "permit_status": "Pending"
       }
     },
     {
@@ -1896,136 +2390,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122391",
         "LATITUDE": 36.083114,
         "LONGITUDE": -88.898056,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.82763099999994,
-          35.99454700000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122427",
-        "PERMITTEE_NAME": "4-L Broiler Farms LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "28 Concord Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122427",
-        "LATITUDE": 35.994547,
-        "LONGITUDE": -88.827631,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.75345399999998,
-          35.874495000000024
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122431",
-        "PERMITTEE_NAME": "McMillion Construction, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Denton Fly Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122431",
-        "LATITUDE": 35.874494999999996,
-        "LONGITUDE": -88.75345399999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.89777799999996,
-          35.90388900000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277051",
-        "PERMITTEE_NAME": "Gibson County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1739145600000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1831766400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437nw Trib-no. Fork Forked Deer",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277051",
-        "LATITUDE": 35.903889,
-        "LONGITUDE": -88.897778,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.78939699999995,
-          35.816031000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122349",
-        "PERMITTEE_NAME": "Crosswynd Partners - Joel McAlexander and Shane McAlexander",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "STEEPLECHASE DRIVE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122349",
-        "LATITUDE": 35.816030999999995,
-        "LONGITUDE": -88.789397,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.79899999999998,
-          35.824400000000026
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122379",
-        "PERMITTEE_NAME": "Koka Development, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Middle School Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122379",
-        "LATITUDE": 35.824400000000004,
-        "LONGITUDE": -88.799,
         "permit_status": "Active"
       }
     },
@@ -2086,13 +2450,117 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.88735799999995,
-          36.08198100000004
+          -88.82763099999994,
+          35.99454700000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122393",
-        "PERMITTEE_NAME": "Tuan Nguyen",
+        "PERMIT_NUMBER": "TNR122427",
+        "PERMITTEE_NAME": "4-L Broiler Farms LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "28 Concord Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122427",
+        "LATITUDE": 35.994547,
+        "LONGITUDE": -88.827631,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.75345399999998,
+          35.874495000000024
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122431",
+        "PERMITTEE_NAME": "McMillion Construction, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Denton Fly Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122431",
+        "LATITUDE": 35.874494999999996,
+        "LONGITUDE": -88.75345399999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.78939699999995,
+          35.816031000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122349",
+        "PERMITTEE_NAME": "Crosswynd Partners - Joel McAlexander and Shane McAlexander",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "STEEPLECHASE DRIVE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122349",
+        "LATITUDE": 35.816030999999995,
+        "LONGITUDE": -88.789397,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.79899999999998,
+          35.824400000000026
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122379",
+        "PERMITTEE_NAME": "Koka Development, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Middle School Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122379",
+        "LATITUDE": 35.824400000000004,
+        "LONGITUDE": -88.799,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.89195299999994,
+          36.08463900000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122392",
+        "PERMITTEE_NAME": "Philip Dang",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -2101,9 +2569,9 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Gibson",
         "SITE_LOCATION": "58 Davis Orr Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122393",
-        "LATITUDE": 36.081981,
-        "LONGITUDE": -88.88735799999999,
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122392",
+        "LATITUDE": 36.084638999999996,
+        "LONGITUDE": -88.891953,
         "permit_status": "Active"
       }
     },
@@ -2112,50 +2580,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.98727199999996,
-          35.89224000000007
+          -88.89777799999996,
+          35.90388900000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122479",
-        "PERMITTEE_NAME": "Katelyn Barker",
+        "PERMIT_NUMBER": "277051",
+        "PERMITTEE_NAME": "Gibson County",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1739145600000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1831766400000,
         "TERMINATION_DATE": null,
         "COUNTY": "Gibson",
-        "SITE_LOCATION": "Peter Smith Gravel Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122479",
-        "LATITUDE": 35.89224,
-        "LONGITUDE": -88.98727199999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.79555499999998,
-          35.84250000000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR121951.03",
-        "PERMITTEE_NAME": "David Bunney dba DTB Construction",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Bobbit Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121951.03",
-        "LATITUDE": 35.8425,
-        "LONGITUDE": -88.795555,
+        "SITE_LOCATION": "437nw Trib-no. Fork Forked Deer",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277051",
+        "LATITUDE": 35.903889,
+        "LONGITUDE": -88.897778,
         "permit_status": "Active"
       }
     },
@@ -2190,6 +2632,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.98727199999996,
+          35.89224000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122479",
+        "PERMITTEE_NAME": "Katelyn Barker",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Peter Smith Gravel Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122479",
+        "LATITUDE": 35.89224,
+        "LONGITUDE": -88.98727199999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.92949999999996,
           35.82040000000006
         ]
@@ -2216,13 +2684,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.89195299999994,
-          36.08463900000004
+          -88.79555499999998,
+          35.84250000000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122392",
-        "PERMITTEE_NAME": "Philip Dang",
+        "PERMIT_NUMBER": "TNR121951.03",
+        "PERMITTEE_NAME": "David Bunney dba DTB Construction",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Bobbit Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121951.03",
+        "LATITUDE": 35.8425,
+        "LONGITUDE": -88.795555,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.75034399999998,
+          35.93005900000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS24.098",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1727827200000,
+        "EFFECTIVE_DATE": 1727827200000,
+        "EXPIRATION_DATE": 1885507200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Salem Street, Bridge over Roe Creek LM 0.68 (IA)",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.098",
+        "LATITUDE": 35.930059,
+        "LONGITUDE": -88.750344,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.88735799999995,
+          36.08198100000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122393",
+        "PERMITTEE_NAME": "Tuan Nguyen",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -2231,9 +2751,451 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Gibson",
         "SITE_LOCATION": "58 Davis Orr Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122392",
-        "LATITUDE": 36.084638999999996,
-        "LONGITUDE": -88.891953,
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122393",
+        "LATITUDE": 36.081981,
+        "LONGITUDE": -88.88735799999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.79555499999998,
+          35.84250000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR121951.02",
+        "PERMITTEE_NAME": "Jeff Baker and Brad Presson",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Bobbit Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121951.02",
+        "LATITUDE": 35.8425,
+        "LONGITUDE": -88.795555,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.79124199999995,
+          36.00166000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122600",
+        "PERMITTEE_NAME": "Timmy Tran",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "439 Milan Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122600",
+        "LATITUDE": 36.00166,
+        "LONGITUDE": -88.791242,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.80536799999999,
+          35.82505900000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS22.146",
+        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1667779200000,
+        "EFFECTIVE_DATE": 1667779200000,
+        "EXPIRATION_DATE": 1825459200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "1387 Middle School Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.146",
+        "LATITUDE": 35.825058999999996,
+        "LONGITUDE": -88.805368,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.71321499999999,
+          35.896768000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNB000060",
+        "PERMITTEE_NAME": "United States Department of the Army",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Biosolids",
+        "ISSUANCE_DATE": 1665532800000,
+        "EFFECTIVE_DATE": 1665532800000,
+        "EXPIRATION_DATE": 1723680000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Roughly the Southern 2/3 of the larger 22,000 acres of the Former Milan Army Arsenal site",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNB000060",
+        "LATITUDE": 35.896768,
+        "LONGITUDE": -88.71321499999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.82176899999996,
+          35.953786000000036
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122701",
+        "PERMITTEE_NAME": "Hunter Crowson",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Germantown Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122701",
+        "LATITUDE": 35.953786,
+        "LONGITUDE": -88.82176899999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.85195299999998,
+          36.05387700000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122663",
+        "PERMITTEE_NAME": "Tim Cooper",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "67 Davis Grove Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122663",
+        "LATITUDE": 36.053877,
+        "LONGITUDE": -88.851953,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.80536799999999,
+          35.82505900000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122643",
+        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "1387 Middle School Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122643",
+        "LATITUDE": 35.825058999999996,
+        "LONGITUDE": -88.805368,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.78939699999995,
+          35.816031000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123217",
+        "PERMITTEE_NAME": "Crosswynd Partners",
+        "PERMITTING_ACTION": "Pending",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "STEEPLECHASE DRIVE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123217",
+        "LATITUDE": 35.816030999999995,
+        "LONGITUDE": -88.789397,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.01809999999995,
+          36.055540000000065
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.041",
+        "PERMITTEE_NAME": "Gibson County Highway Department",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1788134400000,
+        "EFFECTIVE_DATE": 1788134400000,
+        "EXPIRATION_DATE": 1819929600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Nee Road over Cow Creek and Overflow",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.041",
+        "LATITUDE": 36.05554,
+        "LONGITUDE": -89.0181,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.79098199999999,
+          35.810486000000026
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123175",
+        "PERMITTEE_NAME": "JACKSON ENERGY AUTHORITY",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "440 Blackmon St",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123175",
+        "LATITUDE": 35.810486,
+        "LONGITUDE": -88.790982,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.78353099999998,
+          35.80254300000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123167",
+        "PERMITTEE_NAME": "Casey's Marketing Company",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "503 West Church Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123167",
+        "LATITUDE": 35.802543,
+        "LONGITUDE": -88.783531,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.93105399999996,
+          35.976729000000034
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123182",
+        "PERMITTEE_NAME": "Kentucky Lake Oil Company",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "US-45 Bypass",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123182",
+        "LATITUDE": 35.976729,
+        "LONGITUDE": -88.93105399999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.10175999999996,
+          36.01026000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.062",
+        "PERMITTEE_NAME": "Gibson County Highway Department",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1756771200000,
+        "EFFECTIVE_DATE": 1756771200000,
+        "EXPIRATION_DATE": 1788480000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Gumwoods Road over Branch of Camp Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.062",
+        "LATITUDE": 36.010259999999995,
+        "LONGITUDE": -89.10176,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.81009999999998,
+          36.07400000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.073",
+        "PERMITTEE_NAME": "West Tennessee Railroad Authority",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1757894400000,
+        "EFFECTIVE_DATE": 1757894400000,
+        "EXPIRATION_DATE": 1789430400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Bridge at MP 437.0 on the West TN Railroad IC Line",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.073",
+        "LATITUDE": 36.074000000000005,
+        "LONGITUDE": -88.8101,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.89084299999996,
+          35.84029300000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123053",
+        "PERMITTEE_NAME": "HPQ Properties, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Old Gibson Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123053",
+        "LATITUDE": 35.840292999999996,
+        "LONGITUDE": -88.89084299999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.07122999999996,
+          36.05087000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.044",
+        "PERMITTEE_NAME": "Gibson County Highway Department",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1788480000000,
+        "EFFECTIVE_DATE": 1788566400000,
+        "EXPIRATION_DATE": 1819929600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Old Dyersburg Road Bridge Over Drainage Ditch ",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.044",
+        "LATITUDE": 36.050869999999996,
+        "LONGITUDE": -89.07123,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.89000799999997,
+          35.83420600000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123036",
+        "PERMITTEE_NAME": "Liberty Lake Construction and Development",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Gibson",
+        "SITE_LOCATION": "Presbyterian Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123036",
+        "LATITUDE": 35.834206,
+        "LONGITUDE": -88.890008,
         "permit_status": "Active"
       }
     },
@@ -2287,32 +3249,6 @@
         "LATITUDE": 35.887606999999996,
         "LONGITUDE": -88.763812,
         "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.10175999999996,
-          36.01026000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.063",
-        "PERMITTEE_NAME": "Gibson County Highway Department",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1756771200000,
-        "EFFECTIVE_DATE": 1756771200000,
-        "EXPIRATION_DATE": 1788393600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Gumwoods Road over Branch of Camp Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.063",
-        "LATITUDE": 36.010259999999995,
-        "LONGITUDE": -89.10176,
-        "permit_status": "Active"
       }
     },
     {
@@ -2416,942 +3352,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122992",
         "LATITUDE": 35.794756,
         "LONGITUDE": -88.788253,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.78671599999996,
-          35.935658000000046
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123088",
-        "PERMITTEE_NAME": "Shady Hills LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "21 Trenton Hwy",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123088",
-        "LATITUDE": 35.935658,
-        "LONGITUDE": -88.786716,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.81009999999998,
-          36.07400000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.073",
-        "PERMITTEE_NAME": "West Tennessee Railroad Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1757894400000,
-        "EFFECTIVE_DATE": 1757894400000,
-        "EXPIRATION_DATE": 1789430400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Bridge at MP 437.0 on the West TN Railroad IC Line",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.073",
-        "LATITUDE": 36.074000000000005,
-        "LONGITUDE": -88.8101,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.77705899999995,
-          35.96378500000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR056011",
-        "PERMITTEE_NAME": "45 Auto & Truck Salvage",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761004800000,
-        "EFFECTIVE_DATE": 1761004800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "176 BRADFORD HWY",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056011",
-        "LATITUDE": 35.963785,
-        "LONGITUDE": -88.777059,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.79555499999998,
-          35.84250000000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR121951.02",
-        "PERMITTEE_NAME": "Jeff Baker and Brad Presson",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Bobbit Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121951.02",
-        "LATITUDE": 35.8425,
-        "LONGITUDE": -88.795555,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.88472199999995,
-          35.98277800000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277048",
-        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1793577600000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1820880000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "437nw Trib-no. Fork Forked Deer",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277048",
-        "LATITUDE": 35.982777999999996,
-        "LONGITUDE": -88.884722,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.10175999999996,
-          36.01026000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.062",
-        "PERMITTEE_NAME": "Gibson County Highway Department",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1756771200000,
-        "EFFECTIVE_DATE": 1756771200000,
-        "EXPIRATION_DATE": 1788480000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Gumwoods Road over Branch of Camp Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.062",
-        "LATITUDE": 36.010259999999995,
-        "LONGITUDE": -89.10176,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.89000799999997,
-          35.83420600000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123036",
-        "PERMITTEE_NAME": "Liberty Lake Construction and Development",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Presbyterian Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123036",
-        "LATITUDE": 35.834206,
-        "LONGITUDE": -88.890008,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.89084299999996,
-          35.84029300000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123053",
-        "PERMITTEE_NAME": "HPQ Properties, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Old Gibson Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123053",
-        "LATITUDE": 35.840292999999996,
-        "LONGITUDE": -88.89084299999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.08692099999996,
-          35.959156000000064
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122802",
-        "PERMITTEE_NAME": "Philly Farm LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "236 Tyree Loop Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122802",
-        "LATITUDE": 35.959156,
-        "LONGITUDE": -89.08692099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.94980299999997,
-          35.94461400000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR059919",
-        "PERMITTEE_NAME": "Big Bend Galvanizing, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1762473600000,
-        "EFFECTIVE_DATE": 1762473600000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "1000 INDUSTRIAL PARK DRIVE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059919",
-        "LATITUDE": 35.944614,
-        "LONGITUDE": -88.949803,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.79124199999995,
-          36.00166000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122600",
-        "PERMITTEE_NAME": "Timmy Tran",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "439 Milan Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122600",
-        "LATITUDE": 36.00166,
-        "LONGITUDE": -88.791242,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.80536799999999,
-          35.82505900000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.146",
-        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1667779200000,
-        "EFFECTIVE_DATE": 1667779200000,
-        "EXPIRATION_DATE": 1825459200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "1387 Middle School Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.146",
-        "LATITUDE": 35.825058999999996,
-        "LONGITUDE": -88.805368,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.03333299999997,
-          36.03555600000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "277030",
-        "PERMITTEE_NAME": "Gibson County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1675209600000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1768262400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "428se North Fork Forked Deer R",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:277030",
-        "LATITUDE": 36.035556,
-        "LONGITUDE": -89.033333,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.80536799999999,
-          35.82505900000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122643",
-        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "1387 Middle School Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122643",
-        "LATITUDE": 35.825058999999996,
-        "LONGITUDE": -88.805368,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.93031499999995,
-          35.849428000000046
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS19.066",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1558051200000,
-        "EFFECTIVE_DATE": 1575417600000,
-        "EXPIRATION_DATE": 1716076800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "State Industrial Access road serving project phoenix (Tyson Foods), Duffy Branch",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS19.066",
-        "LATITUDE": 35.849427999999996,
-        "LONGITUDE": -88.930315,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.05309999999997,
-          35.93450100000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122727",
-        "PERMITTEE_NAME": "Hai Pham",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Brazil-Elliot Store Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122727",
-        "LATITUDE": 35.934501,
-        "LONGITUDE": -89.0531,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.73506199999997,
-          35.92549900000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122737",
-        "PERMITTEE_NAME": "Milan Special School District",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "7060 E VAN HOOK ST",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122737",
-        "LATITUDE": 35.925498999999995,
-        "LONGITUDE": -88.735062,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.85195299999998,
-          36.05387700000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122541",
-        "PERMITTEE_NAME": "Tim Cooper",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "67 Davis Grove Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122541",
-        "LATITUDE": 36.053877,
-        "LONGITUDE": -88.851953,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.09157999999996,
-          35.87066900000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123156",
-        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Hall Hay Loop",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123156",
-        "LATITUDE": 35.870669,
-        "LONGITUDE": -89.09158,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.75858299999999,
-          35.913042000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR051595",
-        "PERMITTEE_NAME": "Milan Box Corporation",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1765411200000,
-        "EFFECTIVE_DATE": 1765411200000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "2090 WEST VAN HOOK STREET",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051595",
-        "LATITUDE": 35.913042,
-        "LONGITUDE": -88.758583,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.01809999999995,
-          36.055540000000065
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2602.041",
-        "PERMITTEE_NAME": "Gibson County Highway Department",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1788134400000,
-        "EFFECTIVE_DATE": 1788134400000,
-        "EXPIRATION_DATE": 1819929600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Nee Road over Cow Creek and Overflow",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.041",
-        "LATITUDE": 36.05554,
-        "LONGITUDE": -89.0181,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.79540999999995,
-          35.92647400000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123117",
-        "PERMITTEE_NAME": "Waste Solutions of Tennessee, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "128 Gold Medal Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123117",
-        "LATITUDE": 35.926474,
-        "LONGITUDE": -88.79540999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.79540999999995,
-          35.92647400000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR059812",
-        "PERMITTEE_NAME": "Waste Solutions of Tennessee, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1762128000000,
-        "EFFECTIVE_DATE": 1762128000000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "128 Gold Medal Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059812",
-        "LATITUDE": 35.926474,
-        "LONGITUDE": -88.79540999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.71321499999999,
-          35.896768000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNB000060",
-        "PERMITTEE_NAME": "United States Department of the Army",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Biosolids",
-        "ISSUANCE_DATE": 1665532800000,
-        "EFFECTIVE_DATE": 1665532800000,
-        "EXPIRATION_DATE": 1723680000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Roughly the Southern 2/3 of the larger 22,000 acres of the Former Milan Army Arsenal site",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNB000060",
-        "LATITUDE": 35.896768,
-        "LONGITUDE": -88.71321499999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.85195299999998,
-          36.05387700000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122663",
-        "PERMITTEE_NAME": "Tim Cooper",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "67 Davis Grove Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122663",
-        "LATITUDE": 36.053877,
-        "LONGITUDE": -88.851953,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.78939699999995,
-          35.816031000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123217",
-        "PERMITTEE_NAME": "Crosswynd Partners",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "STEEPLECHASE DRIVE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123217",
-        "LATITUDE": 35.816030999999995,
-        "LONGITUDE": -88.789397,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.78353099999998,
-          35.80254300000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123167",
-        "PERMITTEE_NAME": "Casey's Marketing Company",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "503 West Church Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123167",
-        "LATITUDE": 35.802543,
-        "LONGITUDE": -88.783531,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.93105399999996,
-          35.976729000000034
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123182",
-        "PERMITTEE_NAME": "Kentucky Lake Oil Company",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "US-45 Bypass",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123182",
-        "LATITUDE": 35.976729,
-        "LONGITUDE": -88.93105399999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.07122999999996,
-          36.05087000000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2602.044",
-        "PERMITTEE_NAME": "Gibson County Highway Department",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1788480000000,
-        "EFFECTIVE_DATE": 1788566400000,
-        "EXPIRATION_DATE": 1819929600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Old Dyersburg Road Bridge Over Drainage Ditch ",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.044",
-        "LATITUDE": 36.050869999999996,
-        "LONGITUDE": -89.07123,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.78939699999995,
-          35.816031000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123050",
-        "PERMITTEE_NAME": "CROSSWYND PARTNERS",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "STEEPLECHASE DRIVE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123050",
-        "LATITUDE": 35.816030999999995,
-        "LONGITUDE": -88.789397,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.09157999999996,
-          35.87066900000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS26.010",
-        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1777939200000,
-        "EFFECTIVE_DATE": 1777939200000,
-        "EXPIRATION_DATE": 1935619200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Hall Hay Loop",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS26.010",
-        "LATITUDE": 35.870669,
-        "LONGITUDE": -89.09158,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.92949999999996,
-          35.82040000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2602.003",
-        "PERMITTEE_NAME": "Delta Contracting Company, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1769385600000,
-        "EFFECTIVE_DATE": 1769385600000,
-        "EXPIRATION_DATE": 1904947200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Hadley Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.003",
-        "LATITUDE": 35.8204,
-        "LONGITUDE": -88.9295,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.79098199999999,
-          35.810486000000026
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123175",
-        "PERMITTEE_NAME": "JACKSON ENERGY AUTHORITY",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "440 Blackmon St",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123175",
-        "LATITUDE": 35.810486,
-        "LONGITUDE": -88.790982,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.99499999999995,
-          36.07200000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053116",
-        "PERMITTEE_NAME": "FCA, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1767139200000,
-        "EFFECTIVE_DATE": 1767139200000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "130 Parkview Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053116",
-        "LATITUDE": 36.072,
-        "LONGITUDE": -88.995,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.78913199999994,
-          35.802242000000035
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122795",
-        "PERMITTEE_NAME": "Mohamed Hamoud",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "640 West Church Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122795",
-        "LATITUDE": 35.802242,
-        "LONGITUDE": -88.789132,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.75034399999998,
-          35.93005900000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS24.098",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1727827200000,
-        "EFFECTIVE_DATE": 1727827200000,
-        "EXPIRATION_DATE": 1885507200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Gibson",
-        "SITE_LOCATION": "Salem Street, Bridge over Roe Creek LM 0.68 (IA)",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.098",
-        "LATITUDE": 35.930059,
-        "LONGITUDE": -88.750344,
         "permit_status": "Active"
       }
     }
