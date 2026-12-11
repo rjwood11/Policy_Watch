@@ -6,84 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.26322699999997,
-          35.594209000000035
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122796",
-        "PERMITTEE_NAME": "Town of Stanton",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "25 Lafayette Ave N",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122796",
-        "LATITUDE": 35.594209,
-        "LONGITUDE": -89.263227,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.23129099999994,
-          35.606561000000056
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123059",
-        "PERMITTEE_NAME": "WTN Properties",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "580 Morgan St.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123059",
-        "LATITUDE": 35.606561,
-        "LONGITUDE": -89.231291,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.41409599999997,
-          35.73213700000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS25.210",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1766102400000,
-        "EFFECTIVE_DATE": 1766102400000,
-        "EXPIRATION_DATE": 1923782400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "SR-180, Forked Deer Road, Bridge Replacements over Overflow and Otter Creek, L.M 2.61 and 2.74",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.210",
-        "LATITUDE": 35.732137,
-        "LONGITUDE": -89.414096,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -89.43455699999998,
           35.43676400000004
         ]
@@ -110,6 +32,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -89.25058499999994,
+          35.600847000000044
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122887",
+        "PERMITTEE_NAME": "Steve Correa",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "415 Penny Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122887",
+        "LATITUDE": 35.600847,
+        "LONGITUDE": -89.250585,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -89.40337499999998,
           35.45780600000006
         ]
@@ -128,6 +76,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122720",
         "LATITUDE": 35.457806,
         "LONGITUDE": -89.403375,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.23129099999994,
+          35.606561000000056
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123059",
+        "PERMITTEE_NAME": "WTN Properties",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "580 Morgan St.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123059",
+        "LATITUDE": 35.606561,
+        "LONGITUDE": -89.231291,
         "permit_status": "Active"
       }
     },
@@ -214,6 +188,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -89.39349999999996,
+          35.75170000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS25.148",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1754265600000,
+        "EFFECTIVE_DATE": 1754265600000,
+        "EXPIRATION_DATE": 1911945600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "SR-180 Bridge Replacements over Lost Creek and Overflow, L.M. 4.75 and 4.57",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.148",
+        "LATITUDE": 35.7517,
+        "LONGITUDE": -89.3935,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.41948399999995,
+          35.41997100000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR051431",
+        "PERMITTEE_NAME": "SK On Tennessee, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1783382400000,
+        "EFFECTIVE_DATE": 1783382400000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "2022 BATTERY PARK DRIVE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051431",
+        "LATITUDE": 35.419971,
+        "LONGITUDE": -89.419484,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.41409599999997,
+          35.73213700000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS25.210",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1766102400000,
+        "EFFECTIVE_DATE": 1766102400000,
+        "EXPIRATION_DATE": 1923782400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "SR-180, Forked Deer Road, Bridge Replacements over Overflow and Otter Creek, L.M 2.61 and 2.74",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.210",
+        "LATITUDE": 35.732137,
+        "LONGITUDE": -89.414096,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -89.25931699999995,
           35.55315400000006
         ]
@@ -232,6 +284,84 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123147",
         "LATITUDE": 35.553154,
         "LONGITUDE": -89.259317,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.27169999999995,
+          35.58705900000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR050025",
+        "PERMITTEE_NAME": "CKS Packaging, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1775692800000,
+        "EFFECTIVE_DATE": 1775692800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "540 Hill Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050025",
+        "LATITUDE": 35.587058999999996,
+        "LONGITUDE": -89.27170000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.43455699999998,
+          35.43676400000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS21.238",
+        "PERMITTEE_NAME": "Ford Motor Company",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1647907200000,
+        "EFFECTIVE_DATE": 1647907200000,
+        "EXPIRATION_DATE": 1805587200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "101 Fredonia Loop",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.238",
+        "LATITUDE": 35.436764,
+        "LONGITUDE": -89.434557,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.33583299999998,
+          35.435556000000076
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNG830266",
+        "PERMITTEE_NAME": "ATC Group Services, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "UST",
+        "ISSUANCE_DATE": 1701993600000,
+        "EFFECTIVE_DATE": 1701993600000,
+        "EXPIRATION_DATE": 1853884800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "815 Dancyville Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG830266",
+        "LATITUDE": 35.435556,
+        "LONGITUDE": -89.335833,
         "permit_status": "Active"
       }
     },
@@ -292,110 +422,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.39349999999996,
-          35.75170000000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS25.148",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1754265600000,
-        "EFFECTIVE_DATE": 1754265600000,
-        "EXPIRATION_DATE": 1911945600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "SR-180 Bridge Replacements over Lost Creek and Overflow, L.M. 4.75 and 4.57",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.148",
-        "LATITUDE": 35.7517,
-        "LONGITUDE": -89.3935,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.27169999999995,
-          35.58705900000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR050025",
-        "PERMITTEE_NAME": "CKS Packaging, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1775692800000,
-        "EFFECTIVE_DATE": 1775692800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "540 Hill Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050025",
-        "LATITUDE": 35.587058999999996,
-        "LONGITUDE": -89.27170000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.33583299999998,
-          35.435556000000076
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNG830266",
-        "PERMITTEE_NAME": "ATC Group Services, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "UST",
-        "ISSUANCE_DATE": 1701993600000,
-        "EFFECTIVE_DATE": 1701993600000,
-        "EXPIRATION_DATE": 1853884800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "815 Dancyville Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG830266",
-        "LATITUDE": 35.435556,
-        "LONGITUDE": -89.335833,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.43455699999998,
-          35.43676400000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS21.238",
-        "PERMITTEE_NAME": "Ford Motor Company",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1647907200000,
-        "EFFECTIVE_DATE": 1647907200000,
-        "EXPIRATION_DATE": 1805587200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "101 Fredonia Loop",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.238",
-        "LATITUDE": 35.436764,
-        "LONGITUDE": -89.434557,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -89.23917199999994,
           35.60314800000003
         ]
@@ -415,32 +441,6 @@
         "LATITUDE": 35.603148,
         "LONGITUDE": -89.239172,
         "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.26701399999996,
-          35.58832700000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053911",
-        "PERMITTEE_NAME": "SIMMONS LOGGING LLC",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1595116800000,
-        "EFFECTIVE_DATE": 1595203200000,
-        "EXPIRATION_DATE": 1751241600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "444 West Powell",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053911",
-        "LATITUDE": 35.588327,
-        "LONGITUDE": -89.26701399999999,
-        "permit_status": "Pending"
       }
     },
     {
@@ -500,25 +500,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.39599999999996,
-          35.46300000000008
+          -89.26701399999996,
+          35.58832700000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNG110375",
-        "PERMITTEE_NAME": "SEMO Operating Company, LLC DBA B.T. Redi-Mix",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "RMCP",
-        "ISSUANCE_DATE": 1668556800000,
-        "EFFECTIVE_DATE": 1669852800000,
-        "EXPIRATION_DATE": 1824940800000,
+        "PERMIT_NUMBER": "TNR053911",
+        "PERMITTEE_NAME": "SIMMONS LOGGING LLC",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1595116800000,
+        "EFFECTIVE_DATE": 1595203200000,
+        "EXPIRATION_DATE": 1751241600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Haywood",
-        "SITE_LOCATION": "229 Pond Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110375",
-        "LATITUDE": 35.463,
-        "LONGITUDE": -89.396,
-        "permit_status": "Active"
+        "SITE_LOCATION": "444 West Powell",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053911",
+        "LATITUDE": 35.588327,
+        "LONGITUDE": -89.26701399999999,
+        "permit_status": "Pending"
       }
     },
     {
@@ -552,6 +552,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -89.39599999999996,
+          35.46300000000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNG110375",
+        "PERMITTEE_NAME": "SEMO Operating Company, LLC DBA B.T. Redi-Mix",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "RMCP",
+        "ISSUANCE_DATE": 1668556800000,
+        "EFFECTIVE_DATE": 1669852800000,
+        "EXPIRATION_DATE": 1824940800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "229 Pond Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110375",
+        "LATITUDE": 35.463,
+        "LONGITUDE": -89.396,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -89.22999999999996,
           35.59800000000007
         ]
@@ -570,32 +596,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058960",
         "LATITUDE": 35.598,
         "LONGITUDE": -89.23,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.22559999999999,
-          35.60510000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR121917",
-        "PERMITTEE_NAME": "City of Brownsville",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "Blackwood Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121917",
-        "LATITUDE": 35.6051,
-        "LONGITUDE": -89.2256,
         "permit_status": "Active"
       }
     },
@@ -734,6 +734,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -89.19799999999998,
+          35.54150000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR059301",
+        "PERMITTEE_NAME": "Tennessee Valley Authority (TVA)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1758844800000,
+        "EFFECTIVE_DATE": 1758844800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "948 Beech Grove Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059301",
+        "LATITUDE": 35.5415,
+        "LONGITUDE": -89.19800000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.22559999999999,
+          35.60510000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR121917",
+        "PERMITTEE_NAME": "City of Brownsville",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "Blackwood Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121917",
+        "LATITUDE": 35.6051,
+        "LONGITUDE": -89.2256,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -89.15805599999999,
           35.614167000000066
         ]
@@ -778,58 +830,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.086",
         "LATITUDE": 35.58508,
         "LONGITUDE": -89.09371,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.19799999999998,
-          35.54150000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR059301",
-        "PERMITTEE_NAME": "Tennessee Valley Authority (TVA)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1758844800000,
-        "EFFECTIVE_DATE": 1758844800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "948 Beech Grove Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059301",
-        "LATITUDE": 35.5415,
-        "LONGITUDE": -89.19800000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.29280099999994,
-          35.60474300000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS18.072",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1525046400000,
-        "EFFECTIVE_DATE": 1525046400000,
-        "EXPIRATION_DATE": 1682812800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "SR-19 Brownsville Bypass from East of SR-87 to West of Windrow Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS18.072",
-        "LATITUDE": 35.604743,
-        "LONGITUDE": -89.292801,
         "permit_status": "Active"
       }
     },
@@ -890,24 +890,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.24621999999994,
-          35.58747000000005
+          -89.29280099999994,
+          35.60474300000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122247",
-        "PERMITTEE_NAME": "Rodney Gaines",
+        "PERMIT_NUMBER": "NRS18.072",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1525046400000,
+        "EFFECTIVE_DATE": 1525046400000,
+        "EXPIRATION_DATE": 1682812800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Haywood",
-        "SITE_LOCATION": "1326 E. Jefferson St.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122247",
-        "LATITUDE": 35.587469999999996,
-        "LONGITUDE": -89.24622,
+        "SITE_LOCATION": "SR-19 Brownsville Bypass from East of SR-87 to West of Windrow Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS18.072",
+        "LATITUDE": 35.604743,
+        "LONGITUDE": -89.292801,
         "permit_status": "Active"
       }
     },
@@ -935,6 +935,32 @@
         "LATITUDE": 35.519712,
         "LONGITUDE": -89.340086,
         "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.24621999999994,
+          35.58747000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122247",
+        "PERMITTEE_NAME": "Rodney Gaines",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "1326 E. Jefferson St.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122247",
+        "LATITUDE": 35.587469999999996,
+        "LONGITUDE": -89.24622,
+        "permit_status": "Active"
       }
     },
     {
@@ -1020,13 +1046,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.25058499999994,
-          35.600847000000044
+          -89.26322699999997,
+          35.594209000000035
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122887",
-        "PERMITTEE_NAME": "Steve Correa",
+        "PERMIT_NUMBER": "TNR122796",
+        "PERMITTEE_NAME": "Town of Stanton",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1034,62 +1060,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Haywood",
-        "SITE_LOCATION": "415 Penny Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122887",
-        "LATITUDE": 35.600847,
-        "LONGITUDE": -89.250585,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.09022899999997,
-          35.58365800000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "SOP-22020",
-        "PERMITTEE_NAME": "Gulab Waste Services, Inc.",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "SOP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "9740 Hwy 70",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOP-22020",
-        "LATITUDE": 35.583658,
-        "LONGITUDE": -89.090229,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.27789999999999,
-          35.60340000000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122665",
-        "PERMITTEE_NAME": "AJA Sol LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "Key Corner Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122665",
-        "LATITUDE": 35.6034,
-        "LONGITUDE": -89.2779,
+        "SITE_LOCATION": "25 Lafayette Ave N",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122796",
+        "LATITUDE": 35.594209,
+        "LONGITUDE": -89.263227,
         "permit_status": "Active"
       }
     },
@@ -1116,58 +1090,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122868",
         "LATITUDE": 35.584648,
         "LONGITUDE": -89.243096,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.45793399999997,
-          35.63129600000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123221",
-        "PERMITTEE_NAME": "LPL Solar LLC",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "1801 Allen Cox Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123221",
-        "LATITUDE": 35.631296,
-        "LONGITUDE": -89.457934,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.46599999999995,
-          35.405200000000036
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.256",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1713830400000,
-        "EFFECTIVE_DATE": 1742860800000,
-        "EXPIRATION_DATE": 1871510400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "Free Flow Interstate Access to Proposed Site on New Routes Connecting I-40 to SR's 1, 59 and 22",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.256",
-        "LATITUDE": 35.4052,
-        "LONGITUDE": -89.46600000000001,
         "permit_status": "Active"
       }
     },
@@ -1207,6 +1129,32 @@
         ]
       },
       "properties": {
+        "PERMIT_NUMBER": "NR2502.060",
+        "PERMITTEE_NAME": "Haywood County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1758499200000,
+        "EFFECTIVE_DATE": 1758499200000,
+        "EXPIRATION_DATE": 1790035200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "Fredonia Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.060",
+        "LATITUDE": 35.426435,
+        "LONGITUDE": -89.43772799999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.43772799999994,
+          35.426435000000026
+        ]
+      },
+      "properties": {
         "PERMIT_NUMBER": "TNR123097",
         "PERMITTEE_NAME": "Haywood County, Tennessee",
         "PERMITTING_ACTION": "Active",
@@ -1228,25 +1176,103 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.43772799999994,
-          35.426435000000026
+          -89.46599999999995,
+          35.405200000000036
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2502.060",
-        "PERMITTEE_NAME": "Haywood County",
+        "PERMIT_NUMBER": "NRS22.256",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1758499200000,
-        "EFFECTIVE_DATE": 1758499200000,
-        "EXPIRATION_DATE": 1790035200000,
+        "ISSUANCE_DATE": 1713830400000,
+        "EFFECTIVE_DATE": 1742860800000,
+        "EXPIRATION_DATE": 1871510400000,
         "TERMINATION_DATE": null,
         "COUNTY": "Haywood",
-        "SITE_LOCATION": "Fredonia Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.060",
-        "LATITUDE": 35.426435,
-        "LONGITUDE": -89.43772799999999,
+        "SITE_LOCATION": "Free Flow Interstate Access to Proposed Site on New Routes Connecting I-40 to SR's 1, 59 and 22",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.256",
+        "LATITUDE": 35.4052,
+        "LONGITUDE": -89.46600000000001,
         "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.27789999999999,
+          35.60340000000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122665",
+        "PERMITTEE_NAME": "AJA Sol LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "Key Corner Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122665",
+        "LATITUDE": 35.6034,
+        "LONGITUDE": -89.2779,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.09022899999997,
+          35.58365800000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "SOP-22020",
+        "PERMITTEE_NAME": "Gulab Waste Services, Inc.",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "SOP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "9740 Hwy 70",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOP-22020",
+        "LATITUDE": 35.583658,
+        "LONGITUDE": -89.090229,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.45793399999997,
+          35.63129600000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123221",
+        "PERMITTEE_NAME": "LPL Solar LLC",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "1801 Allen Cox Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123221",
+        "LATITUDE": 35.631296,
+        "LONGITUDE": -89.457934,
+        "permit_status": "Pending"
       }
     },
     {
@@ -1280,32 +1306,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.24795799999998,
-          35.56605500000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123184",
-        "PERMITTEE_NAME": "Haywood County Schools",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "0 Anderson Avenue",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123184",
-        "LATITUDE": 35.566055,
-        "LONGITUDE": -89.247958,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -89.46599999999995,
           35.405200000000036
         ]
@@ -1324,32 +1324,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192365",
         "LATITUDE": 35.4052,
         "LONGITUDE": -89.46600000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.41948399999995,
-          35.41997100000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR051431",
-        "PERMITTEE_NAME": "SK On Tennessee, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1783382400000,
-        "EFFECTIVE_DATE": 1783382400000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Haywood",
-        "SITE_LOCATION": "2022 BATTERY PARK DRIVE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051431",
-        "LATITUDE": 35.419971,
-        "LONGITUDE": -89.419484,
         "permit_status": "Active"
       }
     },
@@ -1402,6 +1376,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123082",
         "LATITUDE": 35.426435,
         "LONGITUDE": -89.43772799999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.24795799999998,
+          35.56605500000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123184",
+        "PERMITTEE_NAME": "Haywood County Schools",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Haywood",
+        "SITE_LOCATION": "0 Anderson Avenue",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123184",
+        "LATITUDE": 35.566055,
+        "LONGITUDE": -89.247958,
         "permit_status": "Active"
       }
     }

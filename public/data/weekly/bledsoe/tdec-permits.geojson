@@ -11,7 +11,7 @@
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR114146",
+        "PERMIT_NUMBER": "TNR114255",
         "PERMITTEE_NAME": "David Burns",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
@@ -21,7 +21,7 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Bledsoe",
         "SITE_LOCATION": "Simmons Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114146",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114255",
         "LATITUDE": 35.591446999999995,
         "LONGITUDE": -85.265519,
         "permit_status": "Active"
@@ -32,39 +32,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.19599199999999,
-          35.595094000000074
+          -85.32666699999999,
+          35.50072700000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNB025054",
-        "PERMITTEE_NAME": "Pikeville STP",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Biosolids",
-        "ISSUANCE_DATE": 1405468800000,
-        "EFFECTIVE_DATE": 1405468800000,
-        "EXPIRATION_DATE": 1556582400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "2290 Main Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNB025054",
-        "LATITUDE": 35.595093999999996,
-        "LONGITUDE": -85.19599199999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.22765899999996,
-          35.64858000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR114170",
-        "PERMITTEE_NAME": "Bruce Bayless",
+        "PERMIT_NUMBER": "TNR114321",
+        "PERMITTEE_NAME": "Matt McBride",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -72,114 +46,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "530 Sievers Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114170",
-        "LATITUDE": 35.648579999999995,
-        "LONGITUDE": -85.227659,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.11504799999994,
-          35.572583000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.080",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1695254400000,
-        "EFFECTIVE_DATE": 1695254400000,
-        "EXPIRATION_DATE": 1853020800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "Bledsoe County, SR-30, LM 17.85 - SIA Serving Southern Valley",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.080",
-        "LATITUDE": 35.572583,
-        "LONGITUDE": -85.115048,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.31177999999994,
-          35.482800000000054
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.344",
-        "PERMITTEE_NAME": "Craig Fuller",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1717027200000,
-        "EFFECTIVE_DATE": 1716940800000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "3229 Old State Hwy 28",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.344",
-        "LATITUDE": 35.482800000000005,
-        "LONGITUDE": -85.31178,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.19299999999998,
-          35.59500000000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR114086",
-        "PERMITTEE_NAME": "City of Pikeville",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "25 Municipal Drive, P.O. Box 225",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114086",
-        "LATITUDE": 35.595,
-        "LONGITUDE": -85.193,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.22501499999998,
-          35.68401300000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2601.006",
-        "PERMITTEE_NAME": "Aviagen North America, Inc",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1772150400000,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "Bradley Wyatt Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2601.006",
-        "LATITUDE": 35.684013,
-        "LONGITUDE": -85.225015,
+        "SITE_LOCATION": "1316 Canyon Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114321",
+        "LATITUDE": 35.500727,
+        "LONGITUDE": -85.326667,
         "permit_status": "Active"
       }
     },
@@ -214,76 +84,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.24466399999994,
-          35.39261200000004
+          -85.19599199999999,
+          35.595094000000074
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR114609",
-        "PERMITTEE_NAME": "Bear Custom Homes & Remodeling LLC",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "633 Snowy Ln",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114609",
-        "LATITUDE": 35.392612,
-        "LONGITUDE": -85.244664,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.22501499999998,
-          35.68401300000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR114555",
-        "PERMITTEE_NAME": "Aviagen North America, INC.",
+        "PERMIT_NUMBER": "TNB025054",
+        "PERMITTEE_NAME": "Pikeville STP",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "Biosolids",
+        "ISSUANCE_DATE": 1405468800000,
+        "EFFECTIVE_DATE": 1405468800000,
+        "EXPIRATION_DATE": 1556582400000,
         "TERMINATION_DATE": null,
         "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "Bradley Wyatt Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114555",
-        "LATITUDE": 35.684013,
-        "LONGITUDE": -85.225015,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.22501499999998,
-          35.68401300000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR114625",
-        "PERMITTEE_NAME": "Aviagen North America, INC.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "Bradley Wyatt Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114625",
-        "LATITUDE": 35.684013,
-        "LONGITUDE": -85.225015,
+        "SITE_LOCATION": "2290 Main Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNB025054",
+        "LATITUDE": 35.595093999999996,
+        "LONGITUDE": -85.19599199999999,
         "permit_status": "Active"
       }
     },
@@ -344,6 +162,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.22501499999998,
+          35.68401300000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR114625",
+        "PERMITTEE_NAME": "Aviagen North America, INC.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Bledsoe",
+        "SITE_LOCATION": "Bradley Wyatt Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114625",
+        "LATITUDE": 35.684013,
+        "LONGITUDE": -85.225015,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.24466399999994,
+          35.39261200000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR114609",
+        "PERMITTEE_NAME": "Bear Custom Homes & Remodeling LLC",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Bledsoe",
+        "SITE_LOCATION": "633 Snowy Ln",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114609",
+        "LATITUDE": 35.392612,
+        "LONGITUDE": -85.244664,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.22501499999998,
+          35.68401300000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2601.006",
+        "PERMITTEE_NAME": "Aviagen North America, Inc",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1772150400000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Bledsoe",
+        "SITE_LOCATION": "Bradley Wyatt Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2601.006",
+        "LATITUDE": 35.684013,
+        "LONGITUDE": -85.225015,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.29506799999996,
           35.44417200000004
         ]
@@ -362,6 +258,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR113765",
         "LATITUDE": 35.444172,
         "LONGITUDE": -85.295068,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.22501499999998,
+          35.68401300000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR114555",
+        "PERMITTEE_NAME": "Aviagen North America, INC.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Bledsoe",
+        "SITE_LOCATION": "Bradley Wyatt Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114555",
+        "LATITUDE": 35.684013,
+        "LONGITUDE": -85.225015,
         "permit_status": "Active"
       }
     },
@@ -682,24 +604,206 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.31781799999999,
-          35.46911000000006
+          -85.11504799999994,
+          35.572583000000066
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR050294",
-        "PERMITTEE_NAME": "Hamilton Consulting & Construction, LLC dba J. Paul Smith Construction",
+        "PERMIT_NUMBER": "NRS23.080",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1762128000000,
-        "EFFECTIVE_DATE": 1762128000000,
-        "EXPIRATION_DATE": 1909008000000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1695254400000,
+        "EFFECTIVE_DATE": 1695254400000,
+        "EXPIRATION_DATE": 1853020800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "149 HOWARD BEAVERT ROAD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050294",
-        "LATITUDE": 35.46911,
-        "LONGITUDE": -85.317818,
+        "SITE_LOCATION": "Bledsoe County, SR-30, LM 17.85 - SIA Serving Southern Valley",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.080",
+        "LATITUDE": 35.572583,
+        "LONGITUDE": -85.115048,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.19299999999998,
+          35.59500000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR114086",
+        "PERMITTEE_NAME": "City of Pikeville",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Bledsoe",
+        "SITE_LOCATION": "25 Municipal Drive, P.O. Box 225",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114086",
+        "LATITUDE": 35.595,
+        "LONGITUDE": -85.193,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.22765899999996,
+          35.64858000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR114170",
+        "PERMITTEE_NAME": "Bruce Bayless",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Bledsoe",
+        "SITE_LOCATION": "530 Sievers Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114170",
+        "LATITUDE": 35.648579999999995,
+        "LONGITUDE": -85.227659,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.31177999999994,
+          35.482800000000054
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR113954",
+        "PERMITTEE_NAME": "The Fields at Fall Creek, LLC",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Bledsoe",
+        "SITE_LOCATION": "3229 Old State Hwy 28",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR113954",
+        "LATITUDE": 35.482800000000005,
+        "LONGITUDE": -85.31178,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.26475199999999,
+          35.53431100000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2201.083",
+        "PERMITTEE_NAME": "Carolyn Douglas",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Bledsoe",
+        "SITE_LOCATION": "29307 US 127",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2201.083",
+        "LATITUDE": 35.534310999999995,
+        "LONGITUDE": -85.264752,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.26551899999998,
+          35.59144700000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR114146",
+        "PERMITTEE_NAME": "David Burns",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Bledsoe",
+        "SITE_LOCATION": "Simmons Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114146",
+        "LATITUDE": 35.591446999999995,
+        "LONGITUDE": -85.265519,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.31177999999994,
+          35.482800000000054
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS23.344",
+        "PERMITTEE_NAME": "Craig Fuller",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1717027200000,
+        "EFFECTIVE_DATE": 1716940800000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Bledsoe",
+        "SITE_LOCATION": "3229 Old State Hwy 28",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.344",
+        "LATITUDE": 35.482800000000005,
+        "LONGITUDE": -85.31178,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.30882099999997,
+          35.51025600000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR114494",
+        "PERMITTEE_NAME": "SW2 Holdings",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Bledsoe",
+        "SITE_LOCATION": "1665 Lusk Loop Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114494",
+        "LATITUDE": 35.510256,
+        "LONGITUDE": -85.308821,
         "permit_status": "Active"
       }
     },
@@ -734,128 +838,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.26475199999999,
-          35.53431100000006
+          -85.31781799999999,
+          35.46911000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2201.083",
-        "PERMITTEE_NAME": "Carolyn Douglas",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "29307 US 127",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2201.083",
-        "LATITUDE": 35.534310999999995,
-        "LONGITUDE": -85.264752,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.31177999999994,
-          35.482800000000054
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR113954",
-        "PERMITTEE_NAME": "The Fields at Fall Creek, LLC",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "3229 Old State Hwy 28",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR113954",
-        "LATITUDE": 35.482800000000005,
-        "LONGITUDE": -85.31178,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.26551899999998,
-          35.59144700000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR114255",
-        "PERMITTEE_NAME": "David Burns",
+        "PERMIT_NUMBER": "TNR050294",
+        "PERMITTEE_NAME": "Hamilton Consulting & Construction, LLC dba J. Paul Smith Construction",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1762128000000,
+        "EFFECTIVE_DATE": 1762128000000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "Simmons Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114255",
-        "LATITUDE": 35.591446999999995,
-        "LONGITUDE": -85.265519,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.32666699999999,
-          35.50072700000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR114321",
-        "PERMITTEE_NAME": "Matt McBride",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "1316 Canyon Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114321",
-        "LATITUDE": 35.500727,
-        "LONGITUDE": -85.326667,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.12493799999999,
-          35.59872000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR114694",
-        "PERMITTEE_NAME": "Pete Scerbo",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "455 MUDDY BRANCH RD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114694",
-        "LATITUDE": 35.59872,
-        "LONGITUDE": -85.124938,
+        "SITE_LOCATION": "149 HOWARD BEAVERT ROAD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050294",
+        "LATITUDE": 35.46911,
+        "LONGITUDE": -85.317818,
         "permit_status": "Active"
       }
     },
@@ -942,13 +942,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.30882099999997,
-          35.51025600000003
+          -85.12493799999999,
+          35.59872000000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR114494",
-        "PERMITTEE_NAME": "SW2 Holdings",
+        "PERMIT_NUMBER": "TNR114694",
+        "PERMITTEE_NAME": "Pete Scerbo",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -956,10 +956,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Bledsoe",
-        "SITE_LOCATION": "1665 Lusk Loop Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114494",
-        "LATITUDE": 35.510256,
-        "LONGITUDE": -85.308821,
+        "SITE_LOCATION": "455 MUDDY BRANCH RD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR114694",
+        "LATITUDE": 35.59872,
+        "LONGITUDE": -85.124938,
         "permit_status": "Active"
       }
     }

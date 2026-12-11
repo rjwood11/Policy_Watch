@@ -32,136 +32,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.11740099999997,
-          35.809537000000034
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2307.96",
-        "PERMITTEE_NAME": "Deborah B Weldon",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Cannon",
-        "SITE_LOCATION": "1306 Hollis Creek Rd ",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2307.96",
-        "LATITUDE": 35.809537,
-        "LONGITUDE": -86.117401,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.95662799999997,
-          35.80085900000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172526",
-        "PERMITTEE_NAME": "Town of Woodbury",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Cannon",
-        "SITE_LOCATION": "Short Mountain Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172526",
-        "LATITUDE": 35.800858999999996,
-        "LONGITUDE": -85.956628,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.08703499999996,
-          35.74771800000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172527",
-        "PERMITTEE_NAME": "Town of Woodbury",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Cannon",
-        "SITE_LOCATION": "Petty Gap Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172527",
-        "LATITUDE": 35.747718,
-        "LONGITUDE": -86.087035,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.93526299999996,
-          35.82414200000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2307.86",
-        "PERMITTEE_NAME": "John Prince",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1694390400000,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Cannon",
-        "SITE_LOCATION": "727 Will Daniel Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2307.86",
-        "LATITUDE": 35.824142,
-        "LONGITUDE": -85.93526299999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.08703499999996,
-          35.74771800000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2307.76",
-        "PERMITTEE_NAME": "Town of Woodbury",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1691539200000,
-        "EFFECTIVE_DATE": 1691539200000,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Cannon",
-        "SITE_LOCATION": "Petty Gap Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2307.76",
-        "LATITUDE": 35.747718,
-        "LONGITUDE": -86.087035,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -86.07299899999998,
           35.82938200000007
         ]
@@ -180,58 +50,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.187",
         "LATITUDE": 35.829381999999995,
         "LONGITUDE": -86.072999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.17689699999994,
-          35.82757400000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS25.117",
-        "PERMITTEE_NAME": "Tennessee Wildlife Federation (TWF)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1763078400000,
-        "EFFECTIVE_DATE": 1763078400000,
-        "EXPIRATION_DATE": 1920758400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Cannon",
-        "SITE_LOCATION": "1966 READYVILLE ST",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.117",
-        "LATITUDE": 35.827574,
-        "LONGITUDE": -86.176897,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.08344499999998,
-          35.818291000000045
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172458",
-        "PERMITTEE_NAME": "Ray Patrick",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Cannon",
-        "SITE_LOCATION": "164 Sunny Slope Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172458",
-        "LATITUDE": 35.818290999999995,
-        "LONGITUDE": -86.083445,
         "permit_status": "Active"
       }
     },
@@ -266,13 +84,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.17689699999994,
-          35.82757400000003
+          -86.08344499999998,
+          35.818291000000045
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172808",
-        "PERMITTEE_NAME": "Tennessee Wildlife Federation",
+        "PERMIT_NUMBER": "TNR172458",
+        "PERMITTEE_NAME": "Ray Patrick",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -280,10 +98,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Cannon",
-        "SITE_LOCATION": "1966 READYVILLE ST",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172808",
-        "LATITUDE": 35.827574,
-        "LONGITUDE": -86.176897,
+        "SITE_LOCATION": "164 Sunny Slope Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172458",
+        "LATITUDE": 35.818290999999995,
+        "LONGITUDE": -86.083445,
         "permit_status": "Active"
       }
     },
@@ -318,6 +136,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -86.17689699999994,
+          35.82757400000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172808",
+        "PERMITTEE_NAME": "Tennessee Wildlife Federation",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Cannon",
+        "SITE_LOCATION": "1966 READYVILLE ST",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172808",
+        "LATITUDE": 35.827574,
+        "LONGITUDE": -86.176897,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -86.09454199999999,
           35.92239100000006
         ]
@@ -336,6 +180,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.129",
         "LATITUDE": 35.922391,
         "LONGITUDE": -86.09454199999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.17689699999994,
+          35.82757400000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS25.117",
+        "PERMITTEE_NAME": "Tennessee Wildlife Federation (TWF)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1763078400000,
+        "EFFECTIVE_DATE": 1763078400000,
+        "EXPIRATION_DATE": 1920758400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Cannon",
+        "SITE_LOCATION": "1966 READYVILLE ST",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.117",
+        "LATITUDE": 35.827574,
+        "LONGITUDE": -86.176897,
         "permit_status": "Active"
       }
     },
@@ -552,13 +422,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.08429999999998,
-          35.82790000000006
+          -85.93526299999996,
+          35.82414200000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172626",
-        "PERMITTEE_NAME": "Frank Throneberry",
+        "PERMIT_NUMBER": "NR2307.86",
+        "PERMITTEE_NAME": "John Prince",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1694390400000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Cannon",
+        "SITE_LOCATION": "727 Will Daniel Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2307.86",
+        "LATITUDE": 35.824142,
+        "LONGITUDE": -85.93526299999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.08703499999996,
+          35.74771800000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172527",
+        "PERMITTEE_NAME": "Town of Woodbury",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -566,10 +462,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Cannon",
-        "SITE_LOCATION": "MASON CT",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172626",
-        "LATITUDE": 35.8279,
-        "LONGITUDE": -86.0843,
+        "SITE_LOCATION": "Petty Gap Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172527",
+        "LATITUDE": 35.747718,
+        "LONGITUDE": -86.087035,
         "permit_status": "Active"
       }
     },
@@ -578,25 +474,51 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.11285999999996,
-          35.82317000000006
+          -86.08703499999996,
+          35.74771800000008
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2607.74",
-        "PERMITTEE_NAME": "Shane Gannon- Town of Woodbury",
+        "PERMIT_NUMBER": "NR2307.76",
+        "PERMITTEE_NAME": "Town of Woodbury",
         "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1691539200000,
+        "EFFECTIVE_DATE": 1691539200000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Cannon",
+        "SITE_LOCATION": "Petty Gap Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2307.76",
+        "LATITUDE": 35.747718,
+        "LONGITUDE": -86.087035,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.11740099999997,
+          35.809537000000034
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2307.96",
+        "PERMITTEE_NAME": "Deborah B Weldon",
+        "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1794787200000,
-        "EXPIRATION_DATE": 1905033600000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Cannon",
-        "SITE_LOCATION": "Nearest 1604 Murfreesboro Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.74",
-        "LATITUDE": 35.82317,
-        "LONGITUDE": -86.11286,
-        "permit_status": "Active"
+        "SITE_LOCATION": "1306 Hollis Creek Rd ",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2307.96",
+        "LATITUDE": 35.809537,
+        "LONGITUDE": -86.117401,
+        "permit_status": "Pending"
       }
     },
     {
@@ -604,24 +526,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.05152599999997,
-          35.81794200000007
+          -86.10951099999994,
+          35.952575000000024
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2607.67",
-        "PERMITTEE_NAME": "Gary Nichols",
+        "PERMIT_NUMBER": "NR2507.113",
+        "PERMITTEE_NAME": "Earl Wayne Hancock- Cannon County Hwy Department",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1793664000000,
-        "EFFECTIVE_DATE": 1793664000000,
+        "ISSUANCE_DATE": 1760313600000,
+        "EFFECTIVE_DATE": 1760313600000,
         "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Cannon",
-        "SITE_LOCATION": "203 Creekside Ln",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.67",
-        "LATITUDE": 35.817941999999995,
-        "LONGITUDE": -86.051526,
+        "SITE_LOCATION": "nearest 511 Marshall Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.113",
+        "LATITUDE": 35.952574999999996,
+        "LONGITUDE": -86.109511,
         "permit_status": "Active"
       }
     },
@@ -656,128 +578,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.10951099999994,
-          35.952575000000024
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2507.113",
-        "PERMITTEE_NAME": "Earl Wayne Hancock- Cannon County Hwy Department",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1760313600000,
-        "EFFECTIVE_DATE": 1760313600000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Cannon",
-        "SITE_LOCATION": "nearest 511 Marshall Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.113",
-        "LATITUDE": 35.952574999999996,
-        "LONGITUDE": -86.109511,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.10959999999994,
-          35.952600000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2607.32",
-        "PERMITTEE_NAME": "Middle Tennessee Natural Gas",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1780358400000,
-        "EFFECTIVE_DATE": 1780358400000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Cannon",
-        "SITE_LOCATION": "Between 418 and 511 Marshall Creek Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.32",
-        "LATITUDE": 35.952600000000004,
-        "LONGITUDE": -86.1096,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -86.11285999999996,
           35.82317000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2607.34",
-        "PERMITTEE_NAME": "Cannon County Highway Department",
+        "PERMIT_NUMBER": "NR2607.74",
+        "PERMITTEE_NAME": "Shane Gannon- Town of Woodbury",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1780876800000,
-        "EFFECTIVE_DATE": 1780876800000,
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1794787200000,
         "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Cannon",
         "SITE_LOCATION": "Nearest 1604 Murfreesboro Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.34",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.74",
         "LATITUDE": 35.82317,
         "LONGITUDE": -86.11286,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.95831999999996,
-          35.84501000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2607.56",
-        "PERMITTEE_NAME": "Earl Wayne Hancock- Cannon County Highway Department",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1788134400000,
-        "EFFECTIVE_DATE": 1788134400000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Cannon",
-        "SITE_LOCATION": "Between 4933 & 5063 Stones River Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.56",
-        "LATITUDE": 35.845009999999995,
-        "LONGITUDE": -85.95832,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.07676699999996,
-          35.82477200000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172857",
-        "PERMITTEE_NAME": "Cannon County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Cannon",
-        "SITE_LOCATION": "Lehman St",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172857",
-        "LATITUDE": 35.824771999999996,
-        "LONGITUDE": -86.07676699999999,
         "permit_status": "Active"
       }
     },
@@ -830,6 +648,162 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172748",
         "LATITUDE": 35.827131,
         "LONGITUDE": -86.08664999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.05152599999997,
+          35.81794200000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2607.67",
+        "PERMITTEE_NAME": "Gary Nichols",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1793664000000,
+        "EFFECTIVE_DATE": 1793664000000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Cannon",
+        "SITE_LOCATION": "203 Creekside Ln",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.67",
+        "LATITUDE": 35.817941999999995,
+        "LONGITUDE": -86.051526,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.11285999999996,
+          35.82317000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2607.34",
+        "PERMITTEE_NAME": "Cannon County Highway Department",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1780876800000,
+        "EFFECTIVE_DATE": 1780876800000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Cannon",
+        "SITE_LOCATION": "Nearest 1604 Murfreesboro Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.34",
+        "LATITUDE": 35.82317,
+        "LONGITUDE": -86.11286,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.07676699999996,
+          35.82477200000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172857",
+        "PERMITTEE_NAME": "Cannon County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Cannon",
+        "SITE_LOCATION": "Lehman St",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172857",
+        "LATITUDE": 35.824771999999996,
+        "LONGITUDE": -86.07676699999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.95831999999996,
+          35.84501000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2607.56",
+        "PERMITTEE_NAME": "Earl Wayne Hancock- Cannon County Highway Department",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1788134400000,
+        "EFFECTIVE_DATE": 1788134400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Cannon",
+        "SITE_LOCATION": "Between 4933 & 5063 Stones River Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.56",
+        "LATITUDE": 35.845009999999995,
+        "LONGITUDE": -85.95832,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.10959999999994,
+          35.952600000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2607.32",
+        "PERMITTEE_NAME": "Middle Tennessee Natural Gas",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1780358400000,
+        "EFFECTIVE_DATE": 1780358400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Cannon",
+        "SITE_LOCATION": "Between 418 and 511 Marshall Creek Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.32",
+        "LATITUDE": 35.952600000000004,
+        "LONGITUDE": -86.1096,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.08429999999998,
+          35.82790000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172626",
+        "PERMITTEE_NAME": "Frank Throneberry",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Cannon",
+        "SITE_LOCATION": "MASON CT",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172626",
+        "LATITUDE": 35.8279,
+        "LONGITUDE": -86.0843,
         "permit_status": "Active"
       }
     }

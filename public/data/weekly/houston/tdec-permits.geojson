@@ -6,58 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.66944499999994,
-          36.294751000000076
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS24.241",
-        "PERMITTEE_NAME": "Sunoco Logistics Engineering",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1773273600000,
-        "EFFECTIVE_DATE": 1773273600000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Houston",
-        "SITE_LOCATION": "Old Ike Ross Hollow Rd.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.241",
-        "LATITUDE": 36.294751,
-        "LONGITUDE": -87.669445,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.60913399999998,
-          36.30450200000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.013",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1674432000000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Houston",
-        "SITE_LOCATION": "75 Feet South from Jim Clark Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.013",
-        "LATITUDE": 36.304502,
-        "LONGITUDE": -87.609134,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -87.82742299999995,
           36.258650000000046
         ]
@@ -110,24 +58,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.67076499999996,
-          36.366730000000075
+          -87.83129999999994,
+          36.26030000000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2304.130",
-        "PERMITTEE_NAME": "City of Erin",
+        "PERMIT_NUMBER": "NR2504.229",
+        "PERMITTEE_NAME": "Houston County Highway Department",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1683676800000,
+        "ISSUANCE_DATE": 1756771200000,
+        "EFFECTIVE_DATE": 1756771200000,
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Houston",
-        "SITE_LOCATION": "Buckeye Road & Old Scott Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2304.130",
-        "LATITUDE": 36.36673,
-        "LONGITUDE": -87.670765,
+        "SITE_LOCATION": "Whiteoak Road over Whiteoak Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2504.229",
+        "LATITUDE": 36.2603,
+        "LONGITUDE": -87.8313,
         "permit_status": "Active"
       }
     },
@@ -162,24 +110,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.83129999999994,
-          36.26030000000003
+          -87.60913399999998,
+          36.30450200000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2504.229",
-        "PERMITTEE_NAME": "Houston County Highway Department",
+        "PERMIT_NUMBER": "NRS23.013",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1756771200000,
-        "EFFECTIVE_DATE": 1756771200000,
-        "EXPIRATION_DATE": null,
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1674432000000,
+        "EXPIRATION_DATE": 1743984000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Houston",
-        "SITE_LOCATION": "Whiteoak Road over Whiteoak Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2504.229",
-        "LATITUDE": 36.2603,
-        "LONGITUDE": -87.8313,
+        "SITE_LOCATION": "75 Feet South from Jim Clark Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.013",
+        "LATITUDE": 36.304502,
+        "LONGITUDE": -87.609134,
         "permit_status": "Active"
       }
     },
@@ -206,6 +154,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR248804",
         "LATITUDE": 36.296324999999996,
         "LONGITUDE": -87.60678899999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.67076499999996,
+          36.366730000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2304.130",
+        "PERMITTEE_NAME": "City of Erin",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1683676800000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Houston",
+        "SITE_LOCATION": "Buckeye Road & Old Scott Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2304.130",
+        "LATITUDE": 36.36673,
+        "LONGITUDE": -87.670765,
         "permit_status": "Active"
       }
     },
@@ -422,32 +396,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.66104099999995,
-          36.29007900000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.003",
-        "PERMITTEE_NAME": "Laura Bea Sullivan",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1647907200000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Houston",
-        "SITE_LOCATION": "1375 Bateman Branch Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.003",
-        "LATITUDE": 36.290079,
-        "LONGITUDE": -87.661041,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -87.55256399999996,
           36.32748000000004
         ]
@@ -500,24 +448,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.65963599999998,
-          36.35890400000005
+          -87.80967999999996,
+          36.311840000000075
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR249226",
-        "PERMITTEE_NAME": "Johnsonville TVA Employees Credit Union",
+        "PERMIT_NUMBER": "NRS22.282",
+        "PERMITTEE_NAME": "Clint Reynolds",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
+        "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "EFFECTIVE_DATE": 1670198400000,
+        "EXPIRATION_DATE": 1743984000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Houston",
-        "SITE_LOCATION": "Hwy 149",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR249226",
-        "LATITUDE": 36.358903999999995,
-        "LONGITUDE": -87.65963599999999,
+        "SITE_LOCATION": "4147 Highway 147",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.282",
+        "LATITUDE": 36.31184,
+        "LONGITUDE": -87.80968,
         "permit_status": "Active"
       }
     },
@@ -552,24 +500,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.80967999999996,
-          36.311840000000075
+          -87.66104099999995,
+          36.29007900000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS22.282",
-        "PERMITTEE_NAME": "Clint Reynolds",
+        "PERMIT_NUMBER": "NRS22.003",
+        "PERMITTEE_NAME": "Laura Bea Sullivan",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1670198400000,
+        "EFFECTIVE_DATE": 1647907200000,
         "EXPIRATION_DATE": 1743984000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Houston",
-        "SITE_LOCATION": "4147 Highway 147",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.282",
-        "LATITUDE": 36.31184,
-        "LONGITUDE": -87.80968,
+        "SITE_LOCATION": "1375 Bateman Branch Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.003",
+        "LATITUDE": 36.290079,
+        "LONGITUDE": -87.661041,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.65963599999998,
+          36.35890400000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR249226",
+        "PERMITTEE_NAME": "Johnsonville TVA Employees Credit Union",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Houston",
+        "SITE_LOCATION": "Hwy 149",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR249226",
+        "LATITUDE": 36.358903999999995,
+        "LONGITUDE": -87.65963599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.66944499999994,
+          36.294751000000076
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS24.241",
+        "PERMITTEE_NAME": "Sunoco Logistics Engineering",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1773273600000,
+        "EFFECTIVE_DATE": 1773273600000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Houston",
+        "SITE_LOCATION": "Old Ike Ross Hollow Rd.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.241",
+        "LATITUDE": 36.294751,
+        "LONGITUDE": -87.669445,
         "permit_status": "Active"
       }
     }

@@ -6,13 +6,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.39730299999997,
-          35.99902400000008
+          -88.44346299999995,
+          36.008542000000034
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122948",
-        "PERMITTEE_NAME": "Jacob Smothers",
+        "PERMIT_NUMBER": "TNR122787",
+        "PERMITTEE_NAME": "Lake Area Sewer System Improvements",
         "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -20,10 +20,10 @@
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "Veterans Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122948",
-        "LATITUDE": 35.999024,
-        "LONGITUDE": -88.397303,
+        "SITE_LOCATION": "SR-22 Bypass",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122787",
+        "LATITUDE": 36.008542,
+        "LONGITUDE": -88.443463,
         "permit_status": "Pending"
       }
     },
@@ -32,25 +32,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.27971599999995,
-          35.82459300000005
+          -88.22599999999994,
+          35.966000000000065
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122820",
-        "PERMITTEE_NAME": "Alexandria Burleson",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_NUMBER": "097035",
+        "PERMITTEE_NAME": "Covia Solutions LLC",
+        "PERMITTING_ACTION": "Pending",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1740485966000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1832112000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "Rainey Cemetery Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122820",
-        "LATITUDE": 35.824593,
-        "LONGITUDE": -88.279716,
-        "permit_status": "Active"
+        "SITE_LOCATION": "Sand Mill Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097035",
+        "LATITUDE": 35.966,
+        "LONGITUDE": -88.226,
+        "permit_status": "Pending"
       }
     },
     {
@@ -58,102 +58,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.51877399999995,
-          35.84730600000006
+          -88.45859999999999,
+          35.91850000000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR120665.15",
-        "PERMITTEE_NAME": "Don Elkins",
+        "PERMIT_NUMBER": "NR2502.094",
+        "PERMITTEE_NAME": "Brad Meeks",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1762387200000,
+        "EFFECTIVE_DATE": 1762387200000,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.15",
-        "LATITUDE": 35.847305999999996,
-        "LONGITUDE": -88.518774,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.51877399999995,
-          35.84730600000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR120665.14",
-        "PERMITTEE_NAME": "Juliann Russell",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.14",
-        "LATITUDE": 35.847305999999996,
-        "LONGITUDE": -88.518774,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.49249999999995,
-          36.13693000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122988",
-        "PERMITTEE_NAME": "Tennessee Board of Regents",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "16940 HIGHLAND DR",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122988",
-        "LATITUDE": 36.13693,
-        "LONGITUDE": -88.4925,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.67162499999995,
-          35.975208000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122928",
-        "PERMITTEE_NAME": "Town of Atwood",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Us Highway 70A, Greenhill Rd, Stewart Rd, Second Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122928",
-        "LATITUDE": 35.975207999999995,
-        "LONGITUDE": -88.67162499999999,
+        "SITE_LOCATION": "Sterling Shores Phase 1, Stately Oak Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.094",
+        "LATITUDE": 35.9185,
+        "LONGITUDE": -88.4586,
         "permit_status": "Active"
       }
     },
@@ -167,17 +89,17 @@
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122741",
-        "PERMITTEE_NAME": "Granges Americas, Inc.",
+        "PERMIT_NUMBER": "TNR053882",
+        "PERMITTEE_NAME": "Granges Americas Inc.",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1753747200000,
+        "EFFECTIVE_DATE": 1754006400000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
         "SITE_LOCATION": "400 Bill Brooks Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122741",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053882",
         "LATITUDE": 36.017175,
         "LONGITUDE": -88.38369,
         "permit_status": "Active"
@@ -188,102 +110,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.56489299999998,
-          36.07512900000006
+          -88.28089999999997,
+          35.551600000000064
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS23.270",
-        "PERMITTEE_NAME": "CSX Transportation, Inc.",
+        "PERMIT_NUMBER": "NR2502.049",
+        "PERMITTEE_NAME": "Jeff McKee",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1712102400000,
-        "EFFECTIVE_DATE": 1712016000000,
-        "EXPIRATION_DATE": 1869696000000,
+        "ISSUANCE_DATE": 1768348800000,
+        "EFFECTIVE_DATE": 1768348800000,
+        "EXPIRATION_DATE": 1904947200000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "~200 feet West from Hwy 76",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.270",
-        "LATITUDE": 36.075129,
-        "LONGITUDE": -88.564893,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.47232999999994,
-          35.93210000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122817",
-        "PERMITTEE_NAME": "Ricky Hoing",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Reedy Creek Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122817",
-        "LATITUDE": 35.9321,
-        "LONGITUDE": -88.47233,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.56489299999998,
-          36.07512900000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122837",
-        "PERMITTEE_NAME": "CSX Transportation, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "~200 feet West from Hwy 76",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122837",
-        "LATITUDE": 36.075129,
-        "LONGITUDE": -88.564893,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.47562499999998,
-          35.92425300000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122114.01",
-        "PERMITTEE_NAME": "Tim & Jeannie Allen",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "24 Kyle Road, Huntingdon, TN 38344",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122114.01",
-        "LATITUDE": 35.924253,
-        "LONGITUDE": -88.475625,
+        "SITE_LOCATION": "6020 Carter View Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.049",
+        "LATITUDE": 35.5516,
+        "LONGITUDE": -88.2809,
         "permit_status": "Active"
       }
     },
@@ -297,8 +141,8 @@
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR121501",
-        "PERMITTEE_NAME": "Robert Reynolds",
+        "PERMIT_NUMBER": "TNR121501.01",
+        "PERMITTEE_NAME": "John Copeland",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -307,61 +151,9 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
         "SITE_LOCATION": "Kyle Rd. at Reedy Creek Rd. on south side of Huntingdon Lake",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121501",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121501.01",
         "LATITUDE": 35.92845,
         "LONGITUDE": -88.47026,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.30342299999995,
-          36.019686000000036
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "SOPC00380",
-        "PERMITTEE_NAME": "Bar K Cattle Co",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CAFO-NoD",
-        "ISSUANCE_DATE": 1787702400000,
-        "EFFECTIVE_DATE": 1787702400000,
-        "EXPIRATION_DATE": 1853884800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "1103 Bobbitt Road, Hollow Rock, TN 38342",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOPC00380",
-        "LATITUDE": 36.019686,
-        "LONGITUDE": -88.303423,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.47220999999996,
-          35.93307000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.093",
-        "PERMITTEE_NAME": "Marco Taaffe",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1764633600000,
-        "EFFECTIVE_DATE": 1764633600000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Reedy Creek Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.093",
-        "LATITUDE": 35.93307,
-        "LONGITUDE": -88.47220999999999,
         "permit_status": "Active"
       }
     },
@@ -422,6 +214,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.61389999999994,
+          36.00210000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS23.186",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1711411200000,
+        "EFFECTIVE_DATE": 1711411200000,
+        "EXPIRATION_DATE": 1869091200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SR-76 (US 79) From East of SR-76 to West of Cutlip Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.186",
+        "LATITUDE": 36.0021,
+        "LONGITUDE": -88.6139,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.51877399999995,
           35.84730600000006
         ]
@@ -448,76 +266,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.44346299999995,
-          36.008542000000034
+          -88.38368999999994,
+          36.017175000000066
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122787",
-        "PERMITTEE_NAME": "Lake Area Sewer System Improvements",
-        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_NUMBER": "TNR122741",
+        "PERMITTEE_NAME": "Granges Americas, Inc.",
+        "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "SR-22 Bypass",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122787",
-        "LATITUDE": 36.008542,
-        "LONGITUDE": -88.443463,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.28089999999997,
-          35.551600000000064
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.049",
-        "PERMITTEE_NAME": "Jeff McKee",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1768348800000,
-        "EFFECTIVE_DATE": 1768348800000,
-        "EXPIRATION_DATE": 1904947200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "6020 Carter View Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.049",
-        "LATITUDE": 35.5516,
-        "LONGITUDE": -88.2809,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.61389999999994,
-          36.00210000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.186",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1711411200000,
-        "EFFECTIVE_DATE": 1711411200000,
-        "EXPIRATION_DATE": 1869091200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "SR-76 (US 79) From East of SR-76 to West of Cutlip Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.186",
-        "LATITUDE": 36.0021,
-        "LONGITUDE": -88.6139,
+        "SITE_LOCATION": "400 Bill Brooks Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122741",
+        "LATITUDE": 36.017175,
+        "LONGITUDE": -88.38369,
         "permit_status": "Active"
       }
     },
@@ -552,128 +318,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.43971199999999,
-          36.02335000000005
+          -88.27423999999996,
+          35.558350000000075
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR123120",
-        "PERMITTEE_NAME": "Barsto Rental et al Ensley Dirtwork and Investment Properties, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Veterans Drive (North east corner of Veterans Drive and Hwy 22/Paris St.)",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123120",
-        "LATITUDE": 36.02335,
-        "LONGITUDE": -88.439712,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.38368999999994,
-          36.017175000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053882",
-        "PERMITTEE_NAME": "Granges Americas Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1753747200000,
-        "EFFECTIVE_DATE": 1754006400000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "400 Bill Brooks Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053882",
-        "LATITUDE": 36.017175,
-        "LONGITUDE": -88.38369,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.45859999999999,
-          35.91850000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.094",
-        "PERMITTEE_NAME": "Brad Meeks",
+        "PERMIT_NUMBER": "NR2602.022",
+        "PERMITTEE_NAME": "David Lee Turner",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1762387200000,
-        "EFFECTIVE_DATE": 1762387200000,
-        "EXPIRATION_DATE": null,
+        "ISSUANCE_DATE": 1778112000000,
+        "EFFECTIVE_DATE": 1778112000000,
+        "EXPIRATION_DATE": 1809648000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "Sterling Shores Phase 1, Stately Oak Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.094",
-        "LATITUDE": 35.9185,
-        "LONGITUDE": -88.4586,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.47025999999994,
-          35.928450000000055
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR121501.01",
-        "PERMITTEE_NAME": "John Copeland",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Kyle Rd. at Reedy Creek Rd. on south side of Huntingdon Lake",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121501.01",
-        "LATITUDE": 35.92845,
-        "LONGITUDE": -88.47026,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.47433799999999,
-          35.92394100000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.109",
-        "PERMITTEE_NAME": "Gene Myers",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1768262400000,
-        "EFFECTIVE_DATE": 1768262400000,
-        "EXPIRATION_DATE": 1799971200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Shoreview Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.109",
-        "LATITUDE": 35.923941,
-        "LONGITUDE": -88.474338,
+        "SITE_LOCATION": "221 Sportsman Cove",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.022",
+        "LATITUDE": 35.55835,
+        "LONGITUDE": -88.27423999999999,
         "permit_status": "Active"
       }
     },
@@ -708,24 +370,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.61389999999994,
-          36.00210000000004
+          -88.47433799999999,
+          35.92394100000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2502.099",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "NR2502.109",
+        "PERMITTEE_NAME": "Gene Myers",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1762300800000,
-        "EFFECTIVE_DATE": 1762300800000,
-        "EXPIRATION_DATE": null,
+        "ISSUANCE_DATE": 1768262400000,
+        "EFFECTIVE_DATE": 1768262400000,
+        "EXPIRATION_DATE": 1799971200000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "SR-76 (US 79) From East of SR-76 to West of Cutlip Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.099",
-        "LATITUDE": 36.0021,
-        "LONGITUDE": -88.6139,
+        "SITE_LOCATION": "Shoreview Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.109",
+        "LATITUDE": 35.923941,
+        "LONGITUDE": -88.474338,
         "permit_status": "Active"
       }
     },
@@ -760,6 +422,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.43971199999999,
+          36.02335000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123120",
+        "PERMITTEE_NAME": "Barsto Rental et al Ensley Dirtwork and Investment Properties, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Veterans Drive (North east corner of Veterans Drive and Hwy 22/Paris St.)",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123120",
+        "LATITUDE": 36.02335,
+        "LONGITUDE": -88.439712,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.45399199999997,
           35.93106000000006
         ]
@@ -786,24 +474,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.27423999999996,
-          35.558350000000075
+          -88.61389999999994,
+          36.00210000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2602.022",
-        "PERMITTEE_NAME": "David Lee Turner",
+        "PERMIT_NUMBER": "NR2502.099",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1778112000000,
-        "EFFECTIVE_DATE": 1778112000000,
-        "EXPIRATION_DATE": 1809648000000,
+        "ISSUANCE_DATE": 1762300800000,
+        "EFFECTIVE_DATE": 1762300800000,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "221 Sportsman Cove",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.022",
-        "LATITUDE": 35.55835,
-        "LONGITUDE": -88.27423999999999,
+        "SITE_LOCATION": "SR-76 (US 79) From East of SR-76 to West of Cutlip Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.099",
+        "LATITUDE": 36.0021,
+        "LONGITUDE": -88.6139,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.47220999999996,
+          35.93307000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.093",
+        "PERMITTEE_NAME": "Marco Taaffe",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1764633600000,
+        "EFFECTIVE_DATE": 1764633600000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Reedy Creek Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.093",
+        "LATITUDE": 35.93307,
+        "LONGITUDE": -88.47220999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.22719999999998,
+          36.04320000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.030",
+        "PERMITTEE_NAME": "CSX Transportation, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1782172800000,
+        "EFFECTIVE_DATE": 1782172800000,
+        "EXPIRATION_DATE": 1813622400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "CSX Row",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.030",
+        "LATITUDE": 36.0432,
+        "LONGITUDE": -88.22720000000001,
         "permit_status": "Active"
       }
     },
@@ -838,32 +578,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.66660399999995,
-          36.00222900000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122571",
-        "PERMITTEE_NAME": "Austin Phan",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Old Trezevant Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122571",
-        "LATITUDE": 36.002229,
-        "LONGITUDE": -88.66660399999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.48171099999996,
           35.848307000000034
         ]
@@ -890,13 +604,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.66660399999995,
+          36.00222900000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122571",
+        "PERMITTEE_NAME": "Austin Phan",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Old Trezevant Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122571",
+        "LATITUDE": 36.002229,
+        "LONGITUDE": -88.66660399999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.51877399999995,
           35.84730600000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR120665.06",
-        "PERMITTEE_NAME": "Josh Cawthon",
+        "PERMIT_NUMBER": "TNR120665.04",
+        "PERMITTEE_NAME": "Doug Burgess",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -905,7 +645,7 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
         "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.06",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.04",
         "LATITUDE": 35.847305999999996,
         "LONGITUDE": -88.518774,
         "permit_status": "Active"
@@ -947,8 +687,8 @@
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR120665.04",
-        "PERMITTEE_NAME": "Doug Burgess",
+        "PERMIT_NUMBER": "TNR120665.06",
+        "PERMITTEE_NAME": "Josh Cawthon",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -957,35 +697,9 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
         "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.04",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.06",
         "LATITUDE": 35.847305999999996,
         "LONGITUDE": -88.518774,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.61389999999994,
-          36.00210000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.091",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1760659200000,
-        "EFFECTIVE_DATE": 1760659200000,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "SR-76 (US 79) From East of SR-76 to West of Cutlip Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.091",
-        "LATITUDE": 36.0021,
-        "LONGITUDE": -88.6139,
         "permit_status": "Active"
       }
     },
@@ -1020,6 +734,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.24604099999999,
+          36.04268500000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR053238",
+        "PERMITTEE_NAME": "CSX Transportation, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1759881600000,
+        "EFFECTIVE_DATE": 1759881600000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "310 Maple Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053238",
+        "LATITUDE": 36.042685,
+        "LONGITUDE": -88.24604099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.51476299999996,
           36.126419000000055
         ]
@@ -1046,24 +786,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.24604099999999,
-          36.04268500000006
+          -88.61389999999994,
+          36.00210000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR053238",
-        "PERMITTEE_NAME": "CSX Transportation, Inc.",
+        "PERMIT_NUMBER": "NR2502.091",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1759881600000,
-        "EFFECTIVE_DATE": 1759881600000,
-        "EXPIRATION_DATE": 1909008000000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1760659200000,
+        "EFFECTIVE_DATE": 1760659200000,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "310 Maple Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053238",
-        "LATITUDE": 36.042685,
-        "LONGITUDE": -88.24604099999999,
+        "SITE_LOCATION": "SR-76 (US 79) From East of SR-76 to West of Cutlip Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.091",
+        "LATITUDE": 36.0021,
+        "LONGITUDE": -88.6139,
         "permit_status": "Active"
       }
     },
@@ -1098,32 +838,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.40759899999995,
-          35.95246700000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR056007",
-        "PERMITTEE_NAME": "Rex Berry dba 22 Auto Salvage",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1777593600000,
-        "EFFECTIVE_DATE": 1777593600000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "9110 HWY 22",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056007",
-        "LATITUDE": 35.952467,
-        "LONGITUDE": -88.40759899999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.46931999999998,
           36.082350000000076
         ]
@@ -1142,6 +856,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053656",
         "LATITUDE": 36.08235,
         "LONGITUDE": -88.46932,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.40759899999995,
+          35.95246700000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR056007",
+        "PERMITTEE_NAME": "Rex Berry dba 22 Auto Salvage",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1777593600000,
+        "EFFECTIVE_DATE": 1777593600000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "9110 HWY 22",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056007",
+        "LATITUDE": 35.952467,
+        "LONGITUDE": -88.40759899999999,
         "permit_status": "Active"
       }
     },
@@ -1436,32 +1176,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.66134899999997,
-          36.059619000000055
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR121985",
-        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Harts Mill Bridge Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121985",
-        "LATITUDE": 36.059619,
-        "LONGITUDE": -88.661349,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.46732499999996,
           35.92255800000004
         ]
@@ -1488,207 +1202,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.25611099999998,
-          35.865278000000046
+          -88.66134899999997,
+          36.059619000000055
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "097001",
-        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1741737600000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1802736000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "10se Maple Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097001",
-        "LATITUDE": 35.865277999999996,
-        "LONGITUDE": -88.25611099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.48472199999998,
-          36.10000000000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "097003",
-        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1773619200000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1834790400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "9sw Clear Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097003",
-        "LATITUDE": 36.1,
-        "LONGITUDE": -88.48472199999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.59916699999997,
-          35.83055600000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "097008",
+        "PERMIT_NUMBER": "TNR121985",
         "PERMITTEE_NAME": "West Tennessee River Basin Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1793318400000,
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
         "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1856563200000,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "445se Moss Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097008",
-        "LATITUDE": 35.830556,
-        "LONGITUDE": -88.599167,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.52277799999996,
-          35.854167000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "097009",
-        "PERMITTEE_NAME": "Indian Lake POA, Inc",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1793664000000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1856563200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "445se Indian Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097009",
-        "LATITUDE": 35.854167,
-        "LONGITUDE": -88.522778,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.60083299999997,
-          35.835000000000036
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "097010",
-        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1793318400000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1856563200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "445se Moss Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097010",
-        "LATITUDE": 35.835,
-        "LONGITUDE": -88.600833,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.65138899999994,
-          35.857222000000036
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "097011",
-        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1715558400000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1809993600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "445sw Johns Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097011",
-        "LATITUDE": 35.857222,
-        "LONGITUDE": -88.651389,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.21749999999997,
-          35.98944400000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "097017",
-        "PERMITTEE_NAME": "IperionX Critical Minerals LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1740441600000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1832112000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "21nw Cotton Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097017",
-        "LATITUDE": 35.989444,
-        "LONGITUDE": -88.2175,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.48694399999994,
-          36.147222000000056
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "097019",
-        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1717372800000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1809129600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "9nw Caledonia Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097019",
-        "LATITUDE": 36.147222,
-        "LONGITUDE": -88.486944,
-        "permit_status": "Active"
+        "SITE_LOCATION": "Harts Mill Bridge Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121985",
+        "LATITUDE": 36.059619,
+        "LONGITUDE": -88.661349,
+        "permit_status": "Pending"
       }
     },
     {
@@ -1930,6 +1462,214 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.25611099999998,
+          35.865278000000046
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "097001",
+        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1741737600000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1802736000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "10se Maple Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097001",
+        "LATITUDE": 35.865277999999996,
+        "LONGITUDE": -88.25611099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.48472199999998,
+          36.10000000000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "097003",
+        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1773619200000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1834790400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "9sw Clear Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097003",
+        "LATITUDE": 36.1,
+        "LONGITUDE": -88.48472199999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.59916699999997,
+          35.83055600000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "097008",
+        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1793318400000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1856563200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "445se Moss Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097008",
+        "LATITUDE": 35.830556,
+        "LONGITUDE": -88.599167,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.52277799999996,
+          35.854167000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "097009",
+        "PERMITTEE_NAME": "Indian Lake POA, Inc",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1793664000000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1856563200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "445se Indian Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097009",
+        "LATITUDE": 35.854167,
+        "LONGITUDE": -88.522778,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.60083299999997,
+          35.835000000000036
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "097010",
+        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1793318400000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1856563200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "445se Moss Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097010",
+        "LATITUDE": 35.835,
+        "LONGITUDE": -88.600833,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.65138899999994,
+          35.857222000000036
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "097011",
+        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1715558400000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1809993600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "445sw Johns Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097011",
+        "LATITUDE": 35.857222,
+        "LONGITUDE": -88.651389,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.21749999999997,
+          35.98944400000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "097017",
+        "PERMITTEE_NAME": "IperionX Critical Minerals LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1740441600000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1832112000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "21nw Cotton Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097017",
+        "LATITUDE": 35.989444,
+        "LONGITUDE": -88.2175,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.48694399999994,
+          36.147222000000056
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "097019",
+        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1717372800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1809129600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "9nw Caledonia Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097019",
+        "LATITUDE": 36.147222,
+        "LONGITUDE": -88.486944,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.62021699999997,
           35.986342000000036
         ]
@@ -1948,32 +1688,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122220",
         "LATITUDE": 35.986342,
         "LONGITUDE": -88.620217,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.45499999999998,
-          35.93304000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122225",
-        "PERMITTEE_NAME": "M & M Properties, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "405 Reedy Creek Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122225",
-        "LATITUDE": 35.93304,
-        "LONGITUDE": -88.455,
         "permit_status": "Active"
       }
     },
@@ -2008,13 +1722,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.45992999999999,
-          35.91877800000003
+          -88.45499999999998,
+          35.93304000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122265",
-        "PERMITTEE_NAME": "Sterling Shores, LLC",
+        "PERMIT_NUMBER": "TNR122225",
+        "PERMITTEE_NAME": "M & M Properties, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -2022,10 +1736,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "Eskew Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122265",
-        "LATITUDE": 35.918777999999996,
-        "LONGITUDE": -88.45993,
+        "SITE_LOCATION": "405 Reedy Creek Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122225",
+        "LATITUDE": 35.93304,
+        "LONGITUDE": -88.455,
         "permit_status": "Active"
       }
     },
@@ -2034,50 +1748,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.37105099999997,
-          35.88945600000005
+          -88.52689999999996,
+          36.137500000000045
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122334",
-        "PERMITTEE_NAME": "Delta Agri LLC",
-        "PERMITTING_ACTION": "Active",
+        "PERMIT_NUMBER": "TNR122317",
+        "PERMITTEE_NAME": "KWT Railway, LLC",
+        "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "1953 Clarksburg Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122334",
-        "LATITUDE": 35.889455999999996,
-        "LONGITUDE": -88.371051,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.47638899999998,
-          35.939722000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "097032",
-        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1781136000000,
         "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1811203200000,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "10nw Reedy Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097032",
-        "LATITUDE": 35.939721999999996,
-        "LONGITUDE": -88.476389,
+        "SITE_LOCATION": "Intersecton of W Magnolia & Elm St., McKenzie, TN 38201",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122317",
+        "LATITUDE": 36.1375,
+        "LONGITUDE": -88.5269,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.64807699999994,
+          36.104914000000065
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "SOPC00365",
+        "PERMITTEE_NAME": "Redmond Farms",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CAFO-NoD",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "5095 Shady Grove Rd, McKenzie, TN",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOPC00365",
+        "LATITUDE": 36.104914,
+        "LONGITUDE": -88.648077,
         "permit_status": "Active"
       }
     },
@@ -2138,6 +1852,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.47638899999998,
+          35.939722000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "097032",
+        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1781136000000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1811203200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "10nw Reedy Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097032",
+        "LATITUDE": 35.939721999999996,
+        "LONGITUDE": -88.476389,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.51877399999995,
           35.84730600000006
         ]
@@ -2164,24 +1904,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.64807699999994,
-          36.104914000000065
+          -88.37105099999997,
+          35.88945600000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "SOPC00365",
-        "PERMITTEE_NAME": "Redmond Farms",
+        "PERMIT_NUMBER": "TNR122334",
+        "PERMITTEE_NAME": "Delta Agri LLC",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CAFO-NoD",
+        "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "5095 Shady Grove Rd, McKenzie, TN",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOPC00365",
-        "LATITUDE": 36.104914,
-        "LONGITUDE": -88.648077,
+        "SITE_LOCATION": "1953 Clarksburg Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122334",
+        "LATITUDE": 35.889455999999996,
+        "LONGITUDE": -88.371051,
         "permit_status": "Active"
       }
     },
@@ -2190,25 +1930,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.52689999999996,
-          36.137500000000045
+          -88.45992999999999,
+          35.91877800000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122317",
-        "PERMITTEE_NAME": "KWT Railway, LLC",
-        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_NUMBER": "TNR122265",
+        "PERMITTEE_NAME": "Sterling Shores, LLC",
+        "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "Intersecton of W Magnolia & Elm St., McKenzie, TN 38201",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122317",
-        "LATITUDE": 36.1375,
-        "LONGITUDE": -88.5269,
-        "permit_status": "Pending"
+        "SITE_LOCATION": "Eskew Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122265",
+        "LATITUDE": 35.918777999999996,
+        "LONGITUDE": -88.45993,
+        "permit_status": "Active"
       }
     },
     {
@@ -2268,13 +2008,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.44099999999997,
-          35.99750000000006
+          -88.47232999999994,
+          35.93210000000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122508",
-        "PERMITTEE_NAME": "Diana Aldayturriaga",
+        "PERMIT_NUMBER": "TNR122817",
+        "PERMITTEE_NAME": "Ricky Hoing",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -2282,10 +2022,88 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "285 Veterans Drive, Huntingdon, TN 38344",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122508",
-        "LATITUDE": 35.9975,
-        "LONGITUDE": -88.441,
+        "SITE_LOCATION": "Reedy Creek Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122817",
+        "LATITUDE": 35.9321,
+        "LONGITUDE": -88.47233,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.47562499999998,
+          35.92425300000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122114.01",
+        "PERMITTEE_NAME": "Tim & Jeannie Allen",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "24 Kyle Road, Huntingdon, TN 38344",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122114.01",
+        "LATITUDE": 35.924253,
+        "LONGITUDE": -88.475625,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.58599999999996,
+          36.069000000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192281",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Southwest of the intersection of Highway 79 and New Zion Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192281",
+        "LATITUDE": 36.069,
+        "LONGITUDE": -88.586,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.56489299999998,
+          36.07512900000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122837",
+        "PERMITTEE_NAME": "CSX Transportation, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "~200 feet West from Hwy 76",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122837",
+        "LATITUDE": 36.075129,
+        "LONGITUDE": -88.564893,
         "permit_status": "Active"
       }
     },
@@ -2320,24 +2138,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.40837399999998,
-          35.96307800000005
+          -88.44099999999997,
+          35.99750000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS24.047",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR122508",
+        "PERMITTEE_NAME": "Diana Aldayturriaga",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1714521600000,
-        "EFFECTIVE_DATE": 1714521600000,
-        "EXPIRATION_DATE": 1743984000000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "SR-22 9.78 to 9.98 L.M.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.047",
-        "LATITUDE": 35.963077999999996,
-        "LONGITUDE": -88.408374,
+        "SITE_LOCATION": "285 Veterans Drive, Huntingdon, TN 38344",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122508",
+        "LATITUDE": 35.9975,
+        "LONGITUDE": -88.441,
         "permit_status": "Active"
       }
     },
@@ -2372,155 +2190,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.51877399999995,
-          35.84730600000006
+          -88.56489299999998,
+          36.07512900000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2402.013",
-        "PERMITTEE_NAME": "Paul Dang",
-        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_NUMBER": "NRS23.270",
+        "PERMITTEE_NAME": "CSX Transportation, Inc.",
+        "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
+        "ISSUANCE_DATE": 1712102400000,
+        "EFFECTIVE_DATE": 1712016000000,
+        "EXPIRATION_DATE": 1869696000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2402.013",
-        "LATITUDE": 35.847305999999996,
-        "LONGITUDE": -88.518774,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.58599999999996,
-          36.069000000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR192281",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Southwest of the intersection of Highway 79 and New Zion Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192281",
-        "LATITUDE": 36.069,
-        "LONGITUDE": -88.586,
+        "SITE_LOCATION": "~200 feet West from Hwy 76",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.270",
+        "LATITUDE": 36.075129,
+        "LONGITUDE": -88.564893,
         "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.46279999999996,
-          35.94220000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2202.036",
-        "PERMITTEE_NAME": "Chip Anderson",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Baker Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2202.036",
-        "LATITUDE": 35.9422,
-        "LONGITUDE": -88.4628,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.27295699999996,
-          35.83979000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122685",
-        "PERMITTEE_NAME": "Mike Burleson",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Hwy 114",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122685",
-        "LATITUDE": 35.83979,
-        "LONGITUDE": -88.27295699999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.51877399999995,
-          35.84730600000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR120665.09",
-        "PERMITTEE_NAME": "Paul Marshall",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.09",
-        "LATITUDE": 35.847305999999996,
-        "LONGITUDE": -88.518774,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.51877399999995,
-          35.84730600000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR120665.05",
-        "PERMITTEE_NAME": "Wall Trucking Co.",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.05",
-        "LATITUDE": 35.847305999999996,
-        "LONGITUDE": -88.518774,
-        "permit_status": "Pending"
       }
     },
     {
@@ -2546,500 +2234,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056365",
         "LATITUDE": 36.116817999999995,
         "LONGITUDE": -88.491946,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.46279999999996,
-          35.94220000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR121489.01",
-        "PERMITTEE_NAME": "Katherine L. Weirs",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Baker Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121489.01",
-        "LATITUDE": 35.9422,
-        "LONGITUDE": -88.4628,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.46279999999996,
-          35.94220000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2202.035",
-        "PERMITTEE_NAME": "Melissa Peck",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Baker Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2202.035",
-        "LATITUDE": 35.9422,
-        "LONGITUDE": -88.4628,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.51877399999995,
-          35.84730600000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR120665.11",
-        "PERMITTEE_NAME": "Brent Laird",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.11",
-        "LATITUDE": 35.847305999999996,
-        "LONGITUDE": -88.518774,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.51877399999995,
-          35.84730600000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2202.044",
-        "PERMITTEE_NAME": "Mainstay Builders",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2202.044",
-        "LATITUDE": 35.847305999999996,
-        "LONGITUDE": -88.518774,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.40122199999996,
-          35.963419000000044
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122914",
-        "PERMITTEE_NAME": "Huntingdon Industrial Development Board",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "16 Kiss Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122914",
-        "LATITUDE": 35.963419,
-        "LONGITUDE": -88.40122199999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.53921799999995,
-          36.09106000000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122591",
-        "PERMITTEE_NAME": "Sydnor Road Farm, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Sydnor Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122591",
-        "LATITUDE": 36.09106,
-        "LONGITUDE": -88.53921799999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.22599999999994,
-          35.966000000000065
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "097035",
-        "PERMITTEE_NAME": "Covia Solutions LLC",
-        "PERMITTING_ACTION": "Pending",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1740485966000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1832112000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Sand Mill Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:097035",
-        "LATITUDE": 35.966,
-        "LONGITUDE": -88.226,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.38054099999994,
-          36.101980000000026
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "SOPC00376",
-        "PERMITTEE_NAME": "Tosh Farms - Abundis",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CAFO-NoD",
-        "ISSUANCE_DATE": 1780963200000,
-        "EFFECTIVE_DATE": 1780963200000,
-        "EXPIRATION_DATE": 1822262400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Futrell Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOPC00376",
-        "LATITUDE": 36.10198,
-        "LONGITUDE": -88.380541,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.61389999999994,
-          36.00210000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR192260",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "SR-76 (US 79) From East of SR-76 to West of Cutlip Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192260",
-        "LATITUDE": 36.0021,
-        "LONGITUDE": -88.6139,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.49052999999998,
-          36.10775000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR192467",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "SR 22",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192467",
-        "LATITUDE": 36.107749999999996,
-        "LONGITUDE": -88.49052999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.44849499999998,
-          35.917790000000025
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123204",
-        "PERMITTEE_NAME": "Thousand Acre Lake Resort, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1793836800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Cassinino Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123204",
-        "LATITUDE": 35.91779,
-        "LONGITUDE": -88.448495,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.66816099999994,
-          35.852569000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2602.049",
-        "PERMITTEE_NAME": "Tennessee Army National Guard",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1792972800000,
-        "EFFECTIVE_DATE": 1793059200000,
-        "EXPIRATION_DATE": 1824508800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "425 Arsenal Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.049",
-        "LATITUDE": 35.852568999999995,
-        "LONGITUDE": -88.668161,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.66816099999994,
-          35.852569000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123187",
-        "PERMITTEE_NAME": "TN Department of Military",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "425 Arsenal Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123187",
-        "LATITUDE": 35.852568999999995,
-        "LONGITUDE": -88.668161,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.46679999999998,
-          36.083300000000065
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123194",
-        "PERMITTEE_NAME": "Carroll County Airport",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "535 Airport Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123194",
-        "LATITUDE": 36.0833,
-        "LONGITUDE": -88.4668,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.38182299999994,
-          36.00432200000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123213",
-        "PERMITTEE_NAME": "City of Huntingdon",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1793318400000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "1413 Buena Vista Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123213",
-        "LATITUDE": 36.004321999999995,
-        "LONGITUDE": -88.381823,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.22719999999998,
-          36.04320000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2602.030",
-        "PERMITTEE_NAME": "CSX Transportation, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1782172800000,
-        "EFFECTIVE_DATE": 1782172800000,
-        "EXPIRATION_DATE": 1813622400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "CSX Row",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.030",
-        "LATITUDE": 36.0432,
-        "LONGITUDE": -88.22720000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.66973399999995,
-          36.00737200000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123163",
-        "PERMITTEE_NAME": "Lisa Vu",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Old Trezevant Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123163",
-        "LATITUDE": 36.007372,
-        "LONGITUDE": -88.66973399999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.51877399999995,
-          35.84730600000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR120665.12",
-        "PERMITTEE_NAME": "Chatham Home",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.12",
-        "LATITUDE": 35.847305999999996,
-        "LONGITUDE": -88.518774,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.51877399999995,
-          35.84730600000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR120665.10",
-        "PERMITTEE_NAME": "Lindsey Skaggs",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.10",
-        "LATITUDE": 35.847305999999996,
-        "LONGITUDE": -88.518774,
         "permit_status": "Active"
       }
     },
@@ -3079,32 +2273,6 @@
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR120665.07",
-        "PERMITTEE_NAME": "Dwight Davis",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.07",
-        "LATITUDE": 35.847305999999996,
-        "LONGITUDE": -88.518774,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.51877399999995,
-          35.84730600000006
-        ]
-      },
-      "properties": {
         "PERMIT_NUMBER": "TNR120665.08",
         "PERMITTEE_NAME": "Matthew and Colleen Lohsl",
         "PERMITTING_ACTION": "Active",
@@ -3126,24 +2294,180 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.47029099999997,
-          35.92190100000005
+          -88.53921799999995,
+          36.09106000000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2502.021",
-        "PERMITTEE_NAME": "Michael Haywood",
+        "PERMIT_NUMBER": "TNR122591",
+        "PERMITTEE_NAME": "Sydnor Road Farm, LLC",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
+        "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1743638400000,
-        "EXPIRATION_DATE": 1775174400000,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "580 Kyle Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.021",
-        "LATITUDE": 35.921901,
-        "LONGITUDE": -88.47029099999999,
+        "SITE_LOCATION": "Sydnor Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122591",
+        "LATITUDE": 36.09106,
+        "LONGITUDE": -88.53921799999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.51877399999995,
+          35.84730600000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR120665.05",
+        "PERMITTEE_NAME": "Wall Trucking Co.",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.05",
+        "LATITUDE": 35.847305999999996,
+        "LONGITUDE": -88.518774,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.51877399999995,
+          35.84730600000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR120665.09",
+        "PERMITTEE_NAME": "Paul Marshall",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.09",
+        "LATITUDE": 35.847305999999996,
+        "LONGITUDE": -88.518774,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.51877399999995,
+          35.84730600000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2202.044",
+        "PERMITTEE_NAME": "Mainstay Builders",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2202.044",
+        "LATITUDE": 35.847305999999996,
+        "LONGITUDE": -88.518774,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.30342299999995,
+          36.019686000000036
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "SOPC00380",
+        "PERMITTEE_NAME": "Bar K Cattle Co",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CAFO-NoD",
+        "ISSUANCE_DATE": 1787702400000,
+        "EFFECTIVE_DATE": 1787702400000,
+        "EXPIRATION_DATE": 1853884800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "1103 Bobbitt Road, Hollow Rock, TN 38342",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOPC00380",
+        "LATITUDE": 36.019686,
+        "LONGITUDE": -88.303423,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.47025999999994,
+          35.928450000000055
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR121501",
+        "PERMITTEE_NAME": "Robert Reynolds",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Kyle Rd. at Reedy Creek Rd. on south side of Huntingdon Lake",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121501",
+        "LATITUDE": 35.92845,
+        "LONGITUDE": -88.47026,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.27971599999995,
+          35.82459300000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122820",
+        "PERMITTEE_NAME": "Alexandria Burleson",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Rainey Cemetery Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122820",
+        "LATITUDE": 35.824593,
+        "LONGITUDE": -88.279716,
         "permit_status": "Active"
       }
     },
@@ -3170,6 +2494,58 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOPC00381",
         "LATITUDE": 36.104658,
         "LONGITUDE": -88.44930000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.40810799999997,
+          35.962608000000046
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR050718",
+        "PERMITTEE_NAME": "Dynamix Castine Fluxes, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1759276800000,
+        "EFFECTIVE_DATE": 1759276800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "31 Kiss Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050718",
+        "LATITUDE": 35.962607999999996,
+        "LONGITUDE": -88.408108,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.47029099999997,
+          35.92190100000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.021",
+        "PERMITTEE_NAME": "Michael Haywood",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1743638400000,
+        "EXPIRATION_DATE": 1775174400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "580 Kyle Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.021",
+        "LATITUDE": 35.921901,
+        "LONGITUDE": -88.47029099999999,
         "permit_status": "Active"
       }
     },
@@ -3230,91 +2606,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.40810799999997,
-          35.962608000000046
+          -88.46279999999996,
+          35.94220000000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR050718",
-        "PERMITTEE_NAME": "Dynamix Castine Fluxes, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1759276800000,
-        "EFFECTIVE_DATE": 1759276800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "31 Kiss Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050718",
-        "LATITUDE": 35.962607999999996,
-        "LONGITUDE": -88.408108,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.59529999999995,
-          35.81710000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2602.034",
-        "PERMITTEE_NAME": "Cedar Grove Utility District",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1782345600000,
-        "EFFECTIVE_DATE": 1782345600000,
-        "EXPIRATION_DATE": 1813795200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "Hwy 70 38348",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.034",
-        "LATITUDE": 35.8171,
-        "LONGITUDE": -88.59530000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.59947599999998,
-          36.017138000000045
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123220",
-        "PERMITTEE_NAME": "Milan Environmental Contractors, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1795996800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Carroll",
-        "SITE_LOCATION": "3605 BIG BUCK RD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123220",
-        "LATITUDE": 36.017137999999996,
-        "LONGITUDE": -88.599476,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.50779499999999,
-          36.127222000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123193",
-        "PERMITTEE_NAME": "City of McKenzie, TN",
+        "PERMIT_NUMBER": "TNR121489.01",
+        "PERMITTEE_NAME": "Katherine L. Weirs",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -3322,10 +2620,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "2470 E. Cedar Avenue",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123193",
-        "LATITUDE": 36.127221999999996,
-        "LONGITUDE": -88.507795,
+        "SITE_LOCATION": "Baker Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121489.01",
+        "LATITUDE": 35.9422,
+        "LONGITUDE": -88.4628,
         "permit_status": "Active"
       }
     },
@@ -3334,24 +2632,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.45699199999996,
-          35.93057900000008
+          -88.46279999999996,
+          35.94220000000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2602.029",
-        "PERMITTEE_NAME": "John Fordon",
-        "PERMITTING_ACTION": "Active",
+        "PERMIT_NUMBER": "NR2202.035",
+        "PERMITTEE_NAME": "Melissa Peck",
+        "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1780531200000,
-        "EFFECTIVE_DATE": 1780531200000,
-        "EXPIRATION_DATE": 1811980800000,
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "193 Sportsman Cove",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.029",
-        "LATITUDE": 35.930579,
-        "LONGITUDE": -88.456992,
+        "SITE_LOCATION": "Baker Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2202.035",
+        "LATITUDE": 35.9422,
+        "LONGITUDE": -88.4628,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.27295699999996,
+          35.83979000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122685",
+        "PERMITTEE_NAME": "Mike Burleson",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Hwy 114",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122685",
+        "LATITUDE": 35.83979,
+        "LONGITUDE": -88.27295699999999,
         "permit_status": "Active"
       }
     },
@@ -3360,24 +2684,180 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.46398799999997,
-          35.92398300000008
+          -88.51877399999995,
+          35.84730600000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2602.025",
-        "PERMITTEE_NAME": "Tracy Hayes",
+        "PERMIT_NUMBER": "TNR120665.11",
+        "PERMITTEE_NAME": "Brent Laird",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1776988800000,
-        "EFFECTIVE_DATE": 1776988800000,
-        "EXPIRATION_DATE": 1808438400000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "0 Shoreline Drive Lot #5",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.025",
-        "LATITUDE": 35.923983,
-        "LONGITUDE": -88.463988,
+        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.11",
+        "LATITUDE": 35.847305999999996,
+        "LONGITUDE": -88.518774,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.51877399999995,
+          35.84730600000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR120665.07",
+        "PERMITTEE_NAME": "Dwight Davis",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.07",
+        "LATITUDE": 35.847305999999996,
+        "LONGITUDE": -88.518774,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.46279999999996,
+          35.94220000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2202.036",
+        "PERMITTEE_NAME": "Chip Anderson",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Baker Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2202.036",
+        "LATITUDE": 35.9422,
+        "LONGITUDE": -88.4628,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.38054099999994,
+          36.101980000000026
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "SOPC00376",
+        "PERMITTEE_NAME": "Tosh Farms - Abundis",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CAFO-NoD",
+        "ISSUANCE_DATE": 1780963200000,
+        "EFFECTIVE_DATE": 1780963200000,
+        "EXPIRATION_DATE": 1822262400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Futrell Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOPC00376",
+        "LATITUDE": 36.10198,
+        "LONGITUDE": -88.380541,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.51877399999995,
+          35.84730600000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR120665.10",
+        "PERMITTEE_NAME": "Lindsey Skaggs",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.10",
+        "LATITUDE": 35.847305999999996,
+        "LONGITUDE": -88.518774,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.51877399999995,
+          35.84730600000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR120665.12",
+        "PERMITTEE_NAME": "Chatham Home",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.12",
+        "LATITUDE": 35.847305999999996,
+        "LONGITUDE": -88.518774,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.46679999999998,
+          36.083300000000065
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123194",
+        "PERMITTEE_NAME": "Carroll County Airport",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "535 Airport Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123194",
+        "LATITUDE": 36.0833,
+        "LONGITUDE": -88.4668,
         "permit_status": "Active"
       }
     },
@@ -3412,24 +2892,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.69439999999997,
-          35.95920000000007
+          -88.59947599999998,
+          36.017138000000045
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS21.024-26",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR123220",
+        "PERMITTEE_NAME": "Milan Environmental Contractors, LLC",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1785283200000,
-        "EFFECTIVE_DATE": 1785283200000,
-        "EXPIRATION_DATE": 1942963200000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1795996800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "From West of Cades-Atwood Road to East of SR-77 (IA)",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.024-26",
-        "LATITUDE": 35.9592,
-        "LONGITUDE": -88.6944,
+        "SITE_LOCATION": "3605 BIG BUCK RD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123220",
+        "LATITUDE": 36.017137999999996,
+        "LONGITUDE": -88.599476,
         "permit_status": "Active"
       }
     },
@@ -3438,13 +2918,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.46819999999997,
-          36.07680000000005
+          -88.66973399999995,
+          36.00737200000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR192468",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR123163",
+        "PERMITTEE_NAME": "Lisa Vu",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -3452,10 +2932,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "SR-22 from MM 18.77 to MM 19.14",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192468",
-        "LATITUDE": 36.0768,
-        "LONGITUDE": -88.46820000000001,
+        "SITE_LOCATION": "Old Trezevant Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123163",
+        "LATITUDE": 36.007372,
+        "LONGITUDE": -88.66973399999999,
         "permit_status": "Active"
       }
     },
@@ -3464,13 +2944,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.49799999999999,
-          35.928600000000074
+          -88.49052999999998,
+          36.10775000000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR123037",
-        "PERMITTEE_NAME": "Carroll County Electric Department",
+        "PERMIT_NUMBER": "TNR192467",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -3478,10 +2958,36 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Carroll",
-        "SITE_LOCATION": "13039 Broadway of America",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123037",
-        "LATITUDE": 35.9286,
-        "LONGITUDE": -88.498,
+        "SITE_LOCATION": "SR 22",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192467",
+        "LATITUDE": 36.107749999999996,
+        "LONGITUDE": -88.49052999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.66816099999994,
+          35.852569000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123187",
+        "PERMITTEE_NAME": "TN Department of Military",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "425 Arsenal Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123187",
+        "LATITUDE": 35.852568999999995,
+        "LONGITUDE": -88.668161,
         "permit_status": "Active"
       }
     },
@@ -3508,6 +3014,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123030",
         "LATITUDE": 36.133742999999996,
         "LONGITUDE": -88.528235,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.49799999999999,
+          35.928600000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123037",
+        "PERMITTEE_NAME": "Carroll County Electric Department",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "13039 Broadway of America",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123037",
+        "LATITUDE": 35.9286,
+        "LONGITUDE": -88.498,
         "permit_status": "Active"
       }
     },
@@ -3560,6 +3092,474 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.069",
         "LATITUDE": 35.849253999999995,
         "LONGITUDE": -88.51983,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.40837399999998,
+          35.96307800000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS24.047",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1714521600000,
+        "EFFECTIVE_DATE": 1714521600000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SR-22 9.78 to 9.98 L.M.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.047",
+        "LATITUDE": 35.963077999999996,
+        "LONGITUDE": -88.408374,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.44849499999998,
+          35.917790000000025
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123204",
+        "PERMITTEE_NAME": "Thousand Acre Lake Resort, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1793836800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Cassinino Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123204",
+        "LATITUDE": 35.91779,
+        "LONGITUDE": -88.448495,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.59529999999995,
+          35.81710000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.034",
+        "PERMITTEE_NAME": "Cedar Grove Utility District",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1782345600000,
+        "EFFECTIVE_DATE": 1782345600000,
+        "EXPIRATION_DATE": 1813795200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Hwy 70 38348",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.034",
+        "LATITUDE": 35.8171,
+        "LONGITUDE": -88.59530000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.66816099999994,
+          35.852569000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.049",
+        "PERMITTEE_NAME": "Tennessee Army National Guard",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1792972800000,
+        "EFFECTIVE_DATE": 1793059200000,
+        "EXPIRATION_DATE": 1824508800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "425 Arsenal Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.049",
+        "LATITUDE": 35.852568999999995,
+        "LONGITUDE": -88.668161,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.51877399999995,
+          35.84730600000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR120665.15",
+        "PERMITTEE_NAME": "Don Elkins",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.15",
+        "LATITUDE": 35.847305999999996,
+        "LONGITUDE": -88.518774,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.50779499999999,
+          36.127222000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123193",
+        "PERMITTEE_NAME": "City of McKenzie, TN",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "2470 E. Cedar Avenue",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123193",
+        "LATITUDE": 36.127221999999996,
+        "LONGITUDE": -88.507795,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.46819999999997,
+          36.07680000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192468",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SR-22 from MM 18.77 to MM 19.14",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192468",
+        "LATITUDE": 36.0768,
+        "LONGITUDE": -88.46820000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.46398799999997,
+          35.92398300000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.025",
+        "PERMITTEE_NAME": "Tracy Hayes",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1776988800000,
+        "EFFECTIVE_DATE": 1776988800000,
+        "EXPIRATION_DATE": 1808438400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "0 Shoreline Drive Lot #5",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.025",
+        "LATITUDE": 35.923983,
+        "LONGITUDE": -88.463988,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.69439999999997,
+          35.95920000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS21.024-26",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1785283200000,
+        "EFFECTIVE_DATE": 1785283200000,
+        "EXPIRATION_DATE": 1942963200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "From West of Cades-Atwood Road to East of SR-77 (IA)",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.024-26",
+        "LATITUDE": 35.9592,
+        "LONGITUDE": -88.6944,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.45699199999996,
+          35.93057900000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.029",
+        "PERMITTEE_NAME": "John Fordon",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1780531200000,
+        "EFFECTIVE_DATE": 1780531200000,
+        "EXPIRATION_DATE": 1811980800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "193 Sportsman Cove",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.029",
+        "LATITUDE": 35.930579,
+        "LONGITUDE": -88.456992,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.38182299999994,
+          36.00432200000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123213",
+        "PERMITTEE_NAME": "City of Huntingdon",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1793318400000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "1413 Buena Vista Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123213",
+        "LATITUDE": 36.004321999999995,
+        "LONGITUDE": -88.381823,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.51877399999995,
+          35.84730600000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2402.013",
+        "PERMITTEE_NAME": "Paul Dang",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2402.013",
+        "LATITUDE": 35.847305999999996,
+        "LONGITUDE": -88.518774,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.39730299999997,
+          35.99902400000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122948",
+        "PERMITTEE_NAME": "Jacob Smothers",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Veterans Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122948",
+        "LATITUDE": 35.999024,
+        "LONGITUDE": -88.397303,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.61389999999994,
+          36.00210000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192260",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SR-76 (US 79) From East of SR-76 to West of Cutlip Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192260",
+        "LATITUDE": 36.0021,
+        "LONGITUDE": -88.6139,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.49249999999995,
+          36.13693000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122988",
+        "PERMITTEE_NAME": "Tennessee Board of Regents",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "16940 HIGHLAND DR",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122988",
+        "LATITUDE": 36.13693,
+        "LONGITUDE": -88.4925,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.51877399999995,
+          35.84730600000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR120665.14",
+        "PERMITTEE_NAME": "Juliann Russell",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "SE of Bethel Rd. at Hwy. 424",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120665.14",
+        "LATITUDE": 35.847305999999996,
+        "LONGITUDE": -88.518774,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.40122199999996,
+          35.963419000000044
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122914",
+        "PERMITTEE_NAME": "Huntingdon Industrial Development Board",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "16 Kiss Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122914",
+        "LATITUDE": 35.963419,
+        "LONGITUDE": -88.40122199999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.67162499999995,
+          35.975208000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122928",
+        "PERMITTEE_NAME": "Town of Atwood",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Carroll",
+        "SITE_LOCATION": "Us Highway 70A, Greenhill Rd, Stewart Rd, Second Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122928",
+        "LATITUDE": 35.975207999999995,
+        "LONGITUDE": -88.67162499999999,
         "permit_status": "Active"
       }
     }

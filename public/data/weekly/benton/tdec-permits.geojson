@@ -6,136 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.08459999999997,
-          35.85225600000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122980",
-        "PERMITTEE_NAME": "Volunteer Paving, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "14426 Highway 641 S",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122980",
-        "LATITUDE": 35.852256,
-        "LONGITUDE": -88.08460000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.11721299999994,
-          36.049532000000056
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122944",
-        "PERMITTEE_NAME": "Benton County",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "Hwy 641 S",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122944",
-        "LATITUDE": 36.049532,
-        "LONGITUDE": -88.11721299999999,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.98673799999995,
-          36.093135000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS24.228",
-        "PERMITTEE_NAME": "Division of State Parks",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1733184000000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "1825 PILOT KNOB RD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.228",
-        "LATITUDE": 36.093135,
-        "LONGITUDE": -87.986738,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.96849099999997,
-          36.29471600000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.216",
-        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "8899 Danville Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.216",
-        "LATITUDE": 36.294716,
-        "LONGITUDE": -87.968491,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.11152999999996,
-          36.10376000000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122850",
-        "PERMITTEE_NAME": "Marty L. Hollowell",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "Liberty Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122850",
-        "LATITUDE": 36.10376,
-        "LONGITUDE": -88.11153,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.03999999999996,
           36.01416700000004
         ]
@@ -181,6 +51,84 @@
         "LATITUDE": 36.01795,
         "LONGITUDE": -88.03540000000001,
         "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.94972199999995,
+          36.23416700000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.096",
+        "PERMITTEE_NAME": "Wayne Simmons",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1765238400000,
+        "EFFECTIVE_DATE": 1765238400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "894 Branch Rd.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.096",
+        "LATITUDE": 36.234167,
+        "LONGITUDE": -87.949722,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.13707099999993,
+          36.00166400000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.102",
+        "PERMITTEE_NAME": "Deborah Hargrove",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1765497600000,
+        "EFFECTIVE_DATE": 1765497600000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "Deborah Hargrove",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.102",
+        "LATITUDE": 36.001664,
+        "LONGITUDE": -88.13707099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.08418999999998,
+          35.86406000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123183",
+        "PERMITTEE_NAME": "Spectrum Southeast, LLC",
+        "PERMITTING_ACTION": "Pending",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "Hwy 641, Rockport McIlwain Road, Pauline Road, Green Hatley Br Road, etc",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123183",
+        "LATITUDE": 35.864059999999995,
+        "LONGITUDE": -88.08418999999999,
+        "permit_status": "Pending"
       }
     },
     {
@@ -240,32 +188,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.94972199999995,
-          36.23416700000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.096",
-        "PERMITTEE_NAME": "Wayne Simmons",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1765238400000,
-        "EFFECTIVE_DATE": 1765238400000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "894 Branch Rd.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.096",
-        "LATITUDE": 36.234167,
-        "LONGITUDE": -87.949722,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.15179099999995,
           36.05520500000006
         ]
@@ -292,24 +214,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.13707099999993,
-          36.00166400000006
+          -88.03539999999998,
+          36.01795000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2502.102",
-        "PERMITTEE_NAME": "Deborah Hargrove",
+        "PERMIT_NUMBER": "TNR059963",
+        "PERMITTEE_NAME": "Randy Holland dba Stones Road Borrow Pit",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1765497600000,
-        "EFFECTIVE_DATE": 1765497600000,
-        "EXPIRATION_DATE": null,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1647475200000,
+        "EFFECTIVE_DATE": 1647475200000,
+        "EXPIRATION_DATE": 1751241600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Benton",
-        "SITE_LOCATION": "Deborah Hargrove",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.102",
-        "LATITUDE": 36.001664,
-        "LONGITUDE": -88.13707099999999,
+        "SITE_LOCATION": "1899 Stones Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059963",
+        "LATITUDE": 36.01795,
+        "LONGITUDE": -88.03540000000001,
         "permit_status": "Active"
       }
     },
@@ -362,32 +284,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122547",
         "LATITUDE": 36.055205,
         "LONGITUDE": -88.151791,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.03539999999998,
-          36.01795000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR059963",
-        "PERMITTEE_NAME": "Randy Holland dba Stones Road Borrow Pit",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1647475200000,
-        "EFFECTIVE_DATE": 1647475200000,
-        "EXPIRATION_DATE": 1751241600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "1899 Stones Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059963",
-        "LATITUDE": 36.01795,
-        "LONGITUDE": -88.03540000000001,
         "permit_status": "Active"
       }
     },
@@ -474,24 +370,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.19287799999995,
-          36.03364200000004
+          -88.03263199999998,
+          35.95397900000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR050237",
-        "PERMITTEE_NAME": "Camden Hardwood Products",
+        "PERMIT_NUMBER": "TNR056443",
+        "PERMITTEE_NAME": "Highway 191 Auto Salvage, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1595116800000,
-        "EFFECTIVE_DATE": 1595203200000,
-        "EXPIRATION_DATE": 1751241600000,
+        "ISSUANCE_DATE": 1765152000000,
+        "EFFECTIVE_DATE": 1765152000000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Benton",
-        "SITE_LOCATION": "145 Cole Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050237",
-        "LATITUDE": 36.033642,
-        "LONGITUDE": -88.192878,
+        "SITE_LOCATION": "7110 BIRDSONG ROAD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056443",
+        "LATITUDE": 35.953979,
+        "LONGITUDE": -88.03263199999999,
         "permit_status": "Active"
       }
     },
@@ -526,24 +422,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.03263199999998,
-          35.95397900000006
+          -88.19287799999995,
+          36.03364200000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR056443",
-        "PERMITTEE_NAME": "Highway 191 Auto Salvage, LLC",
+        "PERMIT_NUMBER": "TNR050237",
+        "PERMITTEE_NAME": "Camden Hardwood Products",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1765152000000,
-        "EFFECTIVE_DATE": 1765152000000,
-        "EXPIRATION_DATE": 1909008000000,
+        "ISSUANCE_DATE": 1595116800000,
+        "EFFECTIVE_DATE": 1595203200000,
+        "EXPIRATION_DATE": 1751241600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Benton",
-        "SITE_LOCATION": "7110 BIRDSONG ROAD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056443",
-        "LATITUDE": 35.953979,
-        "LONGITUDE": -88.03263199999999,
+        "SITE_LOCATION": "145 Cole Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050237",
+        "LATITUDE": 36.033642,
+        "LONGITUDE": -88.192878,
         "permit_status": "Active"
       }
     },
@@ -578,32 +474,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.08888899999994,
-          35.855556000000036
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053825",
-        "PERMITTEE_NAME": "Delta Contracting Company, L.L.C.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761868800000,
-        "EFFECTIVE_DATE": 1761868800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "14285 Highway 641 South",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053825",
-        "LATITUDE": 35.855556,
-        "LONGITUDE": -88.088889,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.12907399999995,
           36.01139500000005
         ]
@@ -622,6 +492,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR054538",
         "LATITUDE": 36.011395,
         "LONGITUDE": -88.129074,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.08888899999994,
+          35.855556000000036
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR053825",
+        "PERMITTEE_NAME": "Delta Contracting Company, L.L.C.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761868800000,
+        "EFFECTIVE_DATE": 1761868800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "14285 Highway 641 South",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053825",
+        "LATITUDE": 35.855556,
+        "LONGITUDE": -88.088889,
         "permit_status": "Active"
       }
     },
@@ -838,58 +734,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.08073799999994,
-          35.841653000000065
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122213",
-        "PERMITTEE_NAME": "Love's Travel Stop & Country Stores, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "SE corner of I-40 and US-641",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122213",
-        "LATITUDE": 35.841653,
-        "LONGITUDE": -88.080738,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.13257799999997,
-          36.089057000000025
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122014",
-        "PERMITTEE_NAME": "City of Camden",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "Whitney Lane, Camden, TN 38320",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122014",
-        "LATITUDE": 36.089057,
-        "LONGITUDE": -88.132578,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.12611099999998,
           36.10888900000003
         ]
@@ -1003,9 +847,9 @@
         "PERMITTEE_NAME": "IperionX Critical Minerals LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1705536000000,
+        "ISSUANCE_DATE": 1796688000000,
         "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1796083200000,
+        "EXPIRATION_DATE": 1892851200000,
         "TERMINATION_DATE": null,
         "COUNTY": "Benton",
         "SITE_LOCATION": "20 SW Trib-Hunting Creek",
@@ -1072,6 +916,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.08073799999994,
+          35.841653000000065
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122213",
+        "PERMITTEE_NAME": "Love's Travel Stop & Country Stores, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "SE corner of I-40 and US-641",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122213",
+        "LATITUDE": 35.841653,
+        "LONGITUDE": -88.080738,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.13257799999997,
+          36.089057000000025
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122014",
+        "PERMITTEE_NAME": "City of Camden",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "Whitney Lane, Camden, TN 38320",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122014",
+        "LATITUDE": 36.089057,
+        "LONGITUDE": -88.132578,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.08393999999998,
           35.862640000000056
         ]
@@ -1091,6 +987,32 @@
         "LATITUDE": 35.86264,
         "LONGITUDE": -88.08394,
         "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.97762999999998,
+          36.12495000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2002.032",
+        "PERMITTEE_NAME": "Sam Rainwaters",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "Harmon Creek Rd.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2002.032",
+        "LATITUDE": 36.12495,
+        "LONGITUDE": -87.97762999999999,
+        "permit_status": "Pending"
       }
     },
     {
@@ -1176,13 +1098,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.97762999999998,
-          36.12495000000007
+          -87.96849099999997,
+          36.29471600000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2002.032",
-        "PERMITTEE_NAME": "Sam Rainwaters",
+        "PERMIT_NUMBER": "NRS23.216",
+        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
         "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
@@ -1190,10 +1112,10 @@
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Benton",
-        "SITE_LOCATION": "Harmon Creek Rd.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2002.032",
-        "LATITUDE": 36.12495,
-        "LONGITUDE": -87.97762999999999,
+        "SITE_LOCATION": "8899 Danville Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.216",
+        "LATITUDE": 36.294716,
+        "LONGITUDE": -87.968491,
         "permit_status": "Pending"
       }
     },
@@ -1202,13 +1124,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.03999999999996,
-          36.01416700000004
+          -88.11152999999996,
+          36.10376000000008
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR192339",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR122850",
+        "PERMITTEE_NAME": "Marty L. Hollowell",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1216,166 +1138,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Benton",
-        "SITE_LOCATION": "SR-1 (US 70) from Camden Bypass to the Tennessee River",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192339",
-        "LATITUDE": 36.014167,
-        "LONGITUDE": -88.04,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.98673799999995,
-          36.093135000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122974",
-        "PERMITTEE_NAME": "State of Tennessee",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "1825 PILOT KNOB RD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122974",
-        "LATITUDE": 36.093135,
-        "LONGITUDE": -87.986738,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.08418999999998,
-          35.86406000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123183",
-        "PERMITTEE_NAME": "Spectrum Southeast, LLC",
-        "PERMITTING_ACTION": "Pending",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "Hwy 641, Rockport McIlwain Road, Pauline Road, Green Hatley Br Road, etc",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123183",
-        "LATITUDE": 35.864059999999995,
-        "LONGITUDE": -88.08418999999999,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.11887699999994,
-          36.05601400000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123211",
-        "PERMITTEE_NAME": "City of Camden",
-        "PERMITTING_ACTION": "Pending",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "Armory Ave.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123211",
-        "LATITUDE": 36.056014,
-        "LONGITUDE": -88.118877,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.03999999999996,
-          36.01416700000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2602.028",
-        "PERMITTEE_NAME": "Tn Dept. of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1778457600000,
-        "EFFECTIVE_DATE": 1778457600000,
-        "EXPIRATION_DATE": 1809907200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "SR-1 (US 70) from Camden Bypass to the Tennessee River",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.028",
-        "LATITUDE": 36.014167,
-        "LONGITUDE": -88.04,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.03999999999996,
-          36.01416700000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2602.043",
-        "PERMITTEE_NAME": "Tn Dept. of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1786492800000,
-        "EFFECTIVE_DATE": 1786492800000,
-        "EXPIRATION_DATE": 1817942400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "SR-1 (US 70) from Camden Bypass to the Tennessee River",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.043",
-        "LATITUDE": 36.014167,
-        "LONGITUDE": -88.04,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.15147399999995,
-          35.87952900000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123017",
-        "PERMITTEE_NAME": "MID VALLEY PIPELINE",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Benton",
-        "SITE_LOCATION": "35.8788, -88.1506",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123017",
-        "LATITUDE": 35.879529,
-        "LONGITUDE": -88.151474,
+        "SITE_LOCATION": "Liberty Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122850",
+        "LATITUDE": 36.10376,
+        "LONGITUDE": -88.11153,
         "permit_status": "Active"
       }
     },
@@ -1410,24 +1176,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.12246499999998,
-          36.05433100000005
+          -88.15147399999995,
+          35.87952900000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2602.051",
-        "PERMITTEE_NAME": "City of Camden",
+        "PERMIT_NUMBER": "TNR123017",
+        "PERMITTEE_NAME": "MID VALLEY PIPELINE",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1794873600000,
-        "EFFECTIVE_DATE": 1794873600000,
-        "EXPIRATION_DATE": 1826582400000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Benton",
-        "SITE_LOCATION": "Armory Ave.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.051",
-        "LATITUDE": 36.054331,
-        "LONGITUDE": -88.12246499999999,
+        "SITE_LOCATION": "35.8788, -88.1506",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123017",
+        "LATITUDE": 35.879529,
+        "LONGITUDE": -88.151474,
         "permit_status": "Active"
       }
     },
@@ -1436,24 +1202,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.09466999999995,
-          36.069390000000055
+          -88.03999999999996,
+          36.01416700000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2602.046",
-        "PERMITTEE_NAME": "City of Camden Government - Municipal",
+        "PERMIT_NUMBER": "NR2602.028",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1792108800000,
-        "EXPIRATION_DATE": 1823817600000,
+        "ISSUANCE_DATE": 1778457600000,
+        "EFFECTIVE_DATE": 1778457600000,
+        "EXPIRATION_DATE": 1809907200000,
         "TERMINATION_DATE": null,
         "COUNTY": "Benton",
-        "SITE_LOCATION": "North Forrest Avenue over Charlie Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.046",
-        "LATITUDE": 36.06939,
-        "LONGITUDE": -88.09467,
+        "SITE_LOCATION": "SR-1 (US 70) from Camden Bypass to the Tennessee River",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.028",
+        "LATITUDE": 36.014167,
+        "LONGITUDE": -88.04,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.15814999999998,
+          35.88875900000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.054",
+        "PERMITTEE_NAME": "SR Benton, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1752451200000,
+        "EFFECTIVE_DATE": 1752451200000,
+        "EXPIRATION_DATE": 1783900800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "Old Union Church Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.054",
+        "LATITUDE": 35.888759,
+        "LONGITUDE": -88.15814999999999,
         "permit_status": "Active"
       }
     },
@@ -1488,24 +1280,232 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.15814999999998,
-          35.88875900000005
+          -87.98673799999995,
+          36.093135000000075
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2502.054",
-        "PERMITTEE_NAME": "SR Benton, LLC",
+        "PERMIT_NUMBER": "NRS24.228",
+        "PERMITTEE_NAME": "Division of State Parks",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1752451200000,
-        "EFFECTIVE_DATE": 1752451200000,
-        "EXPIRATION_DATE": 1783900800000,
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1733184000000,
+        "EXPIRATION_DATE": 1743984000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Benton",
-        "SITE_LOCATION": "Old Union Church Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.054",
-        "LATITUDE": 35.888759,
-        "LONGITUDE": -88.15814999999999,
+        "SITE_LOCATION": "1825 PILOT KNOB RD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.228",
+        "LATITUDE": 36.093135,
+        "LONGITUDE": -87.986738,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.09466999999995,
+          36.069390000000055
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.046",
+        "PERMITTEE_NAME": "City of Camden Government - Municipal",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1792108800000,
+        "EXPIRATION_DATE": 1823817600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "North Forrest Avenue over Charlie Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.046",
+        "LATITUDE": 36.06939,
+        "LONGITUDE": -88.09467,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.12246499999998,
+          36.05433100000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.051",
+        "PERMITTEE_NAME": "City of Camden",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1794873600000,
+        "EFFECTIVE_DATE": 1794873600000,
+        "EXPIRATION_DATE": 1826582400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "Armory Ave.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.051",
+        "LATITUDE": 36.054331,
+        "LONGITUDE": -88.12246499999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.11721299999994,
+          36.049532000000056
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122944",
+        "PERMITTEE_NAME": "Benton County",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "Hwy 641 S",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122944",
+        "LATITUDE": 36.049532,
+        "LONGITUDE": -88.11721299999999,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.03999999999996,
+          36.01416700000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.043",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1786492800000,
+        "EFFECTIVE_DATE": 1786492800000,
+        "EXPIRATION_DATE": 1817942400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "SR-1 (US 70) from Camden Bypass to the Tennessee River",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.043",
+        "LATITUDE": 36.014167,
+        "LONGITUDE": -88.04,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.11887699999994,
+          36.05601400000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123211",
+        "PERMITTEE_NAME": "City of Camden",
+        "PERMITTING_ACTION": "Pending",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "Armory Ave.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123211",
+        "LATITUDE": 36.056014,
+        "LONGITUDE": -88.118877,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.98673799999995,
+          36.093135000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122974",
+        "PERMITTEE_NAME": "State of Tennessee",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "1825 PILOT KNOB RD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122974",
+        "LATITUDE": 36.093135,
+        "LONGITUDE": -87.986738,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.08459999999997,
+          35.85225600000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122980",
+        "PERMITTEE_NAME": "Volunteer Paving, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "14426 Highway 641 S",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122980",
+        "LATITUDE": 35.852256,
+        "LONGITUDE": -88.08460000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.03999999999996,
+          36.01416700000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192339",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Benton",
+        "SITE_LOCATION": "SR-1 (US 70) from Camden Bypass to the Tennessee River",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192339",
+        "LATITUDE": 36.014167,
+        "LONGITUDE": -88.04,
         "permit_status": "Active"
       }
     }

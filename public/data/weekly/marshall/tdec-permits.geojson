@@ -6,110 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.76126999999997,
-          35.45260500000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183190",
-        "PERMITTEE_NAME": "Joshua Hesse",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "1200 Finley Beech Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183190",
-        "LATITUDE": 35.452605,
-        "LONGITUDE": -86.76127,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.88605699999994,
-          35.44779200000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183222",
-        "PERMITTEE_NAME": "King Land Investments, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "3001 Mooresville Hwy",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183222",
-        "LATITUDE": 35.447792,
-        "LONGITUDE": -86.886057,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.80616499999996,
-          35.48927800000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR182950.02",
-        "PERMITTEE_NAME": "D.R. Horton, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "1703 FRANKLIN PIKE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182950.02",
-        "LATITUDE": 35.489278,
-        "LONGITUDE": -86.806165,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.88349999999997,
-          35.31044000000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183252",
-        "PERMITTEE_NAME": "Bill Woods, Woods Equipment, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Globe Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183252",
-        "LATITUDE": 35.31044,
-        "LONGITUDE": -86.8835,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -86.76160699999997,
           35.448732000000064
         ]
@@ -128,370 +24,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182838",
         "LATITUDE": 35.448732,
         "LONGITUDE": -86.761607,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.78660999999994,
-          35.36416000000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.128",
-        "PERMITTEE_NAME": "Clay Glenn",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1685491200000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Yell Rd.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.128",
-        "LATITUDE": 35.36416,
-        "LONGITUDE": -86.78661,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.68884999999995,
-          35.645087000000046
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183074",
-        "PERMITTEE_NAME": "Hwy 41 Investments Inc. DBA Bizee Mart #112",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "5349 Nashville Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183074",
-        "LATITUDE": 35.645087,
-        "LONGITUDE": -86.68885,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.77199999999993,
-          35.46900000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR050765",
-        "PERMITTEE_NAME": "Pioneer Manufacturing, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1762387200000,
-        "EFFECTIVE_DATE": 1762387200000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "1520 Nashville Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050765",
-        "LATITUDE": 35.469,
-        "LONGITUDE": -86.772,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.67919999999998,
-          35.64480000000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183224",
-        "PERMITTEE_NAME": "Spring Creek Farm Partners, LLC",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Stevens Road and Highway 99(4511 Eagleville Pike)",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183224",
-        "LATITUDE": 35.644800000000004,
-        "LONGITUDE": -86.67920000000001,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.75802299999998,
-          35.45796000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183027",
-        "PERMITTEE_NAME": "Lennar Homes of Tennessee, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "HOLLY GROVE ROAD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183027",
-        "LATITUDE": 35.45796,
-        "LONGITUDE": -86.758023,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.73946799999999,
-          35.419651000000044
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183026",
-        "PERMITTEE_NAME": "Mace Development (Ryan Perryman)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Old Belfast Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183026",
-        "LATITUDE": 35.419651,
-        "LONGITUDE": -86.739468,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.70529599999998,
-          35.595098000000064
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR182933",
-        "PERMITTEE_NAME": "Town of Chapel Hill",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Sylvester Chunn Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182933",
-        "LATITUDE": 35.595098,
-        "LONGITUDE": -86.70529599999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.80616499999996,
-          35.48927800000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183057",
-        "PERMITTEE_NAME": "Spring Creek Farms Partners LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "1703 FRANKLIN PIKE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183057",
-        "LATITUDE": 35.489278,
-        "LONGITUDE": -86.806165,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.80942299999998,
-          35.47783500000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR182815",
-        "PERMITTEE_NAME": "DR Horton, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "1501 New Columbia Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182815",
-        "LATITUDE": 35.477835,
-        "LONGITUDE": -86.809423,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.78321999999997,
-          35.47340000000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183089",
-        "PERMITTEE_NAME": "US Brick Centennial, LLC",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Verona-Caney Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183089",
-        "LATITUDE": 35.473400000000005,
-        "LONGITUDE": -86.78322,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.86848099999997,
-          35.45215600000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183016",
-        "PERMITTEE_NAME": "CBC Group",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "1013 Veterans Dr.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183016",
-        "LATITUDE": 35.452155999999995,
-        "LONGITUDE": -86.868481,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.88049999999998,
-          35.310100000000034
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.294",
-        "PERMITTEE_NAME": "The Tennessean Truck Stop LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1687392000000,
-        "EFFECTIVE_DATE": 1687392000000,
-        "EXPIRATION_DATE": 1845158400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "3686 Pulaski Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.294",
-        "LATITUDE": 35.3101,
-        "LONGITUDE": -86.8805,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.63748299999997,
-          35.32004100000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR25.183",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1758240000000,
-        "EFFECTIVE_DATE": 1758240000000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "SR-130 Bridge over Cane Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.183",
-        "LATITUDE": 35.320040999999996,
-        "LONGITUDE": -86.637483,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.75647999999995,
-          35.624070000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183003",
-        "PERMITTEE_NAME": "Dream Finders Homes",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "4231 Pyles Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183003",
-        "LATITUDE": 35.624069999999996,
-        "LONGITUDE": -86.75648,
         "permit_status": "Active"
       }
     },
@@ -526,13 +58,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.80616499999996,
-          35.48927800000007
+          -86.86848099999997,
+          35.45215600000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR182950",
-        "PERMITTEE_NAME": "Spring Creek Farms Partners LLC",
+        "PERMIT_NUMBER": "TNR183016",
+        "PERMITTEE_NAME": "CBC Group",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -540,218 +72,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "1703 FRANKLIN PIKE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182950",
-        "LATITUDE": 35.489278,
-        "LONGITUDE": -86.806165,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.78698999999995,
-          35.585650000000044
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2308.3820",
-        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Milltown",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2308.3820",
-        "LATITUDE": 35.58565,
-        "LONGITUDE": -86.78699,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.77559999999994,
-          35.46580000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS21.279",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1634515200000,
-        "EFFECTIVE_DATE": 1711497600000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Bridge over Big Rock Creek L.M. 13.18",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.279",
-        "LATITUDE": 35.4658,
-        "LONGITUDE": -86.7756,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.84702999999996,
-          35.33133000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR058697",
-        "PERMITTEE_NAME": "Harmon Scrap Metal, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761868800000,
-        "EFFECTIVE_DATE": 1761868800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "1920 NEW OSTELLA RD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058697",
-        "LATITUDE": 35.33133,
-        "LONGITUDE": -86.84702999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.79802299999994,
-          35.36318000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2508.4063",
-        "PERMITTEE_NAME": "Kent Peters",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1758240000000,
-        "EFFECTIVE_DATE": 1758240000000,
-        "EXPIRATION_DATE": 1915920000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "1108 Poor House Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4063",
-        "LATITUDE": 35.36318,
-        "LONGITUDE": -86.798023,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.73387499999995,
-          35.64526200000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183374",
-        "PERMITTEE_NAME": "Wilson Farm Residential, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Thick Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183374",
-        "LATITUDE": 35.645261999999995,
-        "LONGITUDE": -86.733875,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.76999999999998,
-          35.43640000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053136",
-        "PERMITTEE_NAME": "Allison Transmission, Inc. dba Walker Die Casting",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761177600000,
-        "EFFECTIVE_DATE": 1761177600000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "1125 Higgs Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053136",
-        "LATITUDE": 35.4364,
-        "LONGITUDE": -86.77,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.70826499999998,
-          35.60535200000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR059968",
-        "PERMITTEE_NAME": "Jeffrey Pennington",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1763424000000,
-        "EFFECTIVE_DATE": 1763424000000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "2100 CANEY SPRINGS ROAD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059968",
-        "LATITUDE": 35.605351999999996,
-        "LONGITUDE": -86.708265,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.68839999999994,
-          35.64620000000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183354",
-        "PERMITTEE_NAME": "Justin Russell",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Highway 31A",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183354",
-        "LATITUDE": 35.6462,
-        "LONGITUDE": -86.6884,
+        "SITE_LOCATION": "1013 Veterans Dr.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183016",
+        "LATITUDE": 35.452155999999995,
+        "LONGITUDE": -86.868481,
         "permit_status": "Active"
       }
     },
@@ -812,13 +136,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.78476899999998,
-          35.45151200000004
+          -86.77800699999995,
+          35.445861000000036
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183393",
-        "PERMITTEE_NAME": "Marshall County Emergency Communications District",
+        "PERMIT_NUMBER": "TNR183338",
+        "PERMITTEE_NAME": "EAST COMMERCE BAPTIST CHURCH, INC.",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -826,10 +150,374 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "339 East Hill St",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183393",
-        "LATITUDE": 35.451512,
-        "LONGITUDE": -86.784769,
+        "SITE_LOCATION": "560 East Commerce Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183338",
+        "LATITUDE": 35.445861,
+        "LONGITUDE": -86.778007,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.68792199999996,
+          35.65017800000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183345",
+        "PERMITTEE_NAME": "Grove Hill Church",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "5439 Nashville HWY",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183345",
+        "LATITUDE": 35.650178,
+        "LONGITUDE": -86.687922,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.88049999999998,
+          35.310100000000034
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS22.294",
+        "PERMITTEE_NAME": "The Tennessean Truck Stop LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1687392000000,
+        "EFFECTIVE_DATE": 1687392000000,
+        "EXPIRATION_DATE": 1845158400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "3686 Pulaski Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.294",
+        "LATITUDE": 35.3101,
+        "LONGITUDE": -86.8805,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.70529599999998,
+          35.595098000000064
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR182933",
+        "PERMITTEE_NAME": "Town of Chapel Hill",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Sylvester Chunn Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182933",
+        "LATITUDE": 35.595098,
+        "LONGITUDE": -86.70529599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.78660999999994,
+          35.36416000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS23.128",
+        "PERMITTEE_NAME": "Clay Glenn",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1685491200000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Yell Rd.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.128",
+        "LATITUDE": 35.36416,
+        "LONGITUDE": -86.78661,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.80616499999996,
+          35.48927800000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR182950",
+        "PERMITTEE_NAME": "Spring Creek Farms Partners LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "1703 FRANKLIN PIKE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182950",
+        "LATITUDE": 35.489278,
+        "LONGITUDE": -86.806165,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.78698999999995,
+          35.585650000000044
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2308.3820",
+        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Milltown",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2308.3820",
+        "LATITUDE": 35.58565,
+        "LONGITUDE": -86.78699,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.75647999999995,
+          35.624070000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183003",
+        "PERMITTEE_NAME": "Dream Finders Homes",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "4231 Pyles Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183003",
+        "LATITUDE": 35.624069999999996,
+        "LONGITUDE": -86.75648,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.63748299999997,
+          35.32004100000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR25.183",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1758240000000,
+        "EFFECTIVE_DATE": 1758240000000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "SR-130 Bridge over Cane Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.183",
+        "LATITUDE": 35.320040999999996,
+        "LONGITUDE": -86.637483,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.73387499999995,
+          35.64526200000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183374",
+        "PERMITTEE_NAME": "Wilson Farm Residential, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Thick Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183374",
+        "LATITUDE": 35.645261999999995,
+        "LONGITUDE": -86.733875,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.69870999999995,
+          35.60704000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183435",
+        "PERMITTEE_NAME": "Bourne Investments, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "4543 Nashville Highway (US-31A)",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183435",
+        "LATITUDE": 35.60704,
+        "LONGITUDE": -86.69870999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.76999999999998,
+          35.43640000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR053136",
+        "PERMITTEE_NAME": "Allison Transmission, Inc. dba Walker Die Casting",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761177600000,
+        "EFFECTIVE_DATE": 1761177600000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "1125 Higgs Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053136",
+        "LATITUDE": 35.4364,
+        "LONGITUDE": -86.77,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.68113199999999,
+          35.66262300000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183500",
+        "PERMITTEE_NAME": "Chris Threet",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Nashville Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183500",
+        "LATITUDE": 35.662622999999996,
+        "LONGITUDE": -86.68113199999999,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.68839999999994,
+          35.64620000000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183354",
+        "PERMITTEE_NAME": "Justin Russell",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Highway 31A",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183354",
+        "LATITUDE": 35.6462,
+        "LONGITUDE": -86.6884,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.74024899999995,
+          35.42356100000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183448",
+        "PERMITTEE_NAME": "Flying Hawk Properties, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "891 INDUSTRIAL DR",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183448",
+        "LATITUDE": 35.423561,
+        "LONGITUDE": -86.74024899999999,
         "permit_status": "Active"
       }
     },
@@ -890,13 +578,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.77800699999995,
-          35.445861000000036
+          -86.78476899999998,
+          35.45151200000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183338",
-        "PERMITTEE_NAME": "EAST COMMERCE BAPTIST CHURCH, INC.",
+        "PERMIT_NUMBER": "TNR183393",
+        "PERMITTEE_NAME": "Marshall County Emergency Communications District",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -904,10 +592,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "560 East Commerce Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183338",
-        "LATITUDE": 35.445861,
-        "LONGITUDE": -86.778007,
+        "SITE_LOCATION": "339 East Hill St",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183393",
+        "LATITUDE": 35.451512,
+        "LONGITUDE": -86.784769,
         "permit_status": "Active"
       }
     },
@@ -916,13 +604,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.68792199999996,
-          35.65017800000004
+          -86.71353199999999,
+          35.56336300000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183345",
-        "PERMITTEE_NAME": "Grove Hill Church",
+        "PERMIT_NUMBER": "TNR183482",
+        "PERMITTEE_NAME": "Cameron Coble",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -930,36 +618,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "5439 Nashville HWY",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183345",
-        "LATITUDE": 35.650178,
-        "LONGITUDE": -86.687922,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.69870999999995,
-          35.60704000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183435",
-        "PERMITTEE_NAME": "Bourne Investments, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "4543 Nashville Highway (US-31A)",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183435",
-        "LATITUDE": 35.60704,
-        "LONGITUDE": -86.69870999999999,
+        "SITE_LOCATION": "Along Powell Lane, West of Hwy 31A",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183482",
+        "LATITUDE": 35.563362999999995,
+        "LONGITUDE": -86.713532,
         "permit_status": "Active"
       }
     },
@@ -986,32 +648,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.120",
         "LATITUDE": 35.324718,
         "LONGITUDE": -86.868805,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.77073199999995,
-          35.587166000000025
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS20.177",
-        "PERMITTEE_NAME": "Marshall County Board of Public Utilities",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1651536000000,
-        "EFFECTIVE_DATE": 1651536000000,
-        "EXPIRATION_DATE": 1809216000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "3470 Verona Caney Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.177",
-        "LATITUDE": 35.587165999999996,
-        "LONGITUDE": -86.770732,
         "permit_status": "Active"
       }
     },
@@ -1072,6 +708,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -86.81936699999994,
+          35.39398900000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR182729",
+        "PERMITTEE_NAME": "Jeff Poarch",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Hobo Shaw Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182729",
+        "LATITUDE": 35.393989,
+        "LONGITUDE": -86.819367,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.77073199999995,
+          35.587166000000025
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS20.177",
+        "PERMITTEE_NAME": "Marshall County Board of Public Utilities",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1651536000000,
+        "EFFECTIVE_DATE": 1651536000000,
+        "EXPIRATION_DATE": 1809216000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "3470 Verona Caney Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.177",
+        "LATITUDE": 35.587165999999996,
+        "LONGITUDE": -86.770732,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.84702999999996,
+          35.33133000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR058697",
+        "PERMITTEE_NAME": "Harmon Scrap Metal, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761868800000,
+        "EFFECTIVE_DATE": 1761868800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "1920 NEW OSTELLA RD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058697",
+        "LATITUDE": 35.33133,
+        "LONGITUDE": -86.84702999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -86.80284099999994,
           35.47542100000004
         ]
@@ -1098,24 +812,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.77447599999994,
-          35.437279000000046
+          -86.77559999999994,
+          35.46580000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNG110032",
-        "PERMITTEE_NAME": "Smyrna Ready Mix Concrete, LLC",
+        "PERMIT_NUMBER": "NRS21.279",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "RMCP",
-        "ISSUANCE_DATE": 1675209600000,
-        "EFFECTIVE_DATE": 1677628800000,
-        "EXPIRATION_DATE": 1824940800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1634515200000,
+        "EFFECTIVE_DATE": 1711497600000,
+        "EXPIRATION_DATE": 1743984000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "725 South Ellington Parkway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110032",
-        "LATITUDE": 35.437279,
-        "LONGITUDE": -86.77447599999999,
+        "SITE_LOCATION": "Bridge over Big Rock Creek L.M. 13.18",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.279",
+        "LATITUDE": 35.4658,
+        "LONGITUDE": -86.7756,
         "permit_status": "Active"
       }
     },
@@ -1124,24 +838,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.76305599999995,
-          35.42972200000003
+          -86.75943799999999,
+          35.43349800000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR050037",
-        "PERMITTEE_NAME": "Tennessee Technical Coatings, Corp.",
+        "PERMIT_NUMBER": "TNR053236",
+        "PERMITTEE_NAME": "WestRock CP, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761127442000,
-        "EFFECTIVE_DATE": 1761127442000,
+        "ISSUANCE_DATE": 1756892620000,
+        "EFFECTIVE_DATE": 1756892620000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "1421 HIGGS ROAD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050037",
-        "LATITUDE": 35.429722,
-        "LONGITUDE": -86.76305599999999,
+        "SITE_LOCATION": "700 Garrett Parkway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053236",
+        "LATITUDE": 35.433498,
+        "LONGITUDE": -86.759438,
         "permit_status": "Active"
       }
     },
@@ -1176,24 +890,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.78799999999995,
-          35.47220000000004
+          -86.76305599999995,
+          35.42972200000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNG110069",
-        "PERMITTEE_NAME": "imi Tennessee, LLC",
+        "PERMIT_NUMBER": "TNR050037",
+        "PERMITTEE_NAME": "Tennessee Technical Coatings, Corp.",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "RMCP",
-        "ISSUANCE_DATE": 1671062400000,
-        "EFFECTIVE_DATE": 1672531200000,
-        "EXPIRATION_DATE": 1824940800000,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761127442000,
+        "EFFECTIVE_DATE": 1761127442000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "1415 Rock Crusher Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110069",
-        "LATITUDE": 35.4722,
-        "LONGITUDE": -86.78800000000001,
+        "SITE_LOCATION": "1421 HIGGS ROAD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050037",
+        "LATITUDE": 35.429722,
+        "LONGITUDE": -86.76305599999999,
         "permit_status": "Active"
       }
     },
@@ -1202,24 +916,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.92251099999999,
-          35.43475600000005
+          -86.75361099999998,
+          35.43750000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR050235",
-        "PERMITTEE_NAME": "Servant Auto and Salvage, Inc",
+        "PERMIT_NUMBER": "TNR050005",
+        "PERMITTEE_NAME": "Marelli North America",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1753315200000,
-        "EFFECTIVE_DATE": 1753315200000,
+        "ISSUANCE_DATE": 1758153600000,
+        "EFFECTIVE_DATE": 1758153600000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "3064 Demastus Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050235",
-        "LATITUDE": 35.434756,
-        "LONGITUDE": -86.922511,
+        "SITE_LOCATION": "201 Garrett Parkway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050005",
+        "LATITUDE": 35.4375,
+        "LONGITUDE": -86.75361099999999,
         "permit_status": "Active"
       }
     },
@@ -1254,24 +968,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.75943799999999,
-          35.43349800000004
+          -86.77491999999995,
+          35.434000000000026
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR053236",
-        "PERMITTEE_NAME": "WestRock CP, LLC",
+        "PERMIT_NUMBER": "TNR056387",
+        "PERMITTEE_NAME": "AAA COOPER TRANSPORTATION, INC.",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1756892620000,
-        "EFFECTIVE_DATE": 1756892620000,
+        "ISSUANCE_DATE": 1758067200000,
+        "EFFECTIVE_DATE": 1758067200000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "700 Garrett Parkway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053236",
-        "LATITUDE": 35.433498,
-        "LONGITUDE": -86.759438,
+        "SITE_LOCATION": "995 SPRINGPLACE RD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056387",
+        "LATITUDE": 35.434000000000005,
+        "LONGITUDE": -86.77492,
         "permit_status": "Active"
       }
     },
@@ -1332,24 +1046,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.83694399999996,
-          35.461944000000074
+          -86.77447599999994,
+          35.437279000000046
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR051563",
-        "PERMITTEE_NAME": "Cedar Ridge Landfill, Inc. dba Waste Management, Inc. of Tennessee and Carcel and G. Construction, LLC dba 2313 Cedar Ridge Landfill",
+        "PERMIT_NUMBER": "TNG110032",
+        "PERMITTEE_NAME": "Smyrna Ready Mix Concrete, LLC",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1765152000000,
-        "EFFECTIVE_DATE": 1765152000000,
-        "EXPIRATION_DATE": 1909008000000,
+        "PERMIT_TYPE": "RMCP",
+        "ISSUANCE_DATE": 1675209600000,
+        "EFFECTIVE_DATE": 1677628800000,
+        "EXPIRATION_DATE": 1824940800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "2340 MOORESVILLE HIGHWAY",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051563",
-        "LATITUDE": 35.461943999999995,
-        "LONGITUDE": -86.836944,
+        "SITE_LOCATION": "725 South Ellington Parkway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110032",
+        "LATITUDE": 35.437279,
+        "LONGITUDE": -86.77447599999999,
         "permit_status": "Active"
       }
     },
@@ -1384,24 +1098,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.75361099999998,
-          35.43750000000006
+          -86.83694399999996,
+          35.461944000000074
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR050005",
-        "PERMITTEE_NAME": "Marelli North America",
+        "PERMIT_NUMBER": "TNR051563",
+        "PERMITTEE_NAME": "Cedar Ridge Landfill, Inc. dba Waste Management, Inc. of Tennessee and Carcel and G. Construction, LLC dba 2313 Cedar Ridge Landfill",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1758153600000,
-        "EFFECTIVE_DATE": 1758153600000,
+        "ISSUANCE_DATE": 1765152000000,
+        "EFFECTIVE_DATE": 1765152000000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "201 Garrett Parkway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050005",
-        "LATITUDE": 35.4375,
-        "LONGITUDE": -86.75361099999999,
+        "SITE_LOCATION": "2340 MOORESVILLE HIGHWAY",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051563",
+        "LATITUDE": 35.461943999999995,
+        "LONGITUDE": -86.836944,
         "permit_status": "Active"
       }
     },
@@ -1410,24 +1124,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.77491999999995,
-          35.434000000000026
+          -86.92251099999999,
+          35.43475600000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR056387",
-        "PERMITTEE_NAME": "AAA COOPER TRANSPORTATION, INC.",
+        "PERMIT_NUMBER": "TNR050235",
+        "PERMITTEE_NAME": "Servant Auto and Salvage, Inc",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1758067200000,
-        "EFFECTIVE_DATE": 1758067200000,
+        "ISSUANCE_DATE": 1753315200000,
+        "EFFECTIVE_DATE": 1753315200000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "995 SPRINGPLACE RD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056387",
-        "LATITUDE": 35.434000000000005,
-        "LONGITUDE": -86.77492,
+        "SITE_LOCATION": "3064 Demastus Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050235",
+        "LATITUDE": 35.434756,
+        "LONGITUDE": -86.922511,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.78799999999995,
+          35.47220000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNG110069",
+        "PERMITTEE_NAME": "imi Tennessee, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "RMCP",
+        "ISSUANCE_DATE": 1671062400000,
+        "EFFECTIVE_DATE": 1672531200000,
+        "EXPIRATION_DATE": 1824940800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "1415 Rock Crusher Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110069",
+        "LATITUDE": 35.4722,
+        "LONGITUDE": -86.78800000000001,
         "permit_status": "Active"
       }
     },
@@ -1618,24 +1358,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.76320999999996,
-          35.442413000000045
+          -86.83749999999998,
+          35.40277800000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR059505",
-        "PERMITTEE_NAME": "Commerce Metals, LLC",
+        "PERMIT_NUMBER": "597003",
+        "PERMITTEE_NAME": "City of Lewisburg",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1762732800000,
-        "EFFECTIVE_DATE": 1762732800000,
-        "EXPIRATION_DATE": 1909008000000,
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1771459200000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1799971200000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "1190 E COMMERCE ST",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059505",
-        "LATITUDE": 35.442413,
-        "LONGITUDE": -86.76321,
+        "SITE_LOCATION": "65ne New Lake Branch",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:597003",
+        "LATITUDE": 35.402778,
+        "LONGITUDE": -86.8375,
         "permit_status": "Active"
       }
     },
@@ -1696,24 +1436,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.83749999999998,
-          35.40277800000007
+          -86.76320999999996,
+          35.442413000000045
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "597003",
-        "PERMITTEE_NAME": "City of Lewisburg",
+        "PERMIT_NUMBER": "TNR059505",
+        "PERMITTEE_NAME": "Commerce Metals, LLC",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1771459200000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1799971200000,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1762732800000,
+        "EFFECTIVE_DATE": 1762732800000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "65ne New Lake Branch",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:597003",
-        "LATITUDE": 35.402778,
-        "LONGITUDE": -86.8375,
+        "SITE_LOCATION": "1190 E COMMERCE ST",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059505",
+        "LATITUDE": 35.442413,
+        "LONGITUDE": -86.76321,
         "permit_status": "Active"
       }
     },
@@ -1852,58 +1592,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.82929999999999,
-          35.585300000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR182657",
-        "PERMITTEE_NAME": "Douglas Todd Carson",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Hwy 431",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182657",
-        "LATITUDE": 35.585300000000004,
-        "LONGITUDE": -86.8293,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.81936699999994,
-          35.39398900000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR182729",
-        "PERMITTEE_NAME": "Jeff Poarch",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Hobo Shaw Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182729",
-        "LATITUDE": 35.393989,
-        "LONGITUDE": -86.819367,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -86.75887999999998,
           35.345155000000034
         ]
@@ -1930,25 +1618,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.77389999999997,
-          35.58511500000003
+          -86.78321999999997,
+          35.47340000000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183103",
-        "PERMITTEE_NAME": "Marshall County Board of Public Utilities",
-        "PERMITTING_ACTION": "Active",
+        "PERMIT_NUMBER": "TNR183089",
+        "PERMITTEE_NAME": "US Brick Centennial, LLC",
+        "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "Verona Caney Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183103",
-        "LATITUDE": 35.585115,
-        "LONGITUDE": -86.7739,
-        "permit_status": "Active"
+        "SITE_LOCATION": "Verona-Caney Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183089",
+        "LATITUDE": 35.473400000000005,
+        "LONGITUDE": -86.78322,
+        "permit_status": "Pending"
       }
     },
     {
@@ -1982,13 +1670,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.68927799999994,
-          35.592187000000024
+          -86.75802299999998,
+          35.45796000000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183239",
-        "PERMITTEE_NAME": "State of Tennessee, Department of General Services",
+        "PERMIT_NUMBER": "TNR183027",
+        "PERMITTEE_NAME": "Lennar Homes of Tennessee, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1996,10 +1684,140 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "WARNER RD 3690",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183239",
-        "LATITUDE": 35.592186999999996,
-        "LONGITUDE": -86.689278,
+        "SITE_LOCATION": "HOLLY GROVE ROAD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183027",
+        "LATITUDE": 35.45796,
+        "LONGITUDE": -86.758023,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.77199999999993,
+          35.46900000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR050765",
+        "PERMITTEE_NAME": "Pioneer Manufacturing, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1762387200000,
+        "EFFECTIVE_DATE": 1762387200000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "1520 Nashville Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050765",
+        "LATITUDE": 35.469,
+        "LONGITUDE": -86.772,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.77389999999997,
+          35.58511500000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183103",
+        "PERMITTEE_NAME": "Marshall County Board of Public Utilities",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Verona Caney Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183103",
+        "LATITUDE": 35.585115,
+        "LONGITUDE": -86.7739,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.80942299999998,
+          35.47783500000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR182815",
+        "PERMITTEE_NAME": "DR Horton, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "1501 New Columbia Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182815",
+        "LATITUDE": 35.477835,
+        "LONGITUDE": -86.809423,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.82929999999999,
+          35.585300000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR182657",
+        "PERMITTEE_NAME": "Douglas Todd Carson",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Hwy 431",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182657",
+        "LATITUDE": 35.585300000000004,
+        "LONGITUDE": -86.8293,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.68884999999995,
+          35.645087000000046
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183074",
+        "PERMITTEE_NAME": "Hwy 41 Investments Inc. DBA Bizee Mart #112",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "5349 Nashville Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183074",
+        "LATITUDE": 35.645087,
+        "LONGITUDE": -86.68885,
         "permit_status": "Active"
       }
     },
@@ -2034,58 +1852,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.75735299999997,
-          35.43427800000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR182851",
-        "PERMITTEE_NAME": "John Chunn",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Garrett Parkway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182851",
-        "LATITUDE": 35.434278,
-        "LONGITUDE": -86.757353,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.78668399999998,
-          35.473497000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183141",
-        "PERMITTEE_NAME": "Josh King Properties, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Rock Crusher Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183141",
-        "LATITUDE": 35.473497,
-        "LONGITUDE": -86.786684,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -86.81342599999994,
           35.47776500000003
         ]
@@ -2104,6 +1870,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182893",
         "LATITUDE": 35.477765,
         "LONGITUDE": -86.81342599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.75735299999997,
+          35.43427800000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR182851",
+        "PERMITTEE_NAME": "John Chunn",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Garrett Parkway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182851",
+        "LATITUDE": 35.434278,
+        "LONGITUDE": -86.757353,
         "permit_status": "Active"
       }
     },
@@ -2138,13 +1930,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.71353199999999,
-          35.56336300000004
+          -86.78668399999998,
+          35.473497000000066
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183482",
-        "PERMITTEE_NAME": "Cameron Coble",
+        "PERMIT_NUMBER": "TNR183141",
+        "PERMITTEE_NAME": "Josh King Properties, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -2152,10 +1944,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "Along Powell Lane, West of Hwy 31A",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183482",
-        "LATITUDE": 35.563362999999995,
-        "LONGITUDE": -86.713532,
+        "SITE_LOCATION": "Rock Crusher Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183141",
+        "LATITUDE": 35.473497,
+        "LONGITUDE": -86.786684,
         "permit_status": "Active"
       }
     },
@@ -2164,13 +1956,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.86384999999996,
-          35.38239000000004
+          -86.80616499999996,
+          35.48927800000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183465",
-        "PERMITTEE_NAME": "Douglas Hooten",
+        "PERMIT_NUMBER": "TNR183057",
+        "PERMITTEE_NAME": "Spring Creek Farms Partners LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -2178,10 +1970,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "Lynnville Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183465",
-        "LATITUDE": 35.38239,
-        "LONGITUDE": -86.86385,
+        "SITE_LOCATION": "1703 FRANKLIN PIKE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183057",
+        "LATITUDE": 35.489278,
+        "LONGITUDE": -86.806165,
         "permit_status": "Active"
       }
     },
@@ -2190,76 +1982,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.68113199999999,
-          35.66262300000005
+          -86.79802299999994,
+          35.36318000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183500",
-        "PERMITTEE_NAME": "Chris Threet",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Nashville Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183500",
-        "LATITUDE": 35.662622999999996,
-        "LONGITUDE": -86.68113199999999,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.74024899999995,
-          35.42356100000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183448",
-        "PERMITTEE_NAME": "Flying Hawk Properties, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "891 INDUSTRIAL DR",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183448",
-        "LATITUDE": 35.423561,
-        "LONGITUDE": -86.74024899999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.89526599999994,
-          35.44343900000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR26.199",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "NR2508.4063",
+        "PERMITTEE_NAME": "Kent Peters",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1790553600000,
-        "EFFECTIVE_DATE": 1790553600000,
-        "EXPIRATION_DATE": 1905033600000,
+        "ISSUANCE_DATE": 1758240000000,
+        "EFFECTIVE_DATE": 1758240000000,
+        "EXPIRATION_DATE": 1915920000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "State Route 373 at Log Mile 2.70",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.199",
-        "LATITUDE": 35.443439,
-        "LONGITUDE": -86.89526599999999,
+        "SITE_LOCATION": "1108 Poor House Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4063",
+        "LATITUDE": 35.36318,
+        "LONGITUDE": -86.798023,
         "permit_status": "Active"
       }
     },
@@ -2268,102 +2008,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.82439799999997,
-          35.35356600000006
+          -86.78845699999994,
+          35.46990100000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR051678",
-        "PERMITTEE_NAME": "Freeman Borrow Pit",
+        "PERMIT_NUMBER": "TNR183301",
+        "PERMITTEE_NAME": "Connelly Dream Center",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Rock Crusher Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183301",
+        "LATITUDE": 35.469901,
+        "LONGITUDE": -86.788457,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.70826499999998,
+          35.60535200000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR059968",
+        "PERMITTEE_NAME": "Jeffrey Pennington",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1794182400000,
-        "EFFECTIVE_DATE": 1794182400000,
+        "ISSUANCE_DATE": 1763424000000,
+        "EFFECTIVE_DATE": 1763424000000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "2745 CHERRY CORNER ROAD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051678",
-        "LATITUDE": 35.353566,
-        "LONGITUDE": -86.824398,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.63748299999997,
-          35.32004100000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR25.183c",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1780012800000,
-        "EFFECTIVE_DATE": 1780012800000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "SR-130 Bridge over Cane Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.183c",
-        "LATITUDE": 35.320040999999996,
-        "LONGITUDE": -86.637483,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.70151599999997,
-          35.603334000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183469",
-        "PERMITTEE_NAME": "Chris Threet",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Caney Springs Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183469",
-        "LATITUDE": 35.603334,
-        "LONGITUDE": -86.701516,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.69876599999998,
-          35.612903000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183460",
-        "PERMITTEE_NAME": "MCDONALD'S USA, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "4651 Nashville Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183460",
-        "LATITUDE": 35.612902999999996,
-        "LONGITUDE": -86.69876599999999,
+        "SITE_LOCATION": "2100 CANEY SPRINGS ROAD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059968",
+        "LATITUDE": 35.605351999999996,
+        "LONGITUDE": -86.708265,
         "permit_status": "Active"
       }
     },
@@ -2424,102 +2112,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.78845699999994,
-          35.46990100000005
+          -86.82439799999997,
+          35.35356600000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183301",
-        "PERMITTEE_NAME": "Connelly Dream Center",
+        "PERMIT_NUMBER": "TNR051678",
+        "PERMITTEE_NAME": "Freeman Borrow Pit",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1794182400000,
+        "EFFECTIVE_DATE": 1794182400000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "Rock Crusher Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183301",
-        "LATITUDE": 35.469901,
-        "LONGITUDE": -86.788457,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.68927799999994,
-          35.592187000000024
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183337",
-        "PERMITTEE_NAME": "Tennessee State Parks",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "WARNER RD 3690",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183337",
-        "LATITUDE": 35.592186999999996,
-        "LONGITUDE": -86.689278,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.88103999999998,
-          35.44487000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183442",
-        "PERMITTEE_NAME": "Hale Hawkins",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "Globe Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183442",
-        "LATITUDE": 35.44487,
-        "LONGITUDE": -86.88104,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.71797299999997,
-          35.585275000000024
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS26.104",
-        "PERMITTEE_NAME": "Henry Horton State Park",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1790035200000,
-        "EFFECTIVE_DATE": 1789948800000,
-        "EXPIRATION_DATE": 1947628800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Marshall",
-        "SITE_LOCATION": "2035 River Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS26.104",
-        "LATITUDE": 35.585274999999996,
-        "LONGITUDE": -86.717973,
+        "SITE_LOCATION": "2745 CHERRY CORNER ROAD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051678",
+        "LATITUDE": 35.353566,
+        "LONGITUDE": -86.824398,
         "permit_status": "Active"
       }
     },
@@ -2554,24 +2164,128 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.78838199999996,
-          36.58540700000003
+          -86.69876599999998,
+          35.612903000000074
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS26.187",
-        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency",
+        "PERMIT_NUMBER": "TNR183460",
+        "PERMITTEE_NAME": "MCDONALD'S USA, LLC",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1792368000000,
-        "EFFECTIVE_DATE": 1792368000000,
-        "EXPIRATION_DATE": 1950048000000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Marshall",
-        "SITE_LOCATION": "1006 Milltown Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS26.187",
-        "LATITUDE": 36.585407,
-        "LONGITUDE": -86.788382,
+        "SITE_LOCATION": "4651 Nashville Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183460",
+        "LATITUDE": 35.612902999999996,
+        "LONGITUDE": -86.69876599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.89526599999994,
+          35.44343900000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR26.199",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1790553600000,
+        "EFFECTIVE_DATE": 1790553600000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "State Route 373 at Log Mile 2.70",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.199",
+        "LATITUDE": 35.443439,
+        "LONGITUDE": -86.89526599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.63748299999997,
+          35.32004100000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR25.183c",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1780012800000,
+        "EFFECTIVE_DATE": 1780012800000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "SR-130 Bridge over Cane Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.183c",
+        "LATITUDE": 35.320040999999996,
+        "LONGITUDE": -86.637483,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.70151599999997,
+          35.603334000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183469",
+        "PERMITTEE_NAME": "Chris Threet",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Caney Springs Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183469",
+        "LATITUDE": 35.603334,
+        "LONGITUDE": -86.701516,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.68927799999994,
+          35.592187000000024
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183337",
+        "PERMITTEE_NAME": "Tennessee State Parks",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "WARNER RD 3690",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183337",
+        "LATITUDE": 35.592186999999996,
+        "LONGITUDE": -86.689278,
         "permit_status": "Active"
       }
     },
@@ -2624,6 +2338,266 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4026",
         "LATITUDE": 35.5696,
         "LONGITUDE": -86.7921,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.76126999999997,
+          35.45260500000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183190",
+        "PERMITTEE_NAME": "Joshua Hesse",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "1200 Finley Beech Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183190",
+        "LATITUDE": 35.452605,
+        "LONGITUDE": -86.76127,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.88605699999994,
+          35.44779200000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183222",
+        "PERMITTEE_NAME": "King Land Investments, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "3001 Mooresville Hwy",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183222",
+        "LATITUDE": 35.447792,
+        "LONGITUDE": -86.886057,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.80616499999996,
+          35.48927800000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR182950.02",
+        "PERMITTEE_NAME": "D.R. Horton, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "1703 FRANKLIN PIKE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182950.02",
+        "LATITUDE": 35.489278,
+        "LONGITUDE": -86.806165,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.88349999999997,
+          35.31044000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183252",
+        "PERMITTEE_NAME": "Bill Woods, Woods Equipment, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Globe Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183252",
+        "LATITUDE": 35.31044,
+        "LONGITUDE": -86.8835,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.67919999999998,
+          35.64480000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183224",
+        "PERMITTEE_NAME": "Spring Creek Farm Partners, LLC",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Stevens Road and Highway 99(4511 Eagleville Pike)",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183224",
+        "LATITUDE": 35.644800000000004,
+        "LONGITUDE": -86.67920000000001,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.86384999999996,
+          35.38239000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183465",
+        "PERMITTEE_NAME": "Douglas Hooten",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Lynnville Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183465",
+        "LATITUDE": 35.38239,
+        "LONGITUDE": -86.86385,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.78838199999996,
+          36.58540700000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS26.187",
+        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1792368000000,
+        "EFFECTIVE_DATE": 1792368000000,
+        "EXPIRATION_DATE": 1950048000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "1006 Milltown Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS26.187",
+        "LATITUDE": 36.585407,
+        "LONGITUDE": -86.788382,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.71797299999997,
+          35.585275000000024
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS26.104",
+        "PERMITTEE_NAME": "Henry Horton State Park",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1790035200000,
+        "EFFECTIVE_DATE": 1789948800000,
+        "EXPIRATION_DATE": 1947628800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "2035 River Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS26.104",
+        "LATITUDE": 35.585274999999996,
+        "LONGITUDE": -86.717973,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.88103999999998,
+          35.44487000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183442",
+        "PERMITTEE_NAME": "Hale Hawkins",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "Globe Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183442",
+        "LATITUDE": 35.44487,
+        "LONGITUDE": -86.88104,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.68927799999994,
+          35.592187000000024
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183239",
+        "PERMITTEE_NAME": "State of Tennessee, Department of General Services",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Marshall",
+        "SITE_LOCATION": "WARNER RD 3690",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183239",
+        "LATITUDE": 35.592186999999996,
+        "LONGITUDE": -86.689278,
         "permit_status": "Active"
       }
     }

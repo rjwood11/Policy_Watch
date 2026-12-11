@@ -6,84 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137836",
-        "PERMITTEE_NAME": "Kathleen and Richard Villarreal",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137836",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137759",
-        "PERMITTEE_NAME": "Savage Builders",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137759",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.77588199999997,
-          36.25839800000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137686",
-        "PERMITTEE_NAME": "TB Properties",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Luttrell",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137686",
-        "LATITUDE": 36.258398,
-        "LONGITUDE": -83.775882,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -83.88659999999999,
           36.19050000000004
         ]
@@ -110,13 +32,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.83058799999998,
-          36.237085000000036
+          -83.86341199999998,
+          36.317247000000066
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137438",
-        "PERMITTEE_NAME": "Union County Board of Education",
+        "PERMIT_NUMBER": "TNR137617",
+        "PERMITTEE_NAME": "Kathryn Dunlap",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -124,10 +46,36 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Union",
-        "SITE_LOCATION": "John Deere Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137438",
-        "LATITUDE": 36.237085,
-        "LONGITUDE": -83.83058799999999,
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137617",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.94309999999996,
+          36.21080500000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS24.094",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1718841600000,
+        "EFFECTIVE_DATE": 1718841600000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "SR-71, Culvert replacement at LM 1.2",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.094",
+        "LATITUDE": 36.210805,
+        "LONGITUDE": -83.9431,
         "permit_status": "Active"
       }
     },
@@ -141,150 +89,20 @@
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137334",
-        "PERMITTEE_NAME": "Danny Thomas",
-        "PERMITTING_ACTION": "Active",
+        "PERMIT_NUMBER": "TNR137600",
+        "PERMITTEE_NAME": "Audrey Kernan",
+        "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Union",
         "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137334",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137600",
         "LATITUDE": 36.317247,
         "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.78569999999996,
-          36.18680000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137659",
-        "PERMITTEE_NAME": "City of Luttrell",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "101 STOWERS DR",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137659",
-        "LATITUDE": 36.186800000000005,
-        "LONGITUDE": -83.7857,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138186",
-        "PERMITTEE_NAME": "Darla Cunningham",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138186",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.82439999999997,
-          36.33880000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR136575",
-        "PERMITTEE_NAME": "Alpes Sanfer Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "2158 Sharps Chapel Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR136575",
-        "LATITUDE": 36.3388,
-        "LONGITUDE": -83.8244,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138292",
-        "PERMITTEE_NAME": "Walter Rapacz Leslie A Rapacz",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138292",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138088",
-        "PERMITTEE_NAME": "Ken Bahr",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138088",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
+        "permit_status": "Pending"
       }
     },
     {
@@ -310,32 +128,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138032",
         "LATITUDE": 36.244582,
         "LONGITUDE": -83.80796,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138017",
-        "PERMITTEE_NAME": "James L. Talkie",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138017",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
         "permit_status": "Active"
       }
     },
@@ -370,6 +162,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138363",
+        "PERMITTEE_NAME": "Brian Green",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138363",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -83.87949099999997,
           36.30186400000008
         ]
@@ -396,13 +214,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.80894599999993,
-          36.24531200000007
+          -83.86341199999998,
+          36.317247000000066
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR138240",
-        "PERMITTEE_NAME": "LKM Properties, LP",
+        "PERMIT_NUMBER": "TNR138186",
+        "PERMITTEE_NAME": "Darla Cunningham",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -410,10 +228,140 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Union",
-        "SITE_LOCATION": "3636 Maynardville Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138240",
-        "LATITUDE": 36.245312,
-        "LONGITUDE": -83.80894599999999,
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138186",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138463",
+        "PERMITTEE_NAME": "Jenifer Leathes",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138463",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138017",
+        "PERMITTEE_NAME": "James L. Talkie",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138017",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138409",
+        "PERMITTEE_NAME": "William E Theado",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138409",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.93065499999994,
+          36.24226600000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138366",
+        "PERMITTEE_NAME": "Tennessee State Parks",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "BIG RIDGE PARK RD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138366",
+        "LATITUDE": 36.242266,
+        "LONGITUDE": -83.930655,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.71555599999994,
+          36.253333000000055
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2603.129",
+        "PERMITTEE_NAME": "Union County Highway Department",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1786406400000,
+        "EFFECTIVE_DATE": 1786406400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "555 Little Tater Valley Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.129",
+        "LATITUDE": 36.253333,
+        "LONGITUDE": -83.71555599999999,
         "permit_status": "Active"
       }
     },
@@ -474,6 +422,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.87219899999997,
+          36.30792500000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138302",
+        "PERMITTEE_NAME": "BRET CARLYLE",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "1496 RUSSELL BROTHERS ROAD Lot 415",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138302",
+        "LATITUDE": 36.307925,
+        "LONGITUDE": -83.872199,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.80894599999993,
+          36.24531200000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138240",
+        "PERMITTEE_NAME": "LKM Properties, LP",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "3636 Maynardville Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138240",
+        "LATITUDE": 36.245312,
+        "LONGITUDE": -83.80894599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138477",
+        "PERMITTEE_NAME": "Terry & Patricia Puckett",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138477",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -83.90169999999995,
           36.16900000000004
         ]
@@ -492,6 +518,58 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR136804",
         "LATITUDE": 36.169000000000004,
         "LONGITUDE": -83.9017,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138292",
+        "PERMITTEE_NAME": "Walter Rapacz Leslie A Rapacz",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138292",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.82439999999997,
+          36.33880000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR136575",
+        "PERMITTEE_NAME": "Alpes Sanfer Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "2158 Sharps Chapel Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR136575",
+        "LATITUDE": 36.3388,
+        "LONGITUDE": -83.8244,
         "permit_status": "Active"
       }
     },
@@ -526,32 +604,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.88343399999997,
-          36.20999000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053206",
-        "PERMITTEE_NAME": "CMH Manufacturing, Inc. dba Clayton Maynardville",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761350400000,
-        "EFFECTIVE_DATE": 1761350400000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "164 Racoon Valley Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053206",
-        "LATITUDE": 36.20999,
-        "LONGITUDE": -83.883434,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -83.89805499999994,
           36.18416600000006
         ]
@@ -578,24 +630,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.77220299999999,
-          36.19303000000008
+          -83.88343399999997,
+          36.20999000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR056006",
-        "PERMITTEE_NAME": "131 Automotive Parts",
+        "PERMIT_NUMBER": "TNR053206",
+        "PERMITTEE_NAME": "CMH Manufacturing, Inc. dba Clayton Maynardville",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1766016000000,
-        "EFFECTIVE_DATE": 1766016000000,
+        "ISSUANCE_DATE": 1761350400000,
+        "EFFECTIVE_DATE": 1761350400000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Union",
-        "SITE_LOCATION": "615 TAZEWELL PIKE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056006",
-        "LATITUDE": 36.19303,
-        "LONGITUDE": -83.77220299999999,
+        "SITE_LOCATION": "164 Racoon Valley Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053206",
+        "LATITUDE": 36.20999,
+        "LONGITUDE": -83.883434,
         "permit_status": "Active"
       }
     },
@@ -622,6 +674,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR055906",
         "LATITUDE": 36.227778,
         "LONGITUDE": -83.852778,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.77220299999999,
+          36.19303000000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR056006",
+        "PERMITTEE_NAME": "131 Automotive Parts",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1766016000000,
+        "EFFECTIVE_DATE": 1766016000000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "615 TAZEWELL PIKE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056006",
+        "LATITUDE": 36.19303,
+        "LONGITUDE": -83.77220299999999,
         "permit_status": "Active"
       }
     },
@@ -786,32 +864,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.91979999999995,
-          36.21550000000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS20.315",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1611014400000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "SR-61, LM 6.9",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.315",
-        "LATITUDE": 36.2155,
-        "LONGITUDE": -83.91980000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -83.75922299999996,
           36.29050300000006
         ]
@@ -838,13 +890,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.80273499999998,
-          36.17386200000004
+          -83.91979999999995,
+          36.21550000000008
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR136530",
-        "PERMITTEE_NAME": "Travis Bowman",
+        "PERMIT_NUMBER": "NRS20.315",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1611014400000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "SR-61, LM 6.9",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.315",
+        "LATITUDE": 36.2155,
+        "LONGITUDE": -83.91980000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.81501799999995,
+          36.24096600000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR136504",
+        "PERMITTEE_NAME": "Land Spec LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -852,10 +930,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Union",
-        "SITE_LOCATION": "1705 Tazewell Pke",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR136530",
-        "LATITUDE": 36.173862,
-        "LONGITUDE": -83.802735,
+        "SITE_LOCATION": "Main St.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR136504",
+        "LATITUDE": 36.240966,
+        "LONGITUDE": -83.815018,
         "permit_status": "Active"
       }
     },
@@ -895,34 +973,8 @@
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137600",
-        "PERMITTEE_NAME": "Audrey Kernan",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137600",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137509",
-        "PERMITTEE_NAME": "Robert & Paula Potter",
+        "PERMIT_NUMBER": "TNR137334",
+        "PERMITTEE_NAME": "Danny Thomas",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -931,7 +983,7 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Union",
         "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137509",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137334",
         "LATITUDE": 36.317247,
         "LONGITUDE": -83.863412,
         "permit_status": "Active"
@@ -942,13 +994,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
+          -83.80273499999998,
+          36.17386200000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137744",
-        "PERMITTEE_NAME": "Savage Builders",
+        "PERMIT_NUMBER": "TNR136530",
+        "PERMITTEE_NAME": "Travis Bowman",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -956,244 +1008,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137744",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137612",
-        "PERMITTEE_NAME": "Jeff & Rene Ritsema",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137612",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.90230499999996,
-          36.174450000000036
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2403.099",
-        "PERMITTEE_NAME": "Adam Blake Cranford",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1723680000000,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Jogging St",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2403.099",
-        "LATITUDE": 36.17445,
-        "LONGITUDE": -83.902305,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137564",
-        "PERMITTEE_NAME": "Jeff & Shannon Ramsey",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137564",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.94309999999996,
-          36.21080500000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS24.094",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1718841600000,
-        "EFFECTIVE_DATE": 1718841600000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "SR-71, Culvert replacement at LM 1.2",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.094",
-        "LATITUDE": 36.210805,
-        "LONGITUDE": -83.9431,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137655",
-        "PERMITTEE_NAME": "Danielle Page",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137655",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.88343399999997,
-          36.20999000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137771",
-        "PERMITTEE_NAME": "CMH Manufacturing, INC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "164 Racoon Valley Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137771",
-        "LATITUDE": 36.20999,
-        "LONGITUDE": -83.883434,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137617",
-        "PERMITTEE_NAME": "Kathryn Dunlap",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137617",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.81501799999995,
-          36.24096600000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR136504",
-        "PERMITTEE_NAME": "Land Spec LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Main St.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR136504",
-        "LATITUDE": 36.240966,
-        "LONGITUDE": -83.815018,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.85919999999999,
-          36.21690000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR192121",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "widen SR-33 from South of SR-144 left to SR-61 in Maynardsville",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192121",
-        "LATITUDE": 36.2169,
-        "LONGITUDE": -83.8592,
+        "SITE_LOCATION": "1705 Tazewell Pke",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR136530",
+        "LATITUDE": 36.173862,
+        "LONGITUDE": -83.802735,
         "permit_status": "Active"
       }
     },
@@ -1233,8 +1051,8 @@
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR138463",
-        "PERMITTEE_NAME": "Jenifer Leathes",
+        "PERMIT_NUMBER": "TNR137564",
+        "PERMITTEE_NAME": "Jeff & Shannon Ramsey",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1243,7 +1061,345 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Union",
         "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138463",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137564",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.83058799999998,
+          36.237085000000036
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137438",
+        "PERMITTEE_NAME": "Union County Board of Education",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "John Deere Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137438",
+        "LATITUDE": 36.237085,
+        "LONGITUDE": -83.83058799999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138088",
+        "PERMITTEE_NAME": "Ken Bahr",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138088",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138072",
+        "PERMITTEE_NAME": "Justo Capacete",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138072",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137953",
+        "PERMITTEE_NAME": "Donald & Darlene Fricke",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137953",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137902",
+        "PERMITTEE_NAME": "Gerald Brand",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137902",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137878",
+        "PERMITTEE_NAME": "S & S Construction Services",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137878",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.78878199999997,
+          36.25301700000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2503.154",
+        "PERMITTEE_NAME": "The City of Maynardville",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1759968000000,
+        "EFFECTIVE_DATE": 1759968000000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "121 Ailor Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2503.154",
+        "LATITUDE": 36.253017,
+        "LONGITUDE": -83.788782,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.70939999999996,
+          36.258500000000026
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2503.067",
+        "PERMITTEE_NAME": "Luttrell-Blaine-Corryton Utility District",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1743724800000,
+        "EFFECTIVE_DATE": 1743724800000,
+        "EXPIRATION_DATE": 1775520000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "820 Tater Valley Road,",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2503.067",
+        "LATITUDE": 36.258500000000005,
+        "LONGITUDE": -83.7094,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.85919999999999,
+          36.21690000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192121",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "widen SR-33 from South of SR-144 left to SR-61 in Maynardsville",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192121",
+        "LATITUDE": 36.2169,
+        "LONGITUDE": -83.8592,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.85919999999999,
+          36.21690000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS21.138-26",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1786320000000,
+        "EFFECTIVE_DATE": 1797120000000,
+        "EXPIRATION_DATE": 1954800000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "widen SR-33 from South of SR-144 left to SR-61 in Maynardsville",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.138-26",
+        "LATITUDE": 36.2169,
+        "LONGITUDE": -83.8592,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.83757199999997,
+          36.22978200000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138533",
+        "PERMITTEE_NAME": "David Parton",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1792627200000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Maynardville Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138533",
+        "LATITUDE": 36.229782,
+        "LONGITUDE": -83.837572,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137893",
+        "PERMITTEE_NAME": "Casey Moore",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137893",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138374",
+        "PERMITTEE_NAME": "John Mulder",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138374",
         "LATITUDE": 36.317247,
         "LONGITUDE": -83.863412,
         "permit_status": "Active"
@@ -1285,6 +1441,32 @@
         ]
       },
       "properties": {
+        "PERMIT_NUMBER": "NR2603.089",
+        "PERMITTEE_NAME": "Dan Westberg",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1778198400000,
+        "EFFECTIVE_DATE": 1778198400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.089",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
         "PERMIT_NUMBER": "NR2603.088",
         "PERMITTEE_NAME": "Dan Westberg",
         "PERMITTING_ACTION": "Active",
@@ -1296,6 +1478,292 @@
         "COUNTY": "Union",
         "SITE_LOCATION": "Sunset Bay",
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.088",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137912",
+        "PERMITTEE_NAME": "Lori Macke",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137912",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137869",
+        "PERMITTEE_NAME": "Charles & Brenda Nowak",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137869",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137856",
+        "PERMITTEE_NAME": "Matt Dibb",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137856",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137850",
+        "PERMITTEE_NAME": "A&ASal LLC",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137850",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137870",
+        "PERMITTEE_NAME": "Collins Property",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137870",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137744",
+        "PERMITTEE_NAME": "Savage Builders",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137744",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.78569999999996,
+          36.18680000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137659",
+        "PERMITTEE_NAME": "City of Luttrell",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "101 STOWERS DR",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137659",
+        "LATITUDE": 36.186800000000005,
+        "LONGITUDE": -83.7857,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137509",
+        "PERMITTEE_NAME": "Robert & Paula Potter",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137509",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137655",
+        "PERMITTEE_NAME": "Danielle Page",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137655",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.77588199999997,
+          36.25839800000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137686",
+        "PERMITTEE_NAME": "TB Properties",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Luttrell",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137686",
+        "LATITUDE": 36.258398,
+        "LONGITUDE": -83.775882,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137759",
+        "PERMITTEE_NAME": "Savage Builders",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137759",
         "LATITUDE": 36.317247,
         "LONGITUDE": -83.863412,
         "permit_status": "Active"
@@ -1358,448 +1826,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138363",
-        "PERMITTEE_NAME": "Brian Green",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138363",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.93065499999994,
-          36.24226600000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138366",
-        "PERMITTEE_NAME": "Tennessee State Parks",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "BIG RIDGE PARK RD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138366",
-        "LATITUDE": 36.242266,
-        "LONGITUDE": -83.930655,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.85919999999999,
-          36.21690000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS21.138-26",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1786320000000,
-        "EFFECTIVE_DATE": 1797120000000,
-        "EXPIRATION_DATE": 1954800000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "widen SR-33 from South of SR-144 left to SR-61 in Maynardsville",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.138-26",
-        "LATITUDE": 36.2169,
-        "LONGITUDE": -83.8592,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138374",
-        "PERMITTEE_NAME": "John Mulder",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138374",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.83757199999997,
-          36.22978200000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138533",
-        "PERMITTEE_NAME": "David Parton",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1792627200000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Maynardville Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138533",
-        "LATITUDE": 36.229782,
-        "LONGITUDE": -83.837572,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138477",
-        "PERMITTEE_NAME": "Terry & Patricia Puckett",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138477",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.71555599999994,
-          36.253333000000055
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2603.129",
-        "PERMITTEE_NAME": "Union County Highway Department",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1786406400000,
-        "EFFECTIVE_DATE": 1786406400000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "555 Little Tater Valley Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.129",
-        "LATITUDE": 36.253333,
-        "LONGITUDE": -83.71555599999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.87219899999997,
-          36.30792500000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138302",
-        "PERMITTEE_NAME": "BRET CARLYLE",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "1496 RUSSELL BROTHERS ROAD Lot 415",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138302",
-        "LATITUDE": 36.307925,
-        "LONGITUDE": -83.872199,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138409",
-        "PERMITTEE_NAME": "William E Theado",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138409",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2603.089",
-        "PERMITTEE_NAME": "Dan Westberg",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1778198400000,
-        "EFFECTIVE_DATE": 1778198400000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.089",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.78878199999997,
-          36.25301700000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2503.154",
-        "PERMITTEE_NAME": "The City of Maynardville",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1759968000000,
-        "EFFECTIVE_DATE": 1759968000000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "121 Ailor Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2503.154",
-        "LATITUDE": 36.253017,
-        "LONGITUDE": -83.788782,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138072",
-        "PERMITTEE_NAME": "Justo Capacete",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138072",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.70939999999996,
-          36.258500000000026
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2503.067",
-        "PERMITTEE_NAME": "Luttrell-Blaine-Corryton Utility District",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1743724800000,
-        "EFFECTIVE_DATE": 1743724800000,
-        "EXPIRATION_DATE": 1775520000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "820 Tater Valley Road,",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2503.067",
-        "LATITUDE": 36.258500000000005,
-        "LONGITUDE": -83.7094,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137902",
-        "PERMITTEE_NAME": "Gerald Brand",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137902",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137878",
-        "PERMITTEE_NAME": "S & S Construction Services",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137878",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138372",
-        "PERMITTEE_NAME": "Michael McVey",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138372",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137953",
-        "PERMITTEE_NAME": "Donald & Darlene Fricke",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137953",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -83.79540499999996,
           36.253453000000036
         ]
@@ -1807,7 +1833,7 @@
       "properties": {
         "PERMIT_NUMBER": "TNR138596",
         "PERMITTEE_NAME": "Waffle House Inc",
-        "PERMITTING_ACTION": "Pending",
+        "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
         "EFFECTIVE_DATE": null,
@@ -1857,84 +1883,6 @@
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137850",
-        "PERMITTEE_NAME": "A&ASal LLC",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137850",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137893",
-        "PERMITTEE_NAME": "Casey Moore",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137893",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.87083399999995,
-          36.29488100000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2603.136",
-        "PERMITTEE_NAME": "Michael & Lori Noel",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1787788800000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Noel Property",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.136",
-        "LATITUDE": 36.294881,
-        "LONGITUDE": -83.870834,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
         "PERMIT_NUMBER": "TNR138322",
         "PERMITTEE_NAME": "Michael Saucier",
         "PERMITTING_ACTION": "Active",
@@ -1946,6 +1894,32 @@
         "COUNTY": "Union",
         "SITE_LOCATION": "Sunset Bay",
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138322",
+        "LATITUDE": 36.317247,
+        "LONGITUDE": -83.863412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.86341199999998,
+          36.317247000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138372",
+        "PERMITTEE_NAME": "Michael McVey",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Sunset Bay",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138372",
         "LATITUDE": 36.317247,
         "LONGITUDE": -83.863412,
         "permit_status": "Active"
@@ -2008,13 +1982,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.87083399999995,
+          36.29488100000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2603.136",
+        "PERMITTEE_NAME": "Michael & Lori Noel",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1787788800000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "Noel Property",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.136",
+        "LATITUDE": 36.294881,
+        "LONGITUDE": -83.870834,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.88343399999997,
+          36.20999000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137771",
+        "PERMITTEE_NAME": "CMH Manufacturing, INC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Union",
+        "SITE_LOCATION": "164 Racoon Valley Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137771",
+        "LATITUDE": 36.20999,
+        "LONGITUDE": -83.883434,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -83.86341199999998,
           36.317247000000066
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137869",
-        "PERMITTEE_NAME": "Charles & Brenda Nowak",
+        "PERMIT_NUMBER": "TNR137836",
+        "PERMITTEE_NAME": "Kathleen and Richard Villarreal",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -2023,7 +2049,7 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Union",
         "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137869",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137836",
         "LATITUDE": 36.317247,
         "LONGITUDE": -83.863412,
         "permit_status": "Active"
@@ -2039,8 +2065,8 @@
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137912",
-        "PERMITTEE_NAME": "Lori Macke",
+        "PERMIT_NUMBER": "TNR137612",
+        "PERMITTEE_NAME": "Jeff & Rene Ritsema",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -2049,7 +2075,7 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Union",
         "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137912",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137612",
         "LATITUDE": 36.317247,
         "LONGITUDE": -83.863412,
         "permit_status": "Active"
@@ -2060,50 +2086,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
+          -83.90230499999996,
+          36.174450000000036
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137870",
-        "PERMITTEE_NAME": "Collins Property",
+        "PERMIT_NUMBER": "NR2403.099",
+        "PERMITTEE_NAME": "Adam Blake Cranford",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
+        "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "EFFECTIVE_DATE": 1723680000000,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137870",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.86341199999998,
-          36.317247000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137856",
-        "PERMITTEE_NAME": "Matt Dibb",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Union",
-        "SITE_LOCATION": "Sunset Bay",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137856",
-        "LATITUDE": 36.317247,
-        "LONGITUDE": -83.863412,
+        "SITE_LOCATION": "Jogging St",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2403.099",
+        "LATITUDE": 36.17445,
+        "LONGITUDE": -83.902305,
         "permit_status": "Active"
       }
     }

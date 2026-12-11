@@ -6,266 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.42523899999998,
-          36.08886700000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS24.232",
-        "PERMITTEE_NAME": "CSX Transportation Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1733875200000,
-        "EFFECTIVE_DATE": 1733875200000,
-        "EXPIRATION_DATE": 1891555200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "LOW GAP RD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.232",
-        "LATITUDE": 36.088867,
-        "LONGITUDE": -82.42523899999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.34615099999996,
-          36.193842000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.044D",
-        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1697414400000,
-        "EFFECTIVE_DATE": 1697414400000,
-        "EXPIRATION_DATE": 1855180800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "Cherokee National Forest",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.044D",
-        "LATITUDE": 36.193842,
-        "LONGITUDE": -82.34615099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.34615099999996,
-          36.193842000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.044G",
-        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1697414400000,
-        "EFFECTIVE_DATE": 1697414400000,
-        "EXPIRATION_DATE": 1855180800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "Cherokee National Forest",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.044G",
-        "LATITUDE": 36.193842,
-        "LONGITUDE": -82.34615099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.34615099999996,
-          36.193842000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.044",
-        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1697414400000,
-        "EFFECTIVE_DATE": 1697414400000,
-        "EXPIRATION_DATE": 1855180800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "Cherokee National Forest",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.044",
-        "LATITUDE": 36.193842,
-        "LONGITUDE": -82.34615099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.49651099999994,
-          36.07770400000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162322",
-        "PERMITTEE_NAME": "Erwin Utilities Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "Lower Higgins Creek Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162322",
-        "LATITUDE": 36.077704,
-        "LONGITUDE": -82.496511,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.34615099999996,
-          36.193842000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.044E",
-        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1697414400000,
-        "EFFECTIVE_DATE": 1697414400000,
-        "EXPIRATION_DATE": 1855180800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "Cherokee National Forest",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.044E",
-        "LATITUDE": 36.193842,
-        "LONGITUDE": -82.34615099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.49226399999998,
-          36.01775800000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162239",
-        "PERMITTEE_NAME": "Coffee Ridge, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "end of Farnor Rd.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162239",
-        "LATITUDE": 36.017758,
-        "LONGITUDE": -82.49226399999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.34615099999996,
-          36.193842000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.044I",
-        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1697414400000,
-        "EFFECTIVE_DATE": 1697414400000,
-        "EXPIRATION_DATE": 1855180800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "Cherokee National Forest",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.044I",
-        "LATITUDE": 36.193842,
-        "LONGITUDE": -82.34615099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.32611099999997,
-          36.25555600000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162431",
-        "PERMITTEE_NAME": "Summers-Taylor, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "320 Bill Garland Road ",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162431",
-        "LATITUDE": 36.255556,
-        "LONGITUDE": -82.326111,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.44038499999994,
-          36.15300800000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS24.213",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1731974400000,
-        "EFFECTIVE_DATE": 1731974400000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "SR-81",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.213",
-        "LATITUDE": 36.153008,
-        "LONGITUDE": -82.44038499999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -82.34615099999996,
           36.193842000000075
         ]
@@ -318,24 +58,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.44641599999994,
-          36.10540000000003
+          -82.38761899999997,
+          36.17893200000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2606.014",
-        "PERMITTEE_NAME": "Unicoi County Mayor's Office",
+        "PERMIT_NUMBER": "NR2406.044",
+        "PERMITTEE_NAME": "William Barrett",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1769644800000,
+        "EFFECTIVE_DATE": 1715817600000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "458 McInturff Springs Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2406.044",
+        "LATITUDE": 36.178931999999996,
+        "LONGITUDE": -82.387619,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.34954999999997,
+          36.19423000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR25.153",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1754265600000,
+        "EFFECTIVE_DATE": 1754265600000,
         "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Unicoi",
-        "SITE_LOCATION": "2200 Chestoa Pike",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.014",
-        "LATITUDE": 36.1054,
-        "LONGITUDE": -82.446416,
+        "SITE_LOCATION": "SR-107 / 173",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.153",
+        "LATITUDE": 36.19423,
+        "LONGITUDE": -82.34955,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.34615099999996,
+          36.193842000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS23.044G",
+        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1697414400000,
+        "EFFECTIVE_DATE": 1697414400000,
+        "EXPIRATION_DATE": 1855180800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "Cherokee National Forest",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.044G",
+        "LATITUDE": 36.193842,
+        "LONGITUDE": -82.34615099999999,
         "permit_status": "Active"
       }
     },
@@ -396,58 +188,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.49730499999998,
-          36.04277600000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2506.299",
-        "PERMITTEE_NAME": "James Danny Higgins",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1764720000000,
-        "EXPIRATION_DATE": 1796169600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "972 Spivey Mountain Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.299",
-        "LATITUDE": 36.042775999999996,
-        "LONGITUDE": -82.497305,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.34954999999997,
-          36.19423000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR25.153",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1754265600000,
-        "EFFECTIVE_DATE": 1754265600000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "SR-107 / 173",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.153",
-        "LATITUDE": 36.19423,
-        "LONGITUDE": -82.34955,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -82.45339999999999,
           36.11370000000005
         ]
@@ -466,6 +206,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.009",
         "LATITUDE": 36.1137,
         "LONGITUDE": -82.4534,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.44421399999999,
+          36.12618200000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR26.093b",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1779840000000,
+        "EFFECTIVE_DATE": 1779840000000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "I-26 W through Erwin, TN",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.093b",
+        "LATITUDE": 36.126182,
+        "LONGITUDE": -82.444214,
         "permit_status": "Active"
       }
     },
@@ -526,6 +292,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -82.44641599999994,
+          36.10540000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2606.014",
+        "PERMITTEE_NAME": "Unicoi County Mayor's Office",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1769644800000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "2200 Chestoa Pike",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.014",
+        "LATITUDE": 36.1054,
+        "LONGITUDE": -82.446416,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.55325999999997,
           36.023240000000044
         ]
@@ -544,6 +336,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.094",
         "LATITUDE": 36.02324,
         "LONGITUDE": -82.55326,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.49730499999998,
+          36.04277600000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2506.299",
+        "PERMITTEE_NAME": "James Danny Higgins",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1764720000000,
+        "EXPIRATION_DATE": 1796169600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "972 Spivey Mountain Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.299",
+        "LATITUDE": 36.042775999999996,
+        "LONGITUDE": -82.497305,
         "permit_status": "Active"
       }
     },
@@ -812,32 +630,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.32611099999997,
-          36.25555600000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR059721",
-        "PERMITTEE_NAME": "Summers Taylor Materials",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1759881600000,
-        "EFFECTIVE_DATE": 1759881600000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "320 Bill Garland Road ",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059721",
-        "LATITUDE": 36.255556,
-        "LONGITUDE": -82.326111,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -82.36915999999997,
           36.19111200000003
         ]
@@ -882,6 +674,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059789",
         "LATITUDE": 36.143,
         "LONGITUDE": -82.4248,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.32611099999997,
+          36.25555600000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR059721",
+        "PERMITTEE_NAME": "Summers Taylor Materials",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1759881600000,
+        "EFFECTIVE_DATE": 1759881600000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "320 Bill Garland Road ",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059721",
+        "LATITUDE": 36.255556,
+        "LONGITUDE": -82.326111,
         "permit_status": "Active"
       }
     },
@@ -942,76 +760,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.41031499999997,
-          36.13790800000004
+          -82.34615099999996,
+          36.193842000000075
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR162350",
-        "PERMITTEE_NAME": "Unicoi County Schools",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "700 S MOHAWK DR",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162350",
-        "LATITUDE": 36.137907999999996,
-        "LONGITUDE": -82.410315,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.35845299999994,
-          36.19446100000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162422",
-        "PERMITTEE_NAME": "Town of Unicoi",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1733184000000,
-        "EXPIRATION_DATE": 1790726400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "404 MASSACHUSETTS AVE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162422",
-        "LATITUDE": 36.194461,
-        "LONGITUDE": -82.358453,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.38761899999997,
-          36.17893200000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2406.044",
-        "PERMITTEE_NAME": "William Barrett",
+        "PERMIT_NUMBER": "NRS23.044",
+        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1715817600000,
-        "EXPIRATION_DATE": null,
+        "ISSUANCE_DATE": 1697414400000,
+        "EFFECTIVE_DATE": 1697414400000,
+        "EXPIRATION_DATE": 1855180800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Unicoi",
-        "SITE_LOCATION": "458 McInturff Springs Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2406.044",
-        "LATITUDE": 36.178931999999996,
-        "LONGITUDE": -82.387619,
+        "SITE_LOCATION": "Cherokee National Forest",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.044",
+        "LATITUDE": 36.193842,
+        "LONGITUDE": -82.34615099999999,
         "permit_status": "Active"
       }
     },
@@ -1020,13 +786,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.44038499999994,
-          36.15300800000006
+          -82.49226399999998,
+          36.01775800000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR192321",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR162239",
+        "PERMITTEE_NAME": "Coffee Ridge, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1034,10 +800,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Unicoi",
-        "SITE_LOCATION": "SR-81",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192321",
-        "LATITUDE": 36.153008,
-        "LONGITUDE": -82.44038499999999,
+        "SITE_LOCATION": "end of Farnor Rd.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162239",
+        "LATITUDE": 36.017758,
+        "LONGITUDE": -82.49226399999999,
         "permit_status": "Active"
       }
     },
@@ -1072,6 +838,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -82.34615099999996,
+          36.193842000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS22.314",
+        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1702598400000,
+        "EFFECTIVE_DATE": 1702598400000,
+        "EXPIRATION_DATE": 1860364800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "Cherokee National Forest",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.314",
+        "LATITUDE": 36.193842,
+        "LONGITUDE": -82.34615099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -82.37665699999997,
           36.18011700000005
         ]
@@ -1098,13 +890,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.55684999999994,
-          36.048020000000065
+          -82.49651099999994,
+          36.07770400000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR162484",
-        "PERMITTEE_NAME": "State of Tennessee Department of General Services",
+        "PERMIT_NUMBER": "TNR162322",
+        "PERMITTEE_NAME": "Erwin Utilities Authority",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1112,10 +904,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Unicoi",
-        "SITE_LOCATION": "Rocky Fork State Park",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162484",
-        "LATITUDE": 36.04802,
-        "LONGITUDE": -82.55685,
+        "SITE_LOCATION": "Lower Higgins Creek Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162322",
+        "LATITUDE": 36.077704,
+        "LONGITUDE": -82.496511,
         "permit_status": "Active"
       }
     },
@@ -1124,24 +916,492 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.55684999999994,
-          36.048020000000065
+          -82.34615099999996,
+          36.193842000000075
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2506.271",
-        "PERMITTEE_NAME": "State of Tennessee Department of General Sevices",
+        "PERMIT_NUMBER": "NRS23.044I",
+        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1758499200000,
-        "EFFECTIVE_DATE": 1758499200000,
-        "EXPIRATION_DATE": 1821571200000,
+        "ISSUANCE_DATE": 1697414400000,
+        "EFFECTIVE_DATE": 1697414400000,
+        "EXPIRATION_DATE": 1855180800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Unicoi",
-        "SITE_LOCATION": "Rocky Fork State Park",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.271",
-        "LATITUDE": 36.04802,
-        "LONGITUDE": -82.55685,
+        "SITE_LOCATION": "Cherokee National Forest",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.044I",
+        "LATITUDE": 36.193842,
+        "LONGITUDE": -82.34615099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.34615099999996,
+          36.193842000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS23.044E",
+        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1697414400000,
+        "EFFECTIVE_DATE": 1697414400000,
+        "EXPIRATION_DATE": 1855180800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "Cherokee National Forest",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.044E",
+        "LATITUDE": 36.193842,
+        "LONGITUDE": -82.34615099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.34615099999996,
+          36.193842000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS23.044D",
+        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1697414400000,
+        "EFFECTIVE_DATE": 1697414400000,
+        "EXPIRATION_DATE": 1855180800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "Cherokee National Forest",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.044D",
+        "LATITUDE": 36.193842,
+        "LONGITUDE": -82.34615099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.34954999999997,
+          36.19423000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR25.150",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1754265600000,
+        "EFFECTIVE_DATE": 1754265600000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "SR-107 / 173",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.150",
+        "LATITUDE": 36.19423,
+        "LONGITUDE": -82.34955,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.34954999999997,
+          36.19423000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR25.151",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1754265600000,
+        "EFFECTIVE_DATE": 1754265600000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "SR-107 / 173",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.151",
+        "LATITUDE": 36.19423,
+        "LONGITUDE": -82.34955,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.34954999999997,
+          36.19423000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR25.152",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1754265600000,
+        "EFFECTIVE_DATE": 1754265600000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "SR-107 / 173",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.152",
+        "LATITUDE": 36.19423,
+        "LONGITUDE": -82.34955,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.28666999999996,
+          36.17775000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS22.154",
+        "PERMITTEE_NAME": "Benjamin Miller",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1658448000000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "115 Edith Shelton Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.154",
+        "LATITUDE": 36.177749999999996,
+        "LONGITUDE": -82.28667,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.44421399999999,
+          36.12618200000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR26.093a",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1779840000000,
+        "EFFECTIVE_DATE": 1779840000000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "I-26 W through Erwin, TN",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.093a",
+        "LATITUDE": 36.126182,
+        "LONGITUDE": -82.444214,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.24060399999996,
+          36.15190400000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR26.238",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1796169600000,
+        "EFFECTIVE_DATE": 1796169600000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "SR 107, Highway 107",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.238",
+        "LATITUDE": 36.151904,
+        "LONGITUDE": -82.24060399999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.39319999999998,
+          36.164600000000064
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2606.098",
+        "PERMITTEE_NAME": "Impact Parks - Robert Mazza",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1791417600000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "615 Fishery Park Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.098",
+        "LATITUDE": 36.1646,
+        "LONGITUDE": -82.39320000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.32419999999996,
+          36.24070000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR26.170",
+        "PERMITTEE_NAME": "Johnny Lynch",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1786320000000,
+        "EFFECTIVE_DATE": 1786320000000,
+        "EXPIRATION_DATE": 1944000000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "121 Covered Bridge Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.170",
+        "LATITUDE": 36.240700000000004,
+        "LONGITUDE": -82.3242,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.43982699999998,
+          36.12980100000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192448",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "Interstate 26",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192448",
+        "LATITUDE": 36.129801,
+        "LONGITUDE": -82.439827,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.41582399999999,
+          36.156780000000026
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162439",
+        "PERMITTEE_NAME": "Baker's Construction & Excavation Company",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "1170 N Walnut Dr",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162439",
+        "LATITUDE": 36.15678,
+        "LONGITUDE": -82.415824,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.44421399999999,
+          36.12618200000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR25.260",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1761782400000,
+        "EFFECTIVE_DATE": 1761782400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "I-26 W through Erwin, TN",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.260",
+        "LATITUDE": 36.126182,
+        "LONGITUDE": -82.444214,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.34523299999995,
+          36.192589000000055
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS25.177",
+        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1764633600000,
+        "EFFECTIVE_DATE": 1764633600000,
+        "EXPIRATION_DATE": 1922313600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "150 Forest Service Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.177",
+        "LATITUDE": 36.192589,
+        "LONGITUDE": -82.345233,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.35845299999994,
+          36.19446100000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162422",
+        "PERMITTEE_NAME": "Town of Unicoi",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1733184000000,
+        "EXPIRATION_DATE": 1790726400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "404 MASSACHUSETTS AVE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162422",
+        "LATITUDE": 36.194461,
+        "LONGITUDE": -82.358453,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.42523899999998,
+          36.08886700000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS24.232",
+        "PERMITTEE_NAME": "CSX Transportation Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1733875200000,
+        "EFFECTIVE_DATE": 1733875200000,
+        "EXPIRATION_DATE": 1891555200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "LOW GAP RD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.232",
+        "LATITUDE": 36.088867,
+        "LONGITUDE": -82.42523899999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.39319999999998,
+          36.164600000000064
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162548",
+        "PERMITTEE_NAME": "Robert Mazza",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "615 Fishery Park Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162548",
+        "LATITUDE": 36.1646,
+        "LONGITUDE": -82.39320000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.44038499999994,
+          36.15300800000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192321",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "SR-81",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192321",
+        "LATITUDE": 36.153008,
+        "LONGITUDE": -82.44038499999999,
         "permit_status": "Active"
       }
     },
@@ -1202,24 +1462,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.32419999999996,
-          36.24070000000006
+          -82.41031499999997,
+          36.13790800000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR26.170",
-        "PERMITTEE_NAME": "Johnny Lynch",
+        "PERMIT_NUMBER": "TNR162350",
+        "PERMITTEE_NAME": "Unicoi County Schools",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1786320000000,
-        "EFFECTIVE_DATE": 1786320000000,
-        "EXPIRATION_DATE": 1944000000000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Unicoi",
-        "SITE_LOCATION": "121 Covered Bridge Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.170",
-        "LATITUDE": 36.240700000000004,
-        "LONGITUDE": -82.3242,
+        "SITE_LOCATION": "700 S MOHAWK DR",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162350",
+        "LATITUDE": 36.137907999999996,
+        "LONGITUDE": -82.410315,
         "permit_status": "Active"
       }
     },
@@ -1228,362 +1488,102 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.44421399999999,
-          36.12618200000003
+          -82.55684999999994,
+          36.048020000000065
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR26.093a",
+        "PERMIT_NUMBER": "TNR162484",
+        "PERMITTEE_NAME": "State of Tennessee Department of General Services",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "Rocky Fork State Park",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162484",
+        "LATITUDE": 36.04802,
+        "LONGITUDE": -82.55685,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.55684999999994,
+          36.048020000000065
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2506.271",
+        "PERMITTEE_NAME": "State of Tennessee Department of General Sevices",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1758499200000,
+        "EFFECTIVE_DATE": 1758499200000,
+        "EXPIRATION_DATE": 1821571200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "Rocky Fork State Park",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.271",
+        "LATITUDE": 36.04802,
+        "LONGITUDE": -82.55685,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.32611099999997,
+          36.25555600000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162431",
+        "PERMITTEE_NAME": "Summers-Taylor, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Unicoi",
+        "SITE_LOCATION": "320 Bill Garland Road ",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162431",
+        "LATITUDE": 36.255556,
+        "LONGITUDE": -82.326111,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.44038499999994,
+          36.15300800000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS24.213",
         "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1779840000000,
-        "EFFECTIVE_DATE": 1779840000000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "I-26 W through Erwin, TN",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.093a",
-        "LATITUDE": 36.126182,
-        "LONGITUDE": -82.444214,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.39319999999998,
-          36.164600000000064
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2606.098",
-        "PERMITTEE_NAME": "Impact Parks - Robert Mazza",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1791417600000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "615 Fishery Park Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.098",
-        "LATITUDE": 36.1646,
-        "LONGITUDE": -82.39320000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.34615099999996,
-          36.193842000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.314",
-        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1702598400000,
-        "EFFECTIVE_DATE": 1702598400000,
-        "EXPIRATION_DATE": 1860364800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "Cherokee National Forest",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.314",
-        "LATITUDE": 36.193842,
-        "LONGITUDE": -82.34615099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.28666999999996,
-          36.17775000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.154",
-        "PERMITTEE_NAME": "Benjamin Miller",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1658448000000,
+        "ISSUANCE_DATE": 1731974400000,
+        "EFFECTIVE_DATE": 1731974400000,
         "EXPIRATION_DATE": 1743984000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Unicoi",
-        "SITE_LOCATION": "115 Edith Shelton Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.154",
-        "LATITUDE": 36.177749999999996,
-        "LONGITUDE": -82.28667,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.43982699999998,
-          36.12980100000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR192448",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "Interstate 26",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192448",
-        "LATITUDE": 36.129801,
-        "LONGITUDE": -82.439827,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.34954999999997,
-          36.19423000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR25.151",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1754265600000,
-        "EFFECTIVE_DATE": 1754265600000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "SR-107 / 173",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.151",
-        "LATITUDE": 36.19423,
-        "LONGITUDE": -82.34955,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.34954999999997,
-          36.19423000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR25.150",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1754265600000,
-        "EFFECTIVE_DATE": 1754265600000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "SR-107 / 173",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.150",
-        "LATITUDE": 36.19423,
-        "LONGITUDE": -82.34955,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.34954999999997,
-          36.19423000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR25.152",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1754265600000,
-        "EFFECTIVE_DATE": 1754265600000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "SR-107 / 173",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.152",
-        "LATITUDE": 36.19423,
-        "LONGITUDE": -82.34955,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.44421399999999,
-          36.12618200000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR25.260",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1761782400000,
-        "EFFECTIVE_DATE": 1761782400000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "I-26 W through Erwin, TN",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.260",
-        "LATITUDE": 36.126182,
-        "LONGITUDE": -82.444214,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.39319999999998,
-          36.164600000000064
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162548",
-        "PERMITTEE_NAME": "Robert Mazza",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "615 Fishery Park Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162548",
-        "LATITUDE": 36.1646,
-        "LONGITUDE": -82.39320000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.44421399999999,
-          36.12618200000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR26.093b",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1779840000000,
-        "EFFECTIVE_DATE": 1779840000000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "I-26 W through Erwin, TN",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.093b",
-        "LATITUDE": 36.126182,
-        "LONGITUDE": -82.444214,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.24060399999996,
-          36.15190400000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR26.238",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1796169600000,
-        "EFFECTIVE_DATE": 1796169600000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "SR 107, Highway 107",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.238",
-        "LATITUDE": 36.151904,
-        "LONGITUDE": -82.24060399999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.41582399999999,
-          36.156780000000026
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162439",
-        "PERMITTEE_NAME": "Baker's Construction & Excavation Company",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "1170 N Walnut Dr",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162439",
-        "LATITUDE": 36.15678,
-        "LONGITUDE": -82.415824,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.34523299999995,
-          36.192589000000055
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS25.177",
-        "PERMITTEE_NAME": "USDA Forest Service, Cherokee National Forest",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1764633600000,
-        "EFFECTIVE_DATE": 1764633600000,
-        "EXPIRATION_DATE": 1922313600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Unicoi",
-        "SITE_LOCATION": "150 Forest Service Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.177",
-        "LATITUDE": 36.192589,
-        "LONGITUDE": -82.345233,
+        "SITE_LOCATION": "SR-81",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.213",
+        "LATITUDE": 36.153008,
+        "LONGITUDE": -82.44038499999999,
         "permit_status": "Active"
       }
     }

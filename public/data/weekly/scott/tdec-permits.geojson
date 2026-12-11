@@ -6,24 +6,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.52995399999998,
-          36.50431700000007
+          -84.52664299999998,
+          36.49089200000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137369",
-        "PERMITTEE_NAME": "Tennessee College of Applied Technology Oneida/Huntsville",
+        "PERMIT_NUMBER": "TNR051315",
+        "PERMITTEE_NAME": "Premier Ag Co-Op, Inc.",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1760918400000,
+        "EFFECTIVE_DATE": 1760918400000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Scott",
-        "SITE_LOCATION": "180 ELI LN",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137369",
-        "LATITUDE": 36.504317,
-        "LONGITUDE": -84.52995399999999,
+        "SITE_LOCATION": "17563 ALBERTA STREET",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051315",
+        "LATITUDE": 36.490891999999995,
+        "LONGITUDE": -84.52664299999999,
         "permit_status": "Active"
       }
     },
@@ -50,32 +50,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138171",
         "LATITUDE": 36.500146,
         "LONGITUDE": -84.568248,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.52664299999998,
-          36.49089200000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR051315",
-        "PERMITTEE_NAME": "Premier Ag Co-Op, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1760918400000,
-        "EFFECTIVE_DATE": 1760918400000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Scott",
-        "SITE_LOCATION": "17563 ALBERTA STREET",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051315",
-        "LATITUDE": 36.490891999999995,
-        "LONGITUDE": -84.52664299999999,
         "permit_status": "Active"
       }
     },
@@ -162,32 +136,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.48842499999995,
-          36.54553600000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053924",
-        "PERMITTEE_NAME": "Volunteer Regional Landfill",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761609600000,
-        "EFFECTIVE_DATE": 1761609600000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Scott",
-        "SITE_LOCATION": "300 Roberta Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053924",
-        "LATITUDE": 36.545536,
-        "LONGITUDE": -84.48842499999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -84.54399999999998,
           36.43300000000005
         ]
@@ -232,6 +180,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053665",
         "LATITUDE": 36.455431,
         "LONGITUDE": -84.586051,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.48842499999995,
+          36.54553600000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR053924",
+        "PERMITTEE_NAME": "Volunteer Regional Landfill",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761609600000,
+        "EFFECTIVE_DATE": 1761609600000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Scott",
+        "SITE_LOCATION": "300 Roberta Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053924",
+        "LATITUDE": 36.545536,
+        "LONGITUDE": -84.48842499999999,
         "permit_status": "Active"
       }
     },
@@ -370,58 +344,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.40673399999997,
-          36.56635200000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS18.279",
-        "PERMITTEE_NAME": "MRW Environmental, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1550707200000,
-        "EFFECTIVE_DATE": 1550707200000,
-        "EXPIRATION_DATE": 1708560000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Scott",
-        "SITE_LOCATION": "Roaring Paunch Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS18.279",
-        "LATITUDE": 36.566351999999995,
-        "LONGITUDE": -84.406734,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.51629999999994,
-          36.49870000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS18.246",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1543363200000,
-        "EXPIRATION_DATE": 1617667200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Scott",
-        "SITE_LOCATION": "SR-29 from near Industrial Ln to near Second Ave",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS18.246",
-        "LATITUDE": 36.4987,
-        "LONGITUDE": -84.5163,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -84.51629999999994,
           36.49870000000004
         ]
@@ -440,6 +362,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS18.136b",
         "LATITUDE": 36.4987,
         "LONGITUDE": -84.5163,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.40673399999997,
+          36.56635200000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS18.279",
+        "PERMITTEE_NAME": "MRW Environmental, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1550707200000,
+        "EFFECTIVE_DATE": 1550707200000,
+        "EXPIRATION_DATE": 1708560000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Scott",
+        "SITE_LOCATION": "Roaring Paunch Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS18.279",
+        "LATITUDE": 36.566351999999995,
+        "LONGITUDE": -84.406734,
         "permit_status": "Active"
       }
     },
@@ -500,6 +448,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -84.51629999999994,
+          36.49870000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS18.246",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1543363200000,
+        "EXPIRATION_DATE": 1617667200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Scott",
+        "SITE_LOCATION": "SR-29 from near Industrial Ln to near Second Ave",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS18.246",
+        "LATITUDE": 36.4987,
+        "LONGITUDE": -84.5163,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -84.48842499999995,
           36.54553600000003
         ]
@@ -518,32 +492,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:767017",
         "LATITUDE": 36.545536,
         "LONGITUDE": -84.48842499999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.34086099999996,
-          36.58060000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS20.298",
-        "PERMITTEE_NAME": "AT&T Mobility, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1608768000000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Scott",
-        "SITE_LOCATION": "7807 Gum Fork Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.298",
-        "LATITUDE": 36.580600000000004,
-        "LONGITUDE": -84.34086099999999,
         "permit_status": "Active"
       }
     },
@@ -578,24 +526,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.53460499999994,
-          36.48288100000008
+          -84.34086099999996,
+          36.58060000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNG110417",
-        "PERMITTEE_NAME": "Rogers Group, Inc.",
+        "PERMIT_NUMBER": "NRS20.298",
+        "PERMITTEE_NAME": "AT&T Mobility, LLC",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "RMCP",
-        "ISSUANCE_DATE": 1745452800000,
-        "EFFECTIVE_DATE": 1745452800000,
-        "EXPIRATION_DATE": 1824940800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1608768000000,
+        "EXPIRATION_DATE": 1743984000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Scott",
-        "SITE_LOCATION": "16906 Alberta Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110417",
-        "LATITUDE": 36.482881,
-        "LONGITUDE": -84.534605,
+        "SITE_LOCATION": "7807 Gum Fork Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.298",
+        "LATITUDE": 36.580600000000004,
+        "LONGITUDE": -84.34086099999999,
         "permit_status": "Active"
       }
     },
@@ -609,8 +557,8 @@
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137645",
-        "PERMITTEE_NAME": "Tennessee College of Applied Technology of Oneida",
+        "PERMIT_NUMBER": "TNR137369",
+        "PERMITTEE_NAME": "Tennessee College of Applied Technology Oneida/Huntsville",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -619,61 +567,9 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Scott",
         "SITE_LOCATION": "180 ELI LN",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137645",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137369",
         "LATITUDE": 36.504317,
         "LONGITUDE": -84.52995399999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.43213599999996,
-          36.47948100000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2403.118",
-        "PERMITTEE_NAME": "Joshua Mantooth",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1724630400000,
-        "EFFECTIVE_DATE": 1724630400000,
-        "EXPIRATION_DATE": 1756166400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Scott",
-        "SITE_LOCATION": "Buffalo Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2403.118",
-        "LATITUDE": 36.479481,
-        "LONGITUDE": -84.432136,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.53259099999997,
-          36.41295400000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138460",
-        "PERMITTEE_NAME": "Casey's General Store",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Scott",
-        "SITE_LOCATION": "367 Baker Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138460",
-        "LATITUDE": 36.412954,
-        "LONGITUDE": -84.532591,
         "permit_status": "Active"
       }
     },
@@ -708,24 +604,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.33259999999996,
-          36.307300000000055
+          -84.53259099999997,
+          36.41295400000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2603.125",
-        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
+        "PERMIT_NUMBER": "TNR138460",
+        "PERMITTEE_NAME": "Casey's General Store",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1785888000000,
-        "EFFECTIVE_DATE": 1785888000000,
-        "EXPIRATION_DATE": 1905033600000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Scott",
-        "SITE_LOCATION": "Cumberland State Trail State Scenic Trail",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.125",
-        "LATITUDE": 36.307300000000005,
-        "LONGITUDE": -84.3326,
+        "SITE_LOCATION": "367 Baker Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138460",
+        "LATITUDE": 36.412954,
+        "LONGITUDE": -84.532591,
         "permit_status": "Active"
       }
     },
@@ -778,6 +674,110 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137930",
         "LATITUDE": 36.410246,
         "LONGITUDE": -84.490769,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.53460499999994,
+          36.48288100000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNG110417",
+        "PERMITTEE_NAME": "Rogers Group, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "RMCP",
+        "ISSUANCE_DATE": 1745452800000,
+        "EFFECTIVE_DATE": 1745452800000,
+        "EXPIRATION_DATE": 1824940800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Scott",
+        "SITE_LOCATION": "16906 Alberta Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110417",
+        "LATITUDE": 36.482881,
+        "LONGITUDE": -84.534605,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.43213599999996,
+          36.47948100000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2403.118",
+        "PERMITTEE_NAME": "Joshua Mantooth",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1724630400000,
+        "EFFECTIVE_DATE": 1724630400000,
+        "EXPIRATION_DATE": 1756166400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Scott",
+        "SITE_LOCATION": "Buffalo Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2403.118",
+        "LATITUDE": 36.479481,
+        "LONGITUDE": -84.432136,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.33259999999996,
+          36.307300000000055
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2603.125",
+        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1785888000000,
+        "EFFECTIVE_DATE": 1785888000000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Scott",
+        "SITE_LOCATION": "Cumberland State Trail State Scenic Trail",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.125",
+        "LATITUDE": 36.307300000000005,
+        "LONGITUDE": -84.3326,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.52995399999998,
+          36.50431700000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137645",
+        "PERMITTEE_NAME": "Tennessee College of Applied Technology of Oneida",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Scott",
+        "SITE_LOCATION": "180 ELI LN",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137645",
+        "LATITUDE": 36.504317,
+        "LONGITUDE": -84.52995399999999,
         "permit_status": "Active"
       }
     }

@@ -240,32 +240,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.17759999999998,
-          36.61340000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR171916",
-        "PERMITTEE_NAME": "Tommy Fitzgerald",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Pickett",
-        "SITE_LOCATION": "Turney Groce Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR171916",
-        "LATITUDE": 36.6134,
-        "LONGITUDE": -85.1776,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -85.12224399999997,
           36.58739200000008
         ]

@@ -6,58 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.87833499999994,
-          36.44416700000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162432",
-        "PERMITTEE_NAME": "Larry Potter",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Industrial Park Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162432",
-        "LATITUDE": 36.444167,
-        "LONGITUDE": -81.87833499999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.76979999999998,
-          36.41960000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS24.218",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1732060800000,
-        "EFFECTIVE_DATE": 1732060800000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "SR-34 / US 421 S, LM 17.5-24.8",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.218",
-        "LATITUDE": 36.4196,
-        "LONGITUDE": -81.7698,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -81.98014999999998,
           36.33078000000006
         ]
@@ -110,136 +58,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.84839999999997,
-          36.39590000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR192328",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Slimp Branch Road, Bridge over Roan Creek, LM 0.34",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192328",
-        "LATITUDE": 36.395900000000005,
-        "LONGITUDE": -81.8484,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.95189999999997,
-          36.28770000000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162426",
-        "PERMITTEE_NAME": "Baker's Construction Services, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Highway 321",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162426",
-        "LATITUDE": 36.2877,
-        "LONGITUDE": -81.95190000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.96129999999994,
-          36.31660000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162321",
-        "PERMITTEE_NAME": "Vineyard Ridge LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "1197 SUGAR GROVE CHURCH RD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162321",
-        "LATITUDE": 36.3166,
-        "LONGITUDE": -81.96130000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.86268999999999,
-          36.390337000000045
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162341",
-        "PERMITTEE_NAME": "Farmhouse Acres",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Stout Branch Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162341",
-        "LATITUDE": 36.390336999999995,
-        "LONGITUDE": -81.86269,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.92699999999996,
-          36.524200000000064
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.072",
-        "PERMITTEE_NAME": "Brushy Fork Environmental Consulting Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1712275200000,
-        "EFFECTIVE_DATE": 1712102400000,
-        "EXPIRATION_DATE": 1869782400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Shady Valley School, 423 HWY 133",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.072",
-        "LATITUDE": 36.5242,
-        "LONGITUDE": -81.927,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -81.79853099999997,
           36.45777300000003
         ]
@@ -266,102 +84,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.86762999999996,
-          36.38595000000004
+          -81.80139999999994,
+          36.475400000000036
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS21.264",
-        "PERMITTEE_NAME": "John Shull",
+        "PERMIT_NUMBER": "NR2506.269",
+        "PERMITTEE_NAME": "Town of Mountain City",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1638230400000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "5700 Roan Creek Road,\r\n310 Big Dry Run Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.264",
-        "LATITUDE": 36.38595,
-        "LONGITUDE": -81.86762999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.88177199999996,
-          36.44800200000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053050",
-        "PERMITTEE_NAME": "TN Tennessee, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1758758400000,
-        "EFFECTIVE_DATE": 1758758400000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "378 INDUSTRIAL PARK RD NA",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053050",
-        "LATITUDE": 36.448001999999995,
-        "LONGITUDE": -81.881772,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.76796299999995,
-          36.503302000000076
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2606.037",
-        "PERMITTEE_NAME": "Matthew Koerner",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1773360000000,
-        "EFFECTIVE_DATE": 1773360000000,
+        "ISSUANCE_DATE": 1754870400000,
+        "EFFECTIVE_DATE": 1754870400000,
         "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Johnson",
-        "SITE_LOCATION": "100 Red Brush Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.037",
-        "LATITUDE": 36.503302,
-        "LONGITUDE": -81.767963,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.79139299999997,
-          36.48981300000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2606.004",
-        "PERMITTEE_NAME": "FGT QOZB LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1767744000000,
-        "EFFECTIVE_DATE": 1767744000000,
-        "EXPIRATION_DATE": 1799193600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "N Church Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.004",
-        "LATITUDE": 36.489813,
-        "LONGITUDE": -81.791393,
+        "SITE_LOCATION": "154 Butler Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.269",
+        "LATITUDE": 36.4754,
+        "LONGITUDE": -81.8014,
         "permit_status": "Active"
       }
     },
@@ -396,24 +136,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.90832299999994,
-          36.39385400000003
+          -81.88177199999996,
+          36.44800200000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR26.039",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR053050",
+        "PERMITTEE_NAME": "TN Tennessee, LLC",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1773014400000,
-        "EFFECTIVE_DATE": 1773014400000,
-        "EXPIRATION_DATE": 1905033600000,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1758758400000,
+        "EFFECTIVE_DATE": 1758758400000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Johnson",
-        "SITE_LOCATION": "Mile 4.4 SR-167, LM 20.98",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.039",
-        "LATITUDE": 36.393854,
-        "LONGITUDE": -81.908323,
+        "SITE_LOCATION": "378 INDUSTRIAL PARK RD NA",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053050",
+        "LATITUDE": 36.448001999999995,
+        "LONGITUDE": -81.881772,
         "permit_status": "Active"
       }
     },
@@ -422,24 +162,102 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.78061699999995,
-          36.43219400000004
+          -81.92699999999996,
+          36.524200000000064
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNG110525",
-        "PERMITTEE_NAME": "Loven Ready Mix, LLC",
+        "PERMIT_NUMBER": "NRS23.072",
+        "PERMITTEE_NAME": "Brushy Fork Environmental Consulting Inc.",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "RMCP",
-        "ISSUANCE_DATE": 1790208000000,
-        "EFFECTIVE_DATE": 1790208000000,
-        "EXPIRATION_DATE": 1824940800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1712275200000,
+        "EFFECTIVE_DATE": 1712102400000,
+        "EXPIRATION_DATE": 1869782400000,
         "TERMINATION_DATE": null,
         "COUNTY": "Johnson",
-        "SITE_LOCATION": "315 Prison Camp Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110525",
-        "LATITUDE": 36.432193999999996,
-        "LONGITUDE": -81.78061699999999,
+        "SITE_LOCATION": "Shady Valley School, 423 HWY 133",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.072",
+        "LATITUDE": 36.5242,
+        "LONGITUDE": -81.927,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.86762999999996,
+          36.38595000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS21.264",
+        "PERMITTEE_NAME": "John Shull",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1638230400000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "5700 Roan Creek Road,\r\n310 Big Dry Run Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.264",
+        "LATITUDE": 36.38595,
+        "LONGITUDE": -81.86762999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.76796299999995,
+          36.503302000000076
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2606.037",
+        "PERMITTEE_NAME": "Matthew Koerner",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1773360000000,
+        "EFFECTIVE_DATE": 1773360000000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "100 Red Brush Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.037",
+        "LATITUDE": 36.503302,
+        "LONGITUDE": -81.767963,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.75839999999994,
+          36.38540000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192461",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "SR-34 (US-421) @ LM 21.14",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192461",
+        "LATITUDE": 36.385400000000004,
+        "LONGITUDE": -81.75840000000001,
         "permit_status": "Active"
       }
     },
@@ -466,32 +284,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.251",
         "LATITUDE": 36.395900000000005,
         "LONGITUDE": -81.8484,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.79139299999997,
-          36.48981300000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162526",
-        "PERMITTEE_NAME": "FGT Forge QOZB, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "N Church Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162526",
-        "LATITUDE": 36.489813,
-        "LONGITUDE": -81.791393,
         "permit_status": "Active"
       }
     },
@@ -552,6 +344,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -81.78061699999995,
+          36.43219400000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNG110525",
+        "PERMITTEE_NAME": "Loven Ready Mix, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "RMCP",
+        "ISSUANCE_DATE": 1790208000000,
+        "EFFECTIVE_DATE": 1790208000000,
+        "EXPIRATION_DATE": 1824940800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "315 Prison Camp Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110525",
+        "LATITUDE": 36.432193999999996,
+        "LONGITUDE": -81.78061699999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.90832299999994,
+          36.39385400000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR26.039",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1773014400000,
+        "EFFECTIVE_DATE": 1773014400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Mile 4.4 SR-167, LM 20.98",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.039",
+        "LATITUDE": 36.393854,
+        "LONGITUDE": -81.908323,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.79139299999997,
+          36.48981300000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162526",
+        "PERMITTEE_NAME": "FGT Forge QOZB, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "N Church Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162526",
+        "LATITUDE": 36.489813,
+        "LONGITUDE": -81.791393,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -81.79976899999997,
           36.39483300000006
         ]
@@ -604,24 +474,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.80139999999994,
-          36.475400000000036
+          -81.84198899999996,
+          36.453183000000024
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2506.269",
-        "PERMITTEE_NAME": "Town of Mountain City",
+        "PERMIT_NUMBER": "TNR162552",
+        "PERMITTEE_NAME": "Doe Mountain Recreation Authority",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1754870400000,
-        "EFFECTIVE_DATE": 1754870400000,
-        "EXPIRATION_DATE": 1905033600000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Johnson",
-        "SITE_LOCATION": "154 Butler Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.269",
-        "LATITUDE": 36.4754,
-        "LONGITUDE": -81.8014,
+        "SITE_LOCATION": "1203 Harbin Hill Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162552",
+        "LATITUDE": 36.453182999999996,
+        "LONGITUDE": -81.841989,
         "permit_status": "Active"
       }
     },
@@ -656,13 +526,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.94791299999997,
-          36.30976100000004
+          -81.82472199999995,
+          36.503611000000035
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR162142",
-        "PERMITTEE_NAME": "Eagle Ridge Land LLC",
+        "PERMIT_NUMBER": "TNR162170",
+        "PERMITTEE_NAME": "Mountain Youth Academy",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -670,10 +540,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Johnson",
-        "SITE_LOCATION": "450 Cowan Town Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162142",
-        "LATITUDE": 36.309761,
-        "LONGITUDE": -81.947913,
+        "SITE_LOCATION": "332 Hospital Rd.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162170",
+        "LATITUDE": 36.503611,
+        "LONGITUDE": -81.824722,
         "permit_status": "Active"
       }
     },
@@ -708,12 +578,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.95800699999995,
-          36.328445000000045
+          -81.94791299999997,
+          36.30976100000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR162153",
+        "PERMIT_NUMBER": "TNR162142",
         "PERMITTEE_NAME": "Eagle Ridge Land LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
@@ -722,10 +592,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Johnson",
-        "SITE_LOCATION": "Dry Hill Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162153",
-        "LATITUDE": 36.328444999999995,
-        "LONGITUDE": -81.958007,
+        "SITE_LOCATION": "450 Cowan Town Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162142",
+        "LATITUDE": 36.309761,
+        "LONGITUDE": -81.947913,
         "permit_status": "Active"
       }
     },
@@ -760,13 +630,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.82472199999995,
-          36.503611000000035
+          -81.79139299999997,
+          36.48981300000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR162170",
-        "PERMITTEE_NAME": "Mountain Youth Academy",
+        "PERMIT_NUMBER": "NR2606.004",
+        "PERMITTEE_NAME": "FGT QOZB LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1767744000000,
+        "EFFECTIVE_DATE": 1767744000000,
+        "EXPIRATION_DATE": 1799193600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "N Church Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2606.004",
+        "LATITUDE": 36.489813,
+        "LONGITUDE": -81.791393,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.95800699999995,
+          36.328445000000045
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162153",
+        "PERMITTEE_NAME": "Eagle Ridge Land LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -774,10 +670,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Johnson",
-        "SITE_LOCATION": "332 Hospital Rd.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162170",
-        "LATITUDE": 36.503611,
-        "LONGITUDE": -81.824722,
+        "SITE_LOCATION": "Dry Hill Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162153",
+        "LATITUDE": 36.328444999999995,
+        "LONGITUDE": -81.958007,
         "permit_status": "Active"
       }
     },
@@ -812,32 +708,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.77833299999998,
-          36.52805600000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR051093",
-        "PERMITTEE_NAME": "New River Hardwoods, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761696000000,
-        "EFFECTIVE_DATE": 1761696000000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "350 Dry Stone Branch Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051093",
-        "LATITUDE": 36.528056,
-        "LONGITUDE": -81.77833299999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -81.77308899999997,
           36.42517900000007
         ]
@@ -856,6 +726,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR055921",
         "LATITUDE": 36.425179,
         "LONGITUDE": -81.773089,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.77833299999998,
+          36.52805600000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR051093",
+        "PERMITTEE_NAME": "New River Hardwoods, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761696000000,
+        "EFFECTIVE_DATE": 1761696000000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "350 Dry Stone Branch Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051093",
+        "LATITUDE": 36.528056,
+        "LONGITUDE": -81.77833299999999,
         "permit_status": "Active"
       }
     },
@@ -1098,6 +994,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -81.90932399999997,
+          36.39821000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR161661",
+        "PERMITTEE_NAME": "Doe Mountain Recreational Authority",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Roan Creek Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR161661",
+        "LATITUDE": 36.39821,
+        "LONGITUDE": -81.909324,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -81.80045999999999,
           36.46172000000007
         ]
@@ -1150,24 +1072,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.90932399999997,
-          36.39821000000006
+          -81.77695299999993,
+          36.42886200000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR161661",
-        "PERMITTEE_NAME": "Doe Mountain Recreational Authority",
+        "PERMIT_NUMBER": "NRS16.069",
+        "PERMITTEE_NAME": "Brushy Fork Environmental Consulting",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1465862400000,
+        "EFFECTIVE_DATE": 1465862400000,
+        "EXPIRATION_DATE": 1623542400000,
         "TERMINATION_DATE": null,
         "COUNTY": "Johnson",
-        "SITE_LOCATION": "Roan Creek Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR161661",
-        "LATITUDE": 36.39821,
-        "LONGITUDE": -81.909324,
+        "SITE_LOCATION": "Mountain City",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS16.069",
+        "LATITUDE": 36.428861999999995,
+        "LONGITUDE": -81.77695299999999,
         "permit_status": "Active"
       }
     },
@@ -1194,32 +1116,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162060",
         "LATITUDE": 36.348178,
         "LONGITUDE": -82.033369,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.77695299999993,
-          36.42886200000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS16.069",
-        "PERMITTEE_NAME": "Brushy Fork Environmental Consulting",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1465862400000,
-        "EFFECTIVE_DATE": 1465862400000,
-        "EXPIRATION_DATE": 1623542400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Mountain City",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS16.069",
-        "LATITUDE": 36.428861999999995,
-        "LONGITUDE": -81.77695299999999,
         "permit_status": "Active"
       }
     },
@@ -1332,102 +1228,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.98299999999995,
-          36.33030000000008
+          -82.02161399999994,
+          36.36944900000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR162365",
-        "PERMITTEE_NAME": "Vineyard Ridge, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Dry Hill Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162365",
-        "LATITUDE": 36.3303,
-        "LONGITUDE": -81.983,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.83801099999994,
-          36.459944000000064
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162351",
-        "PERMITTEE_NAME": "Greer Brothers Enterprises, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Harbin Hill Rd E of 1201",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162351",
-        "LATITUDE": 36.459944,
-        "LONGITUDE": -81.838011,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.91719999999998,
-          36.335300000000075
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162352",
-        "PERMITTEE_NAME": "Vineyard Ridge LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Big Dry Run Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162352",
-        "LATITUDE": 36.335300000000004,
-        "LONGITUDE": -81.91720000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.74129499999998,
-          36.556174000000055
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.083",
-        "PERMITTEE_NAME": "Richard Trenthem",
+        "PERMIT_NUMBER": "NRS22.317",
+        "PERMITTEE_NAME": "Scott Robinson",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1659484800000,
+        "EFFECTIVE_DATE": 1677024000000,
         "EXPIRATION_DATE": 1743984000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Johnson",
-        "SITE_LOCATION": "825 Gentry Cemetery Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.083",
-        "LATITUDE": 36.556174,
-        "LONGITUDE": -81.741295,
+        "SITE_LOCATION": "932 Copley Branch Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.317",
+        "LATITUDE": 36.369448999999996,
+        "LONGITUDE": -82.021614,
         "permit_status": "Active"
       }
     },
@@ -1488,6 +1306,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -81.93559999999997,
+          36.427500000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS16.186-22",
+        "PERMITTEE_NAME": "Town of Mountain City",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1684972800000,
+        "EFFECTIVE_DATE": 1684972800000,
+        "EXPIRATION_DATE": 1842739200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Doe Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS16.186-22",
+        "LATITUDE": 36.4275,
+        "LONGITUDE": -81.93560000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.74129499999998,
+          36.556174000000055
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS22.083",
+        "PERMITTEE_NAME": "Richard Trenthem",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1659484800000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "825 Gentry Cemetery Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.083",
+        "LATITUDE": 36.556174,
+        "LONGITUDE": -81.741295,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -81.90756099999999,
           36.44462500000003
         ]
@@ -1506,6 +1376,136 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.285",
         "LATITUDE": 36.444624999999995,
         "LONGITUDE": -81.907561,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.96129999999994,
+          36.31660000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162321",
+        "PERMITTEE_NAME": "Vineyard Ridge LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "1197 SUGAR GROVE CHURCH RD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162321",
+        "LATITUDE": 36.3166,
+        "LONGITUDE": -81.96130000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.86268999999999,
+          36.390337000000045
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162341",
+        "PERMITTEE_NAME": "Farmhouse Acres",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Stout Branch Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162341",
+        "LATITUDE": 36.390336999999995,
+        "LONGITUDE": -81.86269,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.89384299999995,
+          36.37551700000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2506.238",
+        "PERMITTEE_NAME": "Johnson County Highway Department",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1747958400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Little Dry Run Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.238",
+        "LATITUDE": 36.375516999999995,
+        "LONGITUDE": -81.89384299999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.74841099999998,
+          36.36576300000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2506.256",
+        "PERMITTEE_NAME": "Tim Brown",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1750118400000,
+        "EFFECTIVE_DATE": 1750118400000,
+        "EXPIRATION_DATE": 1901836800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "578 Drakes Creek Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.256",
+        "LATITUDE": 36.365763,
+        "LONGITUDE": -81.74841099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.80880699999994,
+          36.479932000000076
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162441",
+        "PERMITTEE_NAME": "Jerry Jordan",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "383 TN-34",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162441",
+        "LATITUDE": 36.479932,
+        "LONGITUDE": -81.808807,
         "permit_status": "Active"
       }
     },
@@ -1540,76 +1540,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.96983299999994,
-          36.319863000000055
+          -81.86361999999997,
+          36.37703000000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR162391",
-        "PERMITTEE_NAME": "Vineyard Ridge LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Mealcamp Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162391",
-        "LATITUDE": 36.319863,
-        "LONGITUDE": -81.969833,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.93559999999997,
-          36.427500000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS16.186-22",
-        "PERMITTEE_NAME": "Town of Mountain City",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1684972800000,
-        "EFFECTIVE_DATE": 1684972800000,
-        "EXPIRATION_DATE": 1842739200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Doe Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS16.186-22",
-        "LATITUDE": 36.4275,
-        "LONGITUDE": -81.93560000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.02161399999994,
-          36.36944900000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.317",
-        "PERMITTEE_NAME": "Scott Robinson",
+        "PERMIT_NUMBER": "NRS22.309",
+        "PERMITTEE_NAME": "Patti Young   ",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1677024000000,
+        "EFFECTIVE_DATE": 1675382400000,
         "EXPIRATION_DATE": 1743984000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Johnson",
-        "SITE_LOCATION": "932 Copley Branch Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.317",
-        "LATITUDE": 36.369448999999996,
-        "LONGITUDE": -82.021614,
+        "SITE_LOCATION": "Mill Creek Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.309",
+        "LATITUDE": 36.37703,
+        "LONGITUDE": -81.86362,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.84198899999996,
+          36.453183000000024
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2506.059",
+        "PERMITTEE_NAME": "Doe Mountain Recreation Authority",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1747612800000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "1203 Harbin Hill Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.059",
+        "LATITUDE": 36.453182999999996,
+        "LONGITUDE": -81.841989,
         "permit_status": "Active"
       }
     },
@@ -1670,232 +1644,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.75839999999994,
-          36.38540000000006
+          -81.80984499999994,
+          36.48022100000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR192461",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "SR-34 (US-421) @ LM 21.14",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192461",
-        "LATITUDE": 36.385400000000004,
-        "LONGITUDE": -81.75840000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.84198899999996,
-          36.453183000000024
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162552",
-        "PERMITTEE_NAME": "Doe Mountain Recreation Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "1203 Harbin Hill Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162552",
-        "LATITUDE": 36.453182999999996,
-        "LONGITUDE": -81.841989,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.92219999999998,
-          36.529900000000055
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS21.239-26",
-        "PERMITTEE_NAME": "Natural Resources Conservation Service",
+        "PERMIT_NUMBER": "NR2506.254",
+        "PERMITTEE_NAME": "Brent Snyder Repair of Eroding Banks and Shorelines",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1793145600000,
-        "EFFECTIVE_DATE": 1793145600000,
-        "EXPIRATION_DATE": 1950912000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Shady Valley Wetland Restoration Plan-Brickyard Branch",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.239-26",
-        "LATITUDE": 36.529900000000005,
-        "LONGITUDE": -81.9222,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.86361999999997,
-          36.37703000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.309",
-        "PERMITTEE_NAME": "Patti Young   ",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1675382400000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Mill Creek Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.309",
-        "LATITUDE": 36.37703,
-        "LONGITUDE": -81.86362,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.89384299999995,
-          36.37551700000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2506.238",
-        "PERMITTEE_NAME": "Johnson County Highway Department",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1747958400000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Little Dry Run Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.238",
-        "LATITUDE": 36.375516999999995,
-        "LONGITUDE": -81.89384299999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.80880699999994,
-          36.479932000000076
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR162441",
-        "PERMITTEE_NAME": "Jerry Jordan",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "383 TN-34",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162441",
-        "LATITUDE": 36.479932,
-        "LONGITUDE": -81.808807,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.74841099999998,
-          36.36576300000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2506.256",
-        "PERMITTEE_NAME": "Tim Brown",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1750118400000,
-        "EFFECTIVE_DATE": 1750118400000,
+        "ISSUANCE_DATE": 1749513600000,
+        "EFFECTIVE_DATE": 1749513600000,
         "EXPIRATION_DATE": 1901836800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Johnson",
-        "SITE_LOCATION": "578 Drakes Creek Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.256",
-        "LATITUDE": 36.365763,
-        "LONGITUDE": -81.74841099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.79979999999995,
-          36.46430000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2506.228",
-        "PERMITTEE_NAME": "Town of Mountain City",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1747785600000,
-        "EXPIRATION_DATE": 1779235200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "Crossroads Dr",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.228",
-        "LATITUDE": 36.4643,
-        "LONGITUDE": -81.7998,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.84198899999996,
-          36.453183000000024
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2506.059",
-        "PERMITTEE_NAME": "Doe Mountain Recreation Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1747612800000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "1203 Harbin Hill Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.059",
-        "LATITUDE": 36.453182999999996,
-        "LONGITUDE": -81.841989,
+        "SITE_LOCATION": "268 Sunset Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.254",
+        "LATITUDE": 36.480221,
+        "LONGITUDE": -81.809845,
         "permit_status": "Active"
       }
     },
@@ -1930,32 +1696,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.75839999999994,
-          36.38540000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR26.142",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1784160000000,
-        "EFFECTIVE_DATE": 1784160000000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Johnson",
-        "SITE_LOCATION": "SR-34 (US-421) @ LM 21.14",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.142",
-        "LATITUDE": 36.385400000000004,
-        "LONGITUDE": -81.75840000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -81.85866299999998,
           36.39467600000006
         ]
@@ -1982,24 +1722,284 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.80984499999994,
-          36.48022100000003
+          -81.79979999999995,
+          36.46430000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2506.254",
-        "PERMITTEE_NAME": "Brent Snyder Repair of Eroding Banks and Shorelines",
+        "PERMIT_NUMBER": "NR2506.228",
+        "PERMITTEE_NAME": "Town of Mountain City",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1749513600000,
-        "EFFECTIVE_DATE": 1749513600000,
-        "EXPIRATION_DATE": 1901836800000,
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1747785600000,
+        "EXPIRATION_DATE": 1779235200000,
         "TERMINATION_DATE": null,
         "COUNTY": "Johnson",
-        "SITE_LOCATION": "268 Sunset Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.254",
-        "LATITUDE": 36.480221,
-        "LONGITUDE": -81.809845,
+        "SITE_LOCATION": "Crossroads Dr",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2506.228",
+        "LATITUDE": 36.4643,
+        "LONGITUDE": -81.7998,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.84839999999997,
+          36.39590000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192328",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Slimp Branch Road, Bridge over Roan Creek, LM 0.34",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192328",
+        "LATITUDE": 36.395900000000005,
+        "LONGITUDE": -81.8484,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.95189999999997,
+          36.28770000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162426",
+        "PERMITTEE_NAME": "Baker's Construction Services, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Highway 321",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162426",
+        "LATITUDE": 36.2877,
+        "LONGITUDE": -81.95190000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.83801099999994,
+          36.459944000000064
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162351",
+        "PERMITTEE_NAME": "Greer Brothers Enterprises, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Harbin Hill Rd E of 1201",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162351",
+        "LATITUDE": 36.459944,
+        "LONGITUDE": -81.838011,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.76979999999998,
+          36.41960000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS24.218",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1732060800000,
+        "EFFECTIVE_DATE": 1732060800000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "SR-34 / US 421 S, LM 17.5-24.8",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.218",
+        "LATITUDE": 36.4196,
+        "LONGITUDE": -81.7698,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.75839999999994,
+          36.38540000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR26.142",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1784160000000,
+        "EFFECTIVE_DATE": 1784160000000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "SR-34 (US-421) @ LM 21.14",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.142",
+        "LATITUDE": 36.385400000000004,
+        "LONGITUDE": -81.75840000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.92219999999998,
+          36.529900000000055
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS21.239-26",
+        "PERMITTEE_NAME": "Natural Resources Conservation Service",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1793145600000,
+        "EFFECTIVE_DATE": 1793145600000,
+        "EXPIRATION_DATE": 1950912000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Shady Valley Wetland Restoration Plan-Brickyard Branch",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.239-26",
+        "LATITUDE": 36.529900000000005,
+        "LONGITUDE": -81.9222,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.87833499999994,
+          36.44416700000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162432",
+        "PERMITTEE_NAME": "Larry Potter",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Industrial Park Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162432",
+        "LATITUDE": 36.444167,
+        "LONGITUDE": -81.87833499999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.91719999999998,
+          36.335300000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162352",
+        "PERMITTEE_NAME": "Vineyard Ridge LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Big Dry Run Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162352",
+        "LATITUDE": 36.335300000000004,
+        "LONGITUDE": -81.91720000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.98299999999995,
+          36.33030000000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162365",
+        "PERMITTEE_NAME": "Vineyard Ridge, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Dry Hill Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162365",
+        "LATITUDE": 36.3303,
+        "LONGITUDE": -81.983,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.96983299999994,
+          36.319863000000055
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR162391",
+        "PERMITTEE_NAME": "Vineyard Ridge LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Johnson",
+        "SITE_LOCATION": "Mealcamp Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR162391",
+        "LATITUDE": 36.319863,
+        "LONGITUDE": -81.969833,
         "permit_status": "Active"
       }
     }

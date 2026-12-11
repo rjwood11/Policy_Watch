@@ -6,24 +6,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.58799999999997,
-          36.161200000000065
+          -83.50226599999996,
+          36.28616200000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2603.063",
-        "PERMITTEE_NAME": "Gary Caldwell",
+        "PERMIT_NUMBER": "TNG830287",
+        "PERMITTEE_NAME": "Wingfield Environmental, Inc.",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1776297600000,
-        "EXPIRATION_DATE": null,
+        "PERMIT_TYPE": "UST",
+        "ISSUANCE_DATE": 1709510400000,
+        "EFFECTIVE_DATE": 1709510400000,
+        "EXPIRATION_DATE": 1853884800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Grainger",
-        "SITE_LOCATION": "252 Holston Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.063",
-        "LATITUDE": 36.1612,
-        "LONGITUDE": -83.58800000000001,
+        "SITE_LOCATION": "8565 Rutledge Pike",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG830287",
+        "LATITUDE": 36.286162,
+        "LONGITUDE": -83.50226599999999,
         "permit_status": "Active"
       }
     },
@@ -50,32 +50,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.056",
         "LATITUDE": 36.298100000000005,
         "LONGITUDE": -83.58370000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.70332699999994,
-          36.15515000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138148",
-        "PERMITTEE_NAME": "LKM Properties, L.P.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Grainger",
-        "SITE_LOCATION": "Rutledge Pike",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138148",
-        "LATITUDE": 36.15515,
-        "LONGITUDE": -83.703327,
         "permit_status": "Active"
       }
     },
@@ -136,6 +110,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.58799999999997,
+          36.161200000000065
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2603.063",
+        "PERMITTEE_NAME": "Gary Caldwell",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1776297600000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Grainger",
+        "SITE_LOCATION": "252 Holston Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.063",
+        "LATITUDE": 36.1612,
+        "LONGITUDE": -83.58800000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -83.63588999999996,
           36.272061000000065
         ]
@@ -154,6 +154,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.229-26",
         "LATITUDE": 36.272061,
         "LONGITUDE": -83.63588999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.70332699999994,
+          36.15515000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138148",
+        "PERMITTEE_NAME": "LKM Properties, L.P.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Grainger",
+        "SITE_LOCATION": "Rutledge Pike",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138148",
+        "LATITUDE": 36.15515,
+        "LONGITUDE": -83.703327,
         "permit_status": "Active"
       }
     },
@@ -188,32 +214,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.26583099999993,
-          36.339409000000046
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053501",
-        "PERMITTEE_NAME": "Sexton Furniture Manufacturing",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1764633600000,
-        "EFFECTIVE_DATE": 1764633600000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Grainger",
-        "SITE_LOCATION": "2735 County Line Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053501",
-        "LATITUDE": 36.339408999999996,
-        "LONGITUDE": -83.26583099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -83.26634699999994,
           36.34230900000006
         ]
@@ -232,6 +232,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR055947",
         "LATITUDE": 36.342309,
         "LONGITUDE": -83.266347,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.26583099999993,
+          36.339409000000046
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR053501",
+        "PERMITTEE_NAME": "Sexton Furniture Manufacturing",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1764633600000,
+        "EFFECTIVE_DATE": 1764633600000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Grainger",
+        "SITE_LOCATION": "2735 County Line Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053501",
+        "LATITUDE": 36.339408999999996,
+        "LONGITUDE": -83.26583099999999,
         "permit_status": "Active"
       }
     },
@@ -526,24 +552,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.50226599999996,
-          36.28616200000005
+          -83.71571899999998,
+          36.15370100000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNG830287",
-        "PERMITTEE_NAME": "Wingfield Environmental, Inc.",
+        "PERMIT_NUMBER": "NR2503.054",
+        "PERMITTEE_NAME": "Luttrell-Blaine-Corryton Utility District",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "UST",
-        "ISSUANCE_DATE": 1709510400000,
-        "EFFECTIVE_DATE": 1709510400000,
-        "EXPIRATION_DATE": 1853884800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1743984000000,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Grainger",
-        "SITE_LOCATION": "8565 Rutledge Pike",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG830287",
-        "LATITUDE": 36.286162,
-        "LONGITUDE": -83.50226599999999,
+        "SITE_LOCATION": "466 Emory Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2503.054",
+        "LATITUDE": 36.153701,
+        "LONGITUDE": -83.71571899999999,
         "permit_status": "Active"
       }
     },
@@ -578,32 +604,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.56476699999996,
-          36.167432000000076
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2603.180",
-        "PERMITTEE_NAME": "Scott Campbell",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Grainger",
-        "SITE_LOCATION": "1424 Holston Shores",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.180",
-        "LATITUDE": 36.167432,
-        "LONGITUDE": -83.56476699999999,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -83.26699999999994,
           36.34700000000004
         ]
@@ -622,32 +622,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051646",
         "LATITUDE": 36.347,
         "LONGITUDE": -83.26700000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.49527999999998,
-          36.28767000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2603.181",
-        "PERMITTEE_NAME": "Uriel Edde",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1795046400000,
-        "EFFECTIVE_DATE": 1795046400000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Grainger",
-        "SITE_LOCATION": "8768 Highway 11W",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.181",
-        "LATITUDE": 36.28767,
-        "LONGITUDE": -83.49528,
         "permit_status": "Active"
       }
     },
@@ -682,25 +656,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.71571899999998,
-          36.15370100000007
+          -83.56476699999996,
+          36.167432000000076
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2503.054",
-        "PERMITTEE_NAME": "Luttrell-Blaine-Corryton Utility District",
-        "PERMITTING_ACTION": "Active",
+        "PERMIT_NUMBER": "NR2603.180",
+        "PERMITTEE_NAME": "Scott Campbell",
+        "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1743984000000,
+        "EFFECTIVE_DATE": null,
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Grainger",
-        "SITE_LOCATION": "466 Emory Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2503.054",
-        "LATITUDE": 36.153701,
-        "LONGITUDE": -83.71571899999999,
-        "permit_status": "Active"
+        "SITE_LOCATION": "1424 Holston Shores",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.180",
+        "LATITUDE": 36.167432,
+        "LONGITUDE": -83.56476699999999,
+        "permit_status": "Pending"
       }
     },
     {
@@ -727,84 +701,6 @@
         "LATITUDE": 36.1422,
         "LONGITUDE": -83.71340000000001,
         "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.61431899999997,
-          36.30822200000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2603.114",
-        "PERMITTEE_NAME": "John Beeler",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1782950400000,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Grainger",
-        "SITE_LOCATION": "Cracker Neck Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.114",
-        "LATITUDE": 36.308222,
-        "LONGITUDE": -83.614319,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.37885199999994,
-          36.32878000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR051337",
-        "PERMITTEE_NAME": "Miller's Auto Parts and Repair",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1787702400000,
-        "EFFECTIVE_DATE": 1787702400000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Grainger",
-        "SITE_LOCATION": "148 HIPSHIRE HOLLOW RD.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051337",
-        "LATITUDE": 36.32878,
-        "LONGITUDE": -83.378852,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.60797599999995,
-          36.13531700000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2503.112",
-        "PERMITTEE_NAME": "Christie Bunkley",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1755648000000,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Grainger",
-        "SITE_LOCATION": "1937 River Mist Circle",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2503.112",
-        "LATITUDE": 36.135317,
-        "LONGITUDE": -83.607976,
-        "permit_status": "Active"
       }
     },
     {
@@ -856,6 +752,110 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.004",
         "LATITUDE": 36.18016,
         "LONGITUDE": -83.56615,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.60797599999995,
+          36.13531700000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2503.112",
+        "PERMITTEE_NAME": "Christie Bunkley",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1755648000000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Grainger",
+        "SITE_LOCATION": "1937 River Mist Circle",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2503.112",
+        "LATITUDE": 36.135317,
+        "LONGITUDE": -83.607976,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.61431899999997,
+          36.30822200000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2603.114",
+        "PERMITTEE_NAME": "John Beeler",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1782950400000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Grainger",
+        "SITE_LOCATION": "Cracker Neck Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.114",
+        "LATITUDE": 36.308222,
+        "LONGITUDE": -83.614319,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.49527999999998,
+          36.28767000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2603.181",
+        "PERMITTEE_NAME": "Uriel Edde",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1795046400000,
+        "EFFECTIVE_DATE": 1795046400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Grainger",
+        "SITE_LOCATION": "8768 Highway 11W",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.181",
+        "LATITUDE": 36.28767,
+        "LONGITUDE": -83.49528,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.37885199999994,
+          36.32878000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR051337",
+        "PERMITTEE_NAME": "Miller's Auto Parts and Repair",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1787702400000,
+        "EFFECTIVE_DATE": 1787702400000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Grainger",
+        "SITE_LOCATION": "148 HIPSHIRE HOLLOW RD.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051337",
+        "LATITUDE": 36.32878,
+        "LONGITUDE": -83.378852,
         "permit_status": "Active"
       }
     }

@@ -6,154 +6,102 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.82569999999998,
-          36.483600000000024
+          -83.62499999999994,
+          36.43390000000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2403.132",
-        "PERMITTEE_NAME": "CMH Homes Inc.",
+        "PERMIT_NUMBER": "TNR059669",
+        "PERMITTEE_NAME": "Lay - Z - Boy Logistics, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761868800000,
+        "EFFECTIVE_DATE": 1761868800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "1030 ENGLAND INDUSTRIAL ROAD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059669",
+        "LATITUDE": 36.4339,
+        "LONGITUDE": -83.625,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.57803699999994,
+          36.441707000000065
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNP100019",
+        "PERMITTEE_NAME": "Powell Valley Electric Cooperative",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TNP",
+        "ISSUANCE_DATE": 1684886400000,
+        "EFFECTIVE_DATE": 1688169600000,
+        "EXPIRATION_DATE": 1809043200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "420 Straight Creek Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNP100019",
+        "LATITUDE": 36.441707,
+        "LONGITUDE": -83.578037,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.61721399999999,
+          36.46206200000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137621",
+        "PERMITTEE_NAME": "Todd Beeler",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "Clouds Road Intersection of Baldwin Hill Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137621",
+        "LATITUDE": 36.462061999999996,
+        "LONGITUDE": -83.61721399999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.83240199999995,
+          36.542610000000025
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2403.039",
+        "PERMITTEE_NAME": "The Nature Conservancy",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1727654400000,
+        "EFFECTIVE_DATE": 1715299200000,
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Claiborne",
-        "SITE_LOCATION": "Corner of Highway 63",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2403.132",
-        "LATITUDE": 36.4836,
-        "LONGITUDE": -83.8257,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.60492599999998,
-          36.357763000000034
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137441",
-        "PERMITTEE_NAME": "Arthur F. Trahan, Jr",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "Mountain Shores rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137441",
-        "LATITUDE": 36.357763,
-        "LONGITUDE": -83.60492599999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.57489799999996,
-          36.39191100000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137261",
-        "PERMITTEE_NAME": "Gary ESTES, Lone Cedar Campground, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "Intersection of Lone Mountain Road and Jennings",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137261",
-        "LATITUDE": 36.391911,
-        "LONGITUDE": -83.57489799999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.60492599999998,
-          36.357763000000034
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137693",
-        "PERMITTEE_NAME": "Yvette & Jeffrey Seymour",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "Mountain Shores rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137693",
-        "LATITUDE": 36.357763,
-        "LONGITUDE": -83.60492599999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.56076299999995,
-          36.463742000000025
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNB024791",
-        "PERMITTEE_NAME": "Claiborne County Utility District",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Biosolids",
-        "ISSUANCE_DATE": 1757548800000,
-        "EFFECTIVE_DATE": 1757548800000,
-        "EXPIRATION_DATE": 1914364800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "316 Cedar Fork Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNB024791",
-        "LATITUDE": 36.463741999999996,
-        "LONGITUDE": -83.560763,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.57414199999994,
-          36.37286000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137374",
-        "PERMITTEE_NAME": "Norris Lake Serenity, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "Owen Payne Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137374",
-        "LATITUDE": 36.372859999999996,
-        "LONGITUDE": -83.574142,
+        "SITE_LOCATION": "290",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2403.039",
+        "LATITUDE": 36.542609999999996,
+        "LONGITUDE": -83.832402,
         "permit_status": "Active"
       }
     },
@@ -214,58 +162,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.62499999999994,
-          36.43390000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR059669",
-        "PERMITTEE_NAME": "Lay - Z - Boy Logistics, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761868800000,
-        "EFFECTIVE_DATE": 1761868800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "1030 ENGLAND INDUSTRIAL ROAD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059669",
-        "LATITUDE": 36.4339,
-        "LONGITUDE": -83.625,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.57803699999994,
-          36.441707000000065
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNP100019",
-        "PERMITTEE_NAME": "Powell Valley Electric Cooperative",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TNP",
-        "ISSUANCE_DATE": 1684886400000,
-        "EFFECTIVE_DATE": 1688169600000,
-        "EXPIRATION_DATE": 1809043200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "420 Straight Creek Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNP100019",
-        "LATITUDE": 36.441707,
-        "LONGITUDE": -83.578037,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -83.93129999999996,
           36.448500000000024
         ]
@@ -284,32 +180,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.306-25",
         "LATITUDE": 36.4485,
         "LONGITUDE": -83.93130000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.65209599999997,
-          36.56297900000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138162",
-        "PERMITTEE_NAME": "Manish Naidu",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "139 Londonderry Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138162",
-        "LATITUDE": 36.562979,
-        "LONGITUDE": -83.652096,
         "permit_status": "Active"
       }
     },
@@ -396,6 +266,136 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.65209599999997,
+          36.56297900000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138162",
+        "PERMITTEE_NAME": "Manish Naidu",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "139 Londonderry Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138162",
+        "LATITUDE": 36.562979,
+        "LONGITUDE": -83.652096,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.74453799999998,
+          36.53998100000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2603.115",
+        "PERMITTEE_NAME": "Jason Lawson",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1785283200000,
+        "EFFECTIVE_DATE": 1785283200000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "230 Lawson Acres",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.115",
+        "LATITUDE": 36.539981,
+        "LONGITUDE": -83.74453799999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.56749999999994,
+          36.45880000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS26.098",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1787097600000,
+        "EFFECTIVE_DATE": 1787097600000,
+        "EXPIRATION_DATE": 1944777600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "SR-345 intersection at SR-32 in Tazewell",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS26.098",
+        "LATITUDE": 36.458800000000004,
+        "LONGITUDE": -83.56750000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.61721399999999,
+          36.46206200000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR136543",
+        "PERMITTEE_NAME": "Todd Beeler",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "Clouds Road Intersection of Baldwin Hill Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR136543",
+        "LATITUDE": 36.462061999999996,
+        "LONGITUDE": -83.61721399999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.93129999999996,
+          36.448500000000024
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192107",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "Widen SR-63 From 2-LN to 5-LN From Campbell County Line to Hall Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192107",
+        "LATITUDE": 36.4485,
+        "LONGITUDE": -83.93130000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -83.60492599999998,
           36.357763000000034
         ]
@@ -448,32 +448,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.58849999999995,
-          36.38980000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR050193",
-        "PERMITTEE_NAME": "Davis Auto Parts",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1764892800000,
-        "EFFECTIVE_DATE": 1764892800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "2595 LONE MOUNTAIN ROAD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050193",
-        "LATITUDE": 36.3898,
-        "LONGITUDE": -83.58850000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -83.59299999999996,
           36.437400000000025
         ]
@@ -492,6 +466,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110127",
         "LATITUDE": 36.437400000000004,
         "LONGITUDE": -83.593,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.53833299999997,
+          36.481944000000055
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR056393",
+        "PERMITTEE_NAME": "SumiRiko Tennessee, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1755129600000,
+        "EFFECTIVE_DATE": 1755129600000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "150 Hester Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056393",
+        "LATITUDE": 36.481944,
+        "LONGITUDE": -83.538333,
         "permit_status": "Active"
       }
     },
@@ -578,50 +578,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.58269999999999,
-          36.58370000000008
+          -83.58849999999995,
+          36.38980000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR055062",
-        "PERMITTEE_NAME": "Volunteer Auto Parts",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1595116800000,
-        "EFFECTIVE_DATE": 1595203200000,
-        "EXPIRATION_DATE": 1751241600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "336 Indian Creek Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR055062",
-        "LATITUDE": 36.5837,
-        "LONGITUDE": -83.5827,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.53833299999997,
-          36.481944000000055
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR056393",
-        "PERMITTEE_NAME": "SumiRiko Tennessee, Inc.",
+        "PERMIT_NUMBER": "TNR050193",
+        "PERMITTEE_NAME": "Davis Auto Parts",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1755129600000,
-        "EFFECTIVE_DATE": 1755129600000,
+        "ISSUANCE_DATE": 1764892800000,
+        "EFFECTIVE_DATE": 1764892800000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Claiborne",
-        "SITE_LOCATION": "150 Hester Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056393",
-        "LATITUDE": 36.481944,
-        "LONGITUDE": -83.538333,
+        "SITE_LOCATION": "2595 LONE MOUNTAIN ROAD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050193",
+        "LATITUDE": 36.3898,
+        "LONGITUDE": -83.58850000000001,
         "permit_status": "Active"
       }
     },
@@ -649,6 +623,32 @@
         "LATITUDE": 36.431291,
         "LONGITUDE": -83.608797,
         "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.58269999999999,
+          36.58370000000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR055062",
+        "PERMITTEE_NAME": "Volunteer Auto Parts",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1595116800000,
+        "EFFECTIVE_DATE": 1595203200000,
+        "EXPIRATION_DATE": 1751241600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "336 Indian Creek Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR055062",
+        "LATITUDE": 36.5837,
+        "LONGITUDE": -83.5827,
+        "permit_status": "Pending"
       }
     },
     {
@@ -786,58 +786,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.61721399999999,
-          36.46206200000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR136543",
-        "PERMITTEE_NAME": "Todd Beeler",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "Clouds Road Intersection of Baldwin Hill Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR136543",
-        "LATITUDE": 36.462061999999996,
-        "LONGITUDE": -83.61721399999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.93129999999996,
-          36.448500000000024
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR192107",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "Widen SR-63 From 2-LN to 5-LN From Campbell County Line to Hall Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192107",
-        "LATITUDE": 36.4485,
-        "LONGITUDE": -83.93130000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -83.60492599999998,
           36.357763000000034
         ]
@@ -864,12 +812,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.57333699999998,
-          36.36793700000004
+          -83.57414199999994,
+          36.37286000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137589",
+        "PERMIT_NUMBER": "TNR137374",
         "PERMITTEE_NAME": "Norris Lake Serenity, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
@@ -879,9 +827,9 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Claiborne",
         "SITE_LOCATION": "Owen Payne Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137589",
-        "LATITUDE": 36.367937,
-        "LONGITUDE": -83.573337,
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137374",
+        "LATITUDE": 36.372859999999996,
+        "LONGITUDE": -83.574142,
         "permit_status": "Active"
       }
     },
@@ -890,13 +838,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.90117999999995,
-          36.45577000000003
+          -83.57489799999996,
+          36.39191100000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137807",
-        "PERMITTEE_NAME": "Rogers Group, Inc.",
+        "PERMIT_NUMBER": "TNR137261",
+        "PERMITTEE_NAME": "Gary ESTES, Lone Cedar Campground, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -904,10 +852,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Claiborne",
-        "SITE_LOCATION": "General Carl W Stiner Highway SR-63",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137807",
-        "LATITUDE": 36.45577,
-        "LONGITUDE": -83.90118,
+        "SITE_LOCATION": "Intersection of Lone Mountain Road and Jennings",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137261",
+        "LATITUDE": 36.391911,
+        "LONGITUDE": -83.57489799999999,
         "permit_status": "Active"
       }
     },
@@ -968,50 +916,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.60492599999998,
-          36.357763000000034
+          -83.56076299999995,
+          36.463742000000025
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR137780",
-        "PERMITTEE_NAME": "Nicole Palmateer",
+        "PERMIT_NUMBER": "TNB024791",
+        "PERMITTEE_NAME": "Claiborne County Utility District",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "Biosolids",
+        "ISSUANCE_DATE": 1757548800000,
+        "EFFECTIVE_DATE": 1757548800000,
+        "EXPIRATION_DATE": 1914364800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Claiborne",
-        "SITE_LOCATION": "Mountain Shores rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137780",
-        "LATITUDE": 36.357763,
-        "LONGITUDE": -83.60492599999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.48669899999999,
-          36.40574900000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2403.187",
-        "PERMITTEE_NAME": "Andrew J Harmon",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1733184000000,
-        "EXPIRATION_DATE": 1775433600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "Highway 25ES",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2403.187",
-        "LATITUDE": 36.405749,
-        "LONGITUDE": -83.486699,
+        "SITE_LOCATION": "316 Cedar Fork Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNB024791",
+        "LATITUDE": 36.463741999999996,
+        "LONGITUDE": -83.560763,
         "permit_status": "Active"
       }
     },
@@ -1046,169 +968,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.61721399999999,
-          36.46206200000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR137621",
-        "PERMITTEE_NAME": "Todd Beeler",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "Clouds Road Intersection of Baldwin Hill Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137621",
-        "LATITUDE": 36.462061999999996,
-        "LONGITUDE": -83.61721399999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.83240199999995,
-          36.542610000000025
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2403.039",
-        "PERMITTEE_NAME": "The Nature Conservancy",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1715299200000,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "290",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2403.039",
-        "LATITUDE": 36.542609999999996,
-        "LONGITUDE": -83.832402,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.62353799999994,
-          36.42804000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS26.177",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1788480000000,
-        "EFFECTIVE_DATE": 1788480000000,
-        "EXPIRATION_DATE": 1946160000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "SR-33 Intersection at England Industrial Road and Lynch Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS26.177",
-        "LATITUDE": 36.428039999999996,
-        "LONGITUDE": -83.623538,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.57054699999998,
-          36.45060600000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR138602",
-        "PERMITTEE_NAME": "McDonald's USA, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1796169600000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "1610 N BROAD ST",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138602",
-        "LATITUDE": 36.450606,
-        "LONGITUDE": -83.57054699999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.56749999999994,
-          36.45880000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS26.098",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1787097600000,
-        "EFFECTIVE_DATE": 1787097600000,
-        "EXPIRATION_DATE": 1944777600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "SR-345 intersection at SR-32 in Tazewell",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS26.098",
-        "LATITUDE": 36.458800000000004,
-        "LONGITUDE": -83.56750000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.79972199999997,
-          36.49368300000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2603.068",
-        "PERMITTEE_NAME": "Claiborne County Government",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1776643200000,
-        "EFFECTIVE_DATE": 1776643200000,
-        "EXPIRATION_DATE": 1902441600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "Straight Creek Rd & Lone Mountain Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.068",
-        "LATITUDE": 36.493683,
-        "LONGITUDE": -83.799722,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -83.60492599999998,
           36.357763000000034
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR136696",
-        "PERMITTEE_NAME": "Jenda Residence",
+        "PERMIT_NUMBER": "TNR137441",
+        "PERMITTEE_NAME": "Arthur F. Trahan, Jr",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1217,87 +983,9 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Claiborne",
         "SITE_LOCATION": "Mountain Shores rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR136696",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137441",
         "LATITUDE": 36.357763,
         "LONGITUDE": -83.60492599999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.41064099999994,
-          36.47399000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR192435",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "SR-33",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192435",
-        "LATITUDE": 36.47399,
-        "LONGITUDE": -83.410641,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.43955299999999,
-          36.441118000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.026",
-        "PERMITTEE_NAME": "Mark Reece",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1647993600000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "Bucklick Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.026",
-        "LATITUDE": 36.441117999999996,
-        "LONGITUDE": -83.43955299999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.74453799999998,
-          36.53998100000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2603.115",
-        "PERMITTEE_NAME": "Jason Lawson",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1785283200000,
-        "EFFECTIVE_DATE": 1785283200000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Claiborne",
-        "SITE_LOCATION": "230 Lawson Acres",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.115",
-        "LATITUDE": 36.539981,
-        "LONGITUDE": -83.74453799999999,
         "permit_status": "Active"
       }
     },
@@ -1332,6 +1020,266 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -83.60492599999998,
+          36.357763000000034
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR136696",
+        "PERMITTEE_NAME": "Jenda Residence",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "Mountain Shores rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR136696",
+        "LATITUDE": 36.357763,
+        "LONGITUDE": -83.60492599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.43955299999999,
+          36.441118000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS22.026",
+        "PERMITTEE_NAME": "Mark Reece",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1647993600000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "Bucklick Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.026",
+        "LATITUDE": 36.441117999999996,
+        "LONGITUDE": -83.43955299999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.79972199999997,
+          36.49368300000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2603.068",
+        "PERMITTEE_NAME": "Claiborne County Government",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1776643200000,
+        "EFFECTIVE_DATE": 1776643200000,
+        "EXPIRATION_DATE": 1902441600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "Straight Creek Rd & Lone Mountain Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.068",
+        "LATITUDE": 36.493683,
+        "LONGITUDE": -83.799722,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.41064099999994,
+          36.47399000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192435",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "SR-33",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192435",
+        "LATITUDE": 36.47399,
+        "LONGITUDE": -83.410641,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.57054699999998,
+          36.45060600000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR138602",
+        "PERMITTEE_NAME": "McDonald's USA, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1796169600000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "1610 N BROAD ST",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138602",
+        "LATITUDE": 36.450606,
+        "LONGITUDE": -83.57054699999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.41064099999994,
+          36.47399000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS25.099",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1760313600000,
+        "EFFECTIVE_DATE": 1759795200000,
+        "EXPIRATION_DATE": 1917475200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "SR-33",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.099",
+        "LATITUDE": 36.47399,
+        "LONGITUDE": -83.410641,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.90117999999995,
+          36.45577000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137807",
+        "PERMITTEE_NAME": "Rogers Group, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "General Carl W Stiner Highway SR-63",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137807",
+        "LATITUDE": 36.45577,
+        "LONGITUDE": -83.90118,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.82569999999998,
+          36.483600000000024
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2403.132",
+        "PERMITTEE_NAME": "CMH Homes Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1727654400000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "Corner of Highway 63",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2403.132",
+        "LATITUDE": 36.4836,
+        "LONGITUDE": -83.8257,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.60492599999998,
+          36.357763000000034
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137780",
+        "PERMITTEE_NAME": "Nicole Palmateer",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "Mountain Shores rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137780",
+        "LATITUDE": 36.357763,
+        "LONGITUDE": -83.60492599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.62353799999994,
+          36.42804000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS26.177",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1788480000000,
+        "EFFECTIVE_DATE": 1788480000000,
+        "EXPIRATION_DATE": 1946160000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "SR-33 Intersection at England Industrial Road and Lynch Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS26.177",
+        "LATITUDE": 36.428039999999996,
+        "LONGITUDE": -83.623538,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -83.57862299999994,
           36.378955000000076
         ]
@@ -1358,24 +1306,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.66166699999997,
-          36.41611100000006
+          -83.59907299999998,
+          36.442675000000065
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2603.092",
-        "PERMITTEE_NAME": "Claiborne County Highway Department",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1778630400000,
-        "EFFECTIVE_DATE": 1778630400000,
-        "EXPIRATION_DATE": 1905033600000,
+        "PERMIT_NUMBER": "TNR138623",
+        "PERMITTEE_NAME": "D and A Construction",
+        "PERMITTING_ACTION": "Pending",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Claiborne",
-        "SITE_LOCATION": "219 Barren Creek Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.092",
-        "LATITUDE": 36.416111,
-        "LONGITUDE": -83.661667,
+        "SITE_LOCATION": "111 N Broad Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR138623",
+        "LATITUDE": 36.442675,
+        "LONGITUDE": -83.59907299999999,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.60492599999998,
+          36.357763000000034
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137693",
+        "PERMITTEE_NAME": "Yvette & Jeffrey Seymour",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "Mountain Shores rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137693",
+        "LATITUDE": 36.357763,
+        "LONGITUDE": -83.60492599999999,
         "permit_status": "Active"
       }
     },
@@ -1410,24 +1384,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -83.41064099999994,
-          36.47399000000007
+          -83.66166699999997,
+          36.41611100000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS25.099",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "NR2603.092",
+        "PERMITTEE_NAME": "Claiborne County Highway Department",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1760313600000,
-        "EFFECTIVE_DATE": 1759795200000,
-        "EXPIRATION_DATE": 1917475200000,
+        "ISSUANCE_DATE": 1778630400000,
+        "EFFECTIVE_DATE": 1778630400000,
+        "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Claiborne",
-        "SITE_LOCATION": "SR-33",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.099",
-        "LATITUDE": 36.47399,
-        "LONGITUDE": -83.410641,
+        "SITE_LOCATION": "219 Barren Creek Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2603.092",
+        "LATITUDE": 36.416111,
+        "LONGITUDE": -83.661667,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.48669899999999,
+          36.40574900000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2403.187",
+        "PERMITTEE_NAME": "Andrew J Harmon",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1733184000000,
+        "EXPIRATION_DATE": 1775433600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "Highway 25ES",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2403.187",
+        "LATITUDE": 36.405749,
+        "LONGITUDE": -83.486699,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.57333699999998,
+          36.36793700000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR137589",
+        "PERMITTEE_NAME": "Norris Lake Serenity, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Claiborne",
+        "SITE_LOCATION": "Owen Payne Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR137589",
+        "LATITUDE": 36.367937,
+        "LONGITUDE": -83.573337,
         "permit_status": "Active"
       }
     }

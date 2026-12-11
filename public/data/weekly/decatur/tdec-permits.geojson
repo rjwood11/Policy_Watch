@@ -32,116 +32,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.24037499999997,
-          35.52888000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR050758",
-        "PERMITTEE_NAME": "THREE GAUGE INC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1759968000000,
-        "EFFECTIVE_DATE": 1759968000000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "7945 Hwy 100 W",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050758",
-        "LATITUDE": 35.52888,
-        "LONGITUDE": -88.240375,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.02602499999995,
-          35.56750100000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122845",
-        "PERMITTEE_NAME": "Bob Crawley",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "Mt Carmel Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122845",
-        "LATITUDE": 35.567501,
-        "LONGITUDE": -88.02602499999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.14169999999996,
-          35.544200000000046
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122924",
-        "PERMITTEE_NAME": "City of Scotts Hill",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "Hwy 641 & Haney School Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122924",
-        "LATITUDE": 35.544200000000004,
-        "LONGITUDE": -88.1417,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.23722599999996,
-          35.51198800000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR051067",
-        "PERMITTEE_NAME": "Gerdau Ameristeel US Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761868800000,
-        "EFFECTIVE_DATE": 1761868800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "9780 HIGHWAY 114 W",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051067",
-        "LATITUDE": 35.511987999999995,
-        "LONGITUDE": -88.23722599999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.02739999999994,
           35.59720000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS24.130B",
+        "PERMIT_NUMBER": "NRS24.130",
         "PERMITTEE_NAME": "Tennessee Gas Pipeline Company, L.L.C.",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
@@ -151,139 +47,9 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Decatur",
         "SITE_LOCATION": "Decatur",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.130B",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.130",
         "LATITUDE": 35.5972,
         "LONGITUDE": -88.0274,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.11802399999993,
-          35.62361100000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122821",
-        "PERMITTEE_NAME": "DECATUR COUNTY GOVERNMENT",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "Fairgrounds Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122821",
-        "LATITUDE": 35.623611,
-        "LONGITUDE": -88.11802399999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.04029999999995,
-          35.61378000000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.083",
-        "PERMITTEE_NAME": "Decatur County",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1792627200000,
-        "EFFECTIVE_DATE": 1792627200000,
-        "EXPIRATION_DATE": 1950307200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "22 Beech Bend Park Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.083",
-        "LATITUDE": 35.61378,
-        "LONGITUDE": -88.0403,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.06519999999995,
-          35.436600000000055
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122922",
-        "PERMITTEE_NAME": "City of Lexington",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "Three Way Rd, Eagles Nest Landing, Hwy 69",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122922",
-        "LATITUDE": 35.4366,
-        "LONGITUDE": -88.0652,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.12906399999997,
-          35.63875400000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123116",
-        "PERMITTEE_NAME": "City of Parsons",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "W 9th St",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123116",
-        "LATITUDE": 35.638754,
-        "LONGITUDE": -88.129064,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.07764999999995,
-          35.486680000000035
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR052038",
-        "PERMITTEE_NAME": "Waste Services of Decatur, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761004800000,
-        "EFFECTIVE_DATE": 1761004800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "324 LANDFILL LN",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR052038",
-        "LATITUDE": 35.48668,
-        "LONGITUDE": -88.07764999999999,
         "permit_status": "Active"
       }
     },
@@ -318,24 +84,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.18577499999998,
-          35.44759700000003
+          -88.04029999999995,
+          35.61378000000008
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2602.016",
-        "PERMITTEE_NAME": "Carolyn Harriss",
+        "PERMIT_NUMBER": "NRS23.083",
+        "PERMITTEE_NAME": "Decatur County",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1779148800000,
-        "EFFECTIVE_DATE": 1779148800000,
-        "EXPIRATION_DATE": 1810598400000,
+        "ISSUANCE_DATE": 1792627200000,
+        "EFFECTIVE_DATE": 1792627200000,
+        "EXPIRATION_DATE": 1950307200000,
         "TERMINATION_DATE": null,
         "COUNTY": "Decatur",
-        "SITE_LOCATION": "209 James Harriss Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.016",
-        "LATITUDE": 35.447597,
-        "LONGITUDE": -88.18577499999999,
+        "SITE_LOCATION": "22 Beech Bend Park Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.083",
+        "LATITUDE": 35.61378,
+        "LONGITUDE": -88.0403,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.12906399999997,
+          35.63875400000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123116",
+        "PERMITTEE_NAME": "City of Parsons",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "W 9th St",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123116",
+        "LATITUDE": 35.638754,
+        "LONGITUDE": -88.129064,
         "permit_status": "Active"
       }
     },
@@ -362,6 +154,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.023",
         "LATITUDE": 35.683825999999996,
         "LONGITUDE": -88.14008,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.18577499999998,
+          35.44759700000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.016",
+        "PERMITTEE_NAME": "Carolyn Harriss",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1779148800000,
+        "EFFECTIVE_DATE": 1779148800000,
+        "EXPIRATION_DATE": 1810598400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "209 James Harriss Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.016",
+        "LATITUDE": 35.447597,
+        "LONGITUDE": -88.18577499999999,
         "permit_status": "Active"
       }
     },
@@ -500,32 +318,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.11731799999995,
-          35.683403000000055
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNG110343",
-        "PERMITTEE_NAME": "Tri-County Concrete Products, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "RMCP",
-        "ISSUANCE_DATE": 1706054400000,
-        "EFFECTIVE_DATE": 1706745600000,
-        "EXPIRATION_DATE": 1824940800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "100 Eaton Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110343",
-        "LATITUDE": 35.683403,
-        "LONGITUDE": -88.117318,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.08419499999997,
           35.59846100000004
         ]
@@ -544,6 +336,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR120845",
         "LATITUDE": 35.598461,
         "LONGITUDE": -88.084195,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.11731799999995,
+          35.683403000000055
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNG110343",
+        "PERMITTEE_NAME": "Tri-County Concrete Products, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "RMCP",
+        "ISSUANCE_DATE": 1706054400000,
+        "EFFECTIVE_DATE": 1706745600000,
+        "EXPIRATION_DATE": 1824940800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "100 Eaton Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG110343",
+        "LATITUDE": 35.683403,
+        "LONGITUDE": -88.117318,
         "permit_status": "Active"
       }
     },
@@ -630,32 +448,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.12048999999996,
-          35.657444000000055
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR058714",
-        "PERMITTEE_NAME": "Volner Sawmill, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1763769600000,
-        "EFFECTIVE_DATE": 1763769600000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "463 Camden Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058714",
-        "LATITUDE": 35.657444,
-        "LONGITUDE": -88.12048999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.12906399999997,
           35.63875400000006
         ]
@@ -674,6 +466,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121510",
         "LATITUDE": 35.638754,
         "LONGITUDE": -88.129064,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.12048999999996,
+          35.657444000000055
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR058714",
+        "PERMITTEE_NAME": "Volner Sawmill, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1763769600000,
+        "EFFECTIVE_DATE": 1763769600000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "463 Camden Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058714",
+        "LATITUDE": 35.657444,
+        "LONGITUDE": -88.12048999999999,
         "permit_status": "Active"
       }
     },
@@ -786,6 +604,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.14820899999995,
+          35.625193000000024
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS21.064",
+        "PERMITTEE_NAME": "Richard Bartholomew",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1622764800000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "Tomlin Chapel Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.064",
+        "LATITUDE": 35.625192999999996,
+        "LONGITUDE": -88.148209,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.24037499999997,
+          35.52888000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR050758",
+        "PERMITTEE_NAME": "THREE GAUGE INC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1759968000000,
+        "EFFECTIVE_DATE": 1759968000000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "7945 Hwy 100 W",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050758",
+        "LATITUDE": 35.52888,
+        "LONGITUDE": -88.240375,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.11802399999993,
+          35.62361100000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122821",
+        "PERMITTEE_NAME": "DECATUR COUNTY GOVERNMENT",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "Fairgrounds Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122821",
+        "LATITUDE": 35.623611,
+        "LONGITUDE": -88.11802399999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.10445999999996,
           35.44256000000007
         ]
@@ -838,24 +734,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.14820899999995,
-          35.625193000000024
+          -88.13219999999995,
+          35.387200000000064
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS21.064",
-        "PERMITTEE_NAME": "Richard Bartholomew",
+        "PERMIT_NUMBER": "TNR122648",
+        "PERMITTEE_NAME": "Jeff Wilkes",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
+        "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1622764800000,
-        "EXPIRATION_DATE": 1743984000000,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Decatur",
-        "SITE_LOCATION": "Tomlin Chapel Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.064",
-        "LATITUDE": 35.625192999999996,
-        "LONGITUDE": -88.148209,
+        "SITE_LOCATION": "TN Hwy 69 - Stewman's Creek and TN River",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122648",
+        "LATITUDE": 35.3872,
+        "LONGITUDE": -88.1322,
         "permit_status": "Active"
       }
     },
@@ -890,24 +786,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.02739999999994,
-          35.59720000000004
+          -88.02602499999995,
+          35.56750100000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS24.130",
-        "PERMITTEE_NAME": "Tennessee Gas Pipeline Company, L.L.C.",
+        "PERMIT_NUMBER": "TNR122845",
+        "PERMITTEE_NAME": "Bob Crawley",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1722902400000,
-        "EFFECTIVE_DATE": 1722902400000,
-        "EXPIRATION_DATE": 1743984000000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Decatur",
-        "SITE_LOCATION": "Decatur",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.130",
-        "LATITUDE": 35.5972,
-        "LONGITUDE": -88.0274,
+        "SITE_LOCATION": "Mt Carmel Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122845",
+        "LATITUDE": 35.567501,
+        "LONGITUDE": -88.02602499999999,
         "permit_status": "Active"
       }
     },
@@ -916,24 +812,180 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.09809999999999,
-          35.73820000000006
+          -88.08813899999996,
+          35.841759000000025
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122889",
-        "PERMITTEE_NAME": "North Utility District of Benton and Decatur County",
-        "PERMITTING_ACTION": "Active",
+        "PERMIT_NUMBER": "TNR123033",
+        "PERMITTEE_NAME": "Delta Contracting Company, LLC",
+        "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Decatur",
-        "SITE_LOCATION": "6448 Highway 641 North",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122889",
-        "LATITUDE": 35.7382,
-        "LONGITUDE": -88.0981,
+        "SITE_LOCATION": "Flatwoods Church Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123033",
+        "LATITUDE": 35.841758999999996,
+        "LONGITUDE": -88.088139,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.97992999999997,
+          35.500330000000076
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.067",
+        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1757030400000,
+        "EFFECTIVE_DATE": 1757030400000,
+        "EXPIRATION_DATE": 1788566400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "630 Cypress Pond Cove",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.067",
+        "LATITUDE": 35.50033,
+        "LONGITUDE": -87.97993,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.07764999999995,
+          35.486680000000035
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR052038",
+        "PERMITTEE_NAME": "Waste Services of Decatur, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761004800000,
+        "EFFECTIVE_DATE": 1761004800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "324 LANDFILL LN",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR052038",
+        "LATITUDE": 35.48668,
+        "LONGITUDE": -88.07764999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.21241199999997,
+          35.471599000000026
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.031",
+        "PERMITTEE_NAME": "Kathy Hulley",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1747612800000,
+        "EXPIRATION_DATE": 1778803200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "Past the end of Jim Hays Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.031",
+        "LATITUDE": 35.471599,
+        "LONGITUDE": -88.212412,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.10456599999998,
+          35.44286200000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.059",
+        "PERMITTEE_NAME": "Rebecca Webb",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1754352000000,
+        "EFFECTIVE_DATE": 1757030400000,
+        "EXPIRATION_DATE": 1789084800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "9778 Three Way Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.059",
+        "LATITUDE": 35.442862,
+        "LONGITUDE": -88.10456599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.04859299999998,
+          35.44514400000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.076",
+        "PERMITTEE_NAME": "Keith Maddox",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1762387200000,
+        "EFFECTIVE_DATE": 1762387200000,
+        "EXPIRATION_DATE": 1793923200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "177 Clearwater Circle",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.076",
+        "LATITUDE": 35.445144,
+        "LONGITUDE": -88.048593,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.12477399999995,
+          35.70659100000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS21.326",
+        "PERMITTEE_NAME": "Bob Long",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1657584000000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "Russ Long Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.326",
+        "LATITUDE": 35.706590999999996,
+        "LONGITUDE": -88.124774,
         "permit_status": "Active"
       }
     },
@@ -1046,24 +1098,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.13219999999995,
-          35.387200000000064
+          -88.07422499999996,
+          35.50144300000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122648",
-        "PERMITTEE_NAME": "Jeff Wilkes",
+        "PERMIT_NUMBER": "NR2502.016",
+        "PERMITTEE_NAME": "Philip Senff",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1747353600000,
+        "EFFECTIVE_DATE": 1747353600000,
+        "EXPIRATION_DATE": 1778889600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Decatur",
-        "SITE_LOCATION": "TN Hwy 69 - Stewman's Creek and TN River",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122648",
-        "LATITUDE": 35.3872,
-        "LONGITUDE": -88.1322,
+        "SITE_LOCATION": "14736 Mt. Carmel Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.016",
+        "LATITUDE": 35.501443,
+        "LONGITUDE": -88.074225,
         "permit_status": "Active"
       }
     },
@@ -1124,188 +1176,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.12477399999995,
-          35.70659100000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS21.326",
-        "PERMITTEE_NAME": "Bob Long",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1657584000000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "Russ Long Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.326",
-        "LATITUDE": 35.706590999999996,
-        "LONGITUDE": -88.124774,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.10456599999998,
-          35.44286200000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.059",
-        "PERMITTEE_NAME": "Rebecca Webb",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1754352000000,
-        "EFFECTIVE_DATE": 1757030400000,
-        "EXPIRATION_DATE": 1789084800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "9778 Three Way Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.059",
-        "LATITUDE": 35.442862,
-        "LONGITUDE": -88.10456599999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.04859299999998,
-          35.44514400000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.076",
-        "PERMITTEE_NAME": "Keith Maddox",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1762387200000,
-        "EFFECTIVE_DATE": 1762387200000,
-        "EXPIRATION_DATE": 1793923200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "177 Clearwater Circle",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.076",
-        "LATITUDE": 35.445144,
-        "LONGITUDE": -88.048593,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.08813899999996,
-          35.841759000000025
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123033",
-        "PERMITTEE_NAME": "Delta Contracting Company, LLC",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "Flatwoods Church Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123033",
-        "LATITUDE": 35.841758999999996,
-        "LONGITUDE": -88.088139,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.97992999999997,
-          35.500330000000076
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.067",
-        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1757030400000,
-        "EFFECTIVE_DATE": 1757030400000,
-        "EXPIRATION_DATE": 1788566400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "630 Cypress Pond Cove",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.067",
-        "LATITUDE": 35.50033,
-        "LONGITUDE": -87.97993,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.21241199999997,
-          35.471599000000026
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.031",
-        "PERMITTEE_NAME": "Kathy Hulley",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1747612800000,
-        "EXPIRATION_DATE": 1778803200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "Past the end of Jim Hays Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.031",
-        "LATITUDE": 35.471599,
-        "LONGITUDE": -88.212412,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.07422499999996,
-          35.50144300000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.016",
-        "PERMITTEE_NAME": "Philip Senff",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1747353600000,
-        "EFFECTIVE_DATE": 1747353600000,
-        "EXPIRATION_DATE": 1778889600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Decatur",
-        "SITE_LOCATION": "14736 Mt. Carmel Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.016",
-        "LATITUDE": 35.501443,
-        "LONGITUDE": -88.074225,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.12379999999996,
           35.59480000000008
         ]
@@ -1324,6 +1194,136 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.029",
         "LATITUDE": 35.5948,
         "LONGITUDE": -88.1238,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.14169999999996,
+          35.544200000000046
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122924",
+        "PERMITTEE_NAME": "City of Scotts Hill",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "Hwy 641 & Haney School Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122924",
+        "LATITUDE": 35.544200000000004,
+        "LONGITUDE": -88.1417,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.23722599999996,
+          35.51198800000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR051067",
+        "PERMITTEE_NAME": "Gerdau Ameristeel US Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761868800000,
+        "EFFECTIVE_DATE": 1761868800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "9780 HIGHWAY 114 W",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051067",
+        "LATITUDE": 35.511987999999995,
+        "LONGITUDE": -88.23722599999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.09809999999999,
+          35.73820000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122889",
+        "PERMITTEE_NAME": "North Utility District of Benton and Decatur County",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "6448 Highway 641 North",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122889",
+        "LATITUDE": 35.7382,
+        "LONGITUDE": -88.0981,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.06519999999995,
+          35.436600000000055
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122922",
+        "PERMITTEE_NAME": "City of Lexington",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "Three Way Rd, Eagles Nest Landing, Hwy 69",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122922",
+        "LATITUDE": 35.4366,
+        "LONGITUDE": -88.0652,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.02739999999994,
+          35.59720000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS24.130B",
+        "PERMITTEE_NAME": "Tennessee Gas Pipeline Company, L.L.C.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1722902400000,
+        "EFFECTIVE_DATE": 1722902400000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Decatur",
+        "SITE_LOCATION": "Decatur",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.130B",
+        "LATITUDE": 35.5972,
+        "LONGITUDE": -88.0274,
         "permit_status": "Active"
       }
     }

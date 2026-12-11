@@ -6,32 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.21384999999998,
-          36.356183000000044
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172631",
-        "PERMITTEE_NAME": "Terry Wayne Lynn",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Trousdale",
-        "SITE_LOCATION": "6450 Beasleys Bend Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172631",
-        "LATITUDE": 36.356183,
-        "LONGITUDE": -86.21385,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -86.10091599999998,
           36.362179000000026
         ]
@@ -84,32 +58,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.09794999999997,
-          36.34301100000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.339",
-        "PERMITTEE_NAME": "Tennessee Central Economic Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1712102400000,
-        "EFFECTIVE_DATE": 1712102400000,
-        "EXPIRATION_DATE": 1869782400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Trousdale",
-        "SITE_LOCATION": "176 Tennessee Central Blvd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.339",
-        "LATITUDE": 36.343011,
-        "LONGITUDE": -86.09795,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -86.12129999999996,
           36.376900000000035
         ]
@@ -128,6 +76,84 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192221",
         "LATITUDE": 36.3769,
         "LONGITUDE": -86.1213,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.13319999999999,
+          36.366300000000024
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172596",
+        "PERMITTEE_NAME": "Jones Brothers Contractors, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Trousdale",
+        "SITE_LOCATION": "Lock Six Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172596",
+        "LATITUDE": 36.3663,
+        "LONGITUDE": -86.1332,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.10635399999995,
+          36.39825700000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172616",
+        "PERMITTEE_NAME": "Craig Moreland",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Trousdale",
+        "SITE_LOCATION": "Highway 10",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172616",
+        "LATITUDE": 36.398257,
+        "LONGITUDE": -86.106354,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.13319999999999,
+          36.366300000000024
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172570",
+        "PERMITTEE_NAME": "Jones Bros. Contractors, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Trousdale",
+        "SITE_LOCATION": "Lock Six Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172570",
+        "LATITUDE": 36.3663,
+        "LONGITUDE": -86.1332,
         "permit_status": "Active"
       }
     },
@@ -162,58 +188,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.18965999999995,
-          36.394930000000045
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR192418",
-        "PERMITTEE_NAME": "Tennessee Valley Authority (TVA)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Trousdale",
-        "SITE_LOCATION": "Linear Project - start at tap point near structure 527 on L5110",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192418",
-        "LATITUDE": 36.394929999999995,
-        "LONGITUDE": -86.18965999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.05479999999994,
-          36.251100000000065
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2607.21",
-        "PERMITTEE_NAME": "Carroll Carman",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Trousdale",
-        "SITE_LOCATION": "40 Linda Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.21",
-        "LATITUDE": 36.2511,
-        "LONGITUDE": -86.0548,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -86.20159999999998,
           36.38020000000006
         ]
@@ -232,6 +206,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG670787",
         "LATITUDE": 36.3802,
         "LONGITUDE": -86.2016,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.18965999999995,
+          36.394930000000045
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192418",
+        "PERMITTEE_NAME": "Tennessee Valley Authority (TVA)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Trousdale",
+        "SITE_LOCATION": "Linear Project - start at tap point near structure 527 on L5110",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192418",
+        "LATITUDE": 36.394929999999995,
+        "LONGITUDE": -86.18965999999999,
         "permit_status": "Active"
       }
     },
@@ -292,6 +292,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -86.18185699999998,
+          36.40388200000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172292",
+        "PERMITTEE_NAME": "Gene Carman-Gregory Construction",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Trousdale",
+        "SITE_LOCATION": "W McMurry Blvd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172292",
+        "LATITUDE": 36.403881999999996,
+        "LONGITUDE": -86.181857,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.05479999999994,
+          36.251100000000065
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2607.21",
+        "PERMITTEE_NAME": "Carroll Carman",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Trousdale",
+        "SITE_LOCATION": "40 Linda Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.21",
+        "LATITUDE": 36.2511,
+        "LONGITUDE": -86.0548,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -86.15770499999996,
           36.400735000000054
         ]
@@ -336,32 +388,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNB030899",
         "LATITUDE": 36.375766,
         "LONGITUDE": -86.17729,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.25799999999998,
-          36.37640000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172018",
-        "PERMITTEE_NAME": "Gene Carman III",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Trousdale",
-        "SITE_LOCATION": "Intersection of Armstrong Road and HWY 231",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172018",
-        "LATITUDE": 36.376400000000004,
-        "LONGITUDE": -86.25800000000001,
         "permit_status": "Active"
       }
     },
@@ -422,24 +448,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.17619399999995,
-          36.356058000000075
+          -86.09614999999997,
+          36.34776100000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS21.006",
-        "PERMITTEE_NAME": "Dan Parker",
+        "PERMIT_NUMBER": "TNR172228",
+        "PERMITTEE_NAME": "Carson Jones",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1626652800000,
-        "EFFECTIVE_DATE": 1626652800000,
-        "EXPIRATION_DATE": 1784332800000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Trousdale",
-        "SITE_LOCATION": "152 Dr. Smith Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.006",
-        "LATITUDE": 36.356058,
-        "LONGITUDE": -86.176194,
+        "SITE_LOCATION": "70 McKee Circle",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172228",
+        "LATITUDE": 36.347761,
+        "LONGITUDE": -86.09615,
         "permit_status": "Active"
       }
     },
@@ -448,24 +474,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.18185699999998,
-          36.40388200000007
+          -86.09794999999997,
+          36.34301100000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172292",
-        "PERMITTEE_NAME": "Gene Carman-Gregory Construction",
+        "PERMIT_NUMBER": "NRS23.339",
+        "PERMITTEE_NAME": "Tennessee Central Economic Authority",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1712102400000,
+        "EFFECTIVE_DATE": 1712102400000,
+        "EXPIRATION_DATE": 1869782400000,
         "TERMINATION_DATE": null,
         "COUNTY": "Trousdale",
-        "SITE_LOCATION": "W McMurry Blvd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172292",
-        "LATITUDE": 36.403881999999996,
-        "LONGITUDE": -86.181857,
+        "SITE_LOCATION": "176 Tennessee Central Blvd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.339",
+        "LATITUDE": 36.343011,
+        "LONGITUDE": -86.09795,
         "permit_status": "Active"
       }
     },
@@ -500,24 +526,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.09614999999997,
-          36.34776100000005
+          -86.17619399999995,
+          36.356058000000075
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172228",
-        "PERMITTEE_NAME": "Carson Jones",
+        "PERMIT_NUMBER": "NRS21.006",
+        "PERMITTEE_NAME": "Dan Parker",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1626652800000,
+        "EFFECTIVE_DATE": 1626652800000,
+        "EXPIRATION_DATE": 1784332800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Trousdale",
-        "SITE_LOCATION": "70 McKee Circle",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172228",
-        "LATITUDE": 36.347761,
-        "LONGITUDE": -86.09615,
+        "SITE_LOCATION": "152 Dr. Smith Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.006",
+        "LATITUDE": 36.356058,
+        "LONGITUDE": -86.176194,
         "permit_status": "Active"
       }
     },
@@ -526,24 +552,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.13319999999999,
-          36.366300000000024
+          -86.17666599999995,
+          36.460555000000056
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172596",
-        "PERMITTEE_NAME": "Jones Brothers Contractors, LLC",
+        "PERMIT_NUMBER": "TNG670751",
+        "PERMITTEE_NAME": "Columbia Gulf Transmission, LLC",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "Hydrostatic",
+        "ISSUANCE_DATE": 1777420800000,
+        "EFFECTIVE_DATE": 1777593600000,
+        "EXPIRATION_DATE": 1935273600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Trousdale",
-        "SITE_LOCATION": "Lock Six Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172596",
-        "LATITUDE": 36.3663,
-        "LONGITUDE": -86.1332,
+        "SITE_LOCATION": "Hartsville Compressor Station",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG670751",
+        "LATITUDE": 36.460555,
+        "LONGITUDE": -86.176666,
         "permit_status": "Active"
       }
     },
@@ -552,24 +578,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.16474199999999,
-          36.39233900000005
+          -86.18843399999997,
+          36.403699000000074
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172652",
-        "PERMITTEE_NAME": "Trousdale County Schools (Dr Clint Satterfield, Director of Schools)",
-        "PERMITTING_ACTION": "Active",
+        "PERMIT_NUMBER": "TNR172751",
+        "PERMITTEE_NAME": "Johnny Farley - J&M Rental Solutions",
+        "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Trousdale",
-        "SITE_LOCATION": "200 E. Main Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172652",
-        "LATITUDE": 36.392339,
-        "LONGITUDE": -86.16474199999999,
+        "SITE_LOCATION": "297 West McMurry Boulevard",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172751",
+        "LATITUDE": 36.403698999999996,
+        "LONGITUDE": -86.188434,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.25591999999995,
+          36.303570000000036
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2507.72",
+        "PERMITTEE_NAME": "Michael Bobel - Tennessee Wildlife Resources Agency",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1750204800000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Trousdale",
+        "SITE_LOCATION": "Hwy 231 N, Lock 5 Refuge",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.72",
+        "LATITUDE": 36.30357,
+        "LONGITUDE": -86.25591999999999,
         "permit_status": "Active"
       }
     },
@@ -578,24 +630,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.10635399999995,
-          36.39825700000006
+          -86.17749999999995,
+          36.37500000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172616",
-        "PERMITTEE_NAME": "Craig Moreland",
+        "PERMIT_NUMBER": "NRS25.119",
+        "PERMITTEE_NAME": "Hartsville-Trousdale County Water/Sewer Utility District",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1757289600000,
+        "EFFECTIVE_DATE": 1757289600000,
+        "EXPIRATION_DATE": 1914969600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Trousdale",
-        "SITE_LOCATION": "Highway 10",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172616",
-        "LATITUDE": 36.398257,
-        "LONGITUDE": -86.106354,
+        "SITE_LOCATION": "17 Water Plant Rd.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.119",
+        "LATITUDE": 36.375,
+        "LONGITUDE": -86.17750000000001,
         "permit_status": "Active"
       }
     },
@@ -630,13 +682,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.13319999999999,
-          36.366300000000024
+          -86.09929999999997,
+          36.36120000000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172570",
-        "PERMITTEE_NAME": "Jones Bros. Contractors, LLC",
+        "PERMIT_NUMBER": "TNR172719",
+        "PERMITTEE_NAME": "Tennessee Central Economic Authority",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -644,10 +696,62 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Trousdale",
-        "SITE_LOCATION": "Lock Six Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172570",
-        "LATITUDE": 36.3663,
-        "LONGITUDE": -86.1332,
+        "SITE_LOCATION": "Trousdale Way",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172719",
+        "LATITUDE": 36.361200000000004,
+        "LONGITUDE": -86.0993,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.15462099999996,
+          36.41028300000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2507.56",
+        "PERMITTEE_NAME": "Anthony Natale",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1749427200000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Trousdale",
+        "SITE_LOCATION": "1035 Halltown Road ",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.56",
+        "LATITUDE": 36.410283,
+        "LONGITUDE": -86.15462099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.16474199999999,
+          36.39233900000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172652",
+        "PERMITTEE_NAME": "Trousdale County Schools (Dr Clint Satterfield, Director of Schools)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Trousdale",
+        "SITE_LOCATION": "200 E. Main Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172652",
+        "LATITUDE": 36.392339,
+        "LONGITUDE": -86.16474199999999,
         "permit_status": "Active"
       }
     },
@@ -708,13 +812,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.09929999999997,
-          36.36120000000005
+          -86.21384999999998,
+          36.356183000000044
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172719",
-        "PERMITTEE_NAME": "Tennessee Central Economic Authority",
+        "PERMIT_NUMBER": "TNR172631",
+        "PERMITTEE_NAME": "Terry Wayne Lynn",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -722,140 +826,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Trousdale",
-        "SITE_LOCATION": "Trousdale Way",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172719",
-        "LATITUDE": 36.361200000000004,
-        "LONGITUDE": -86.0993,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.17749999999995,
-          36.37500000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS25.119",
-        "PERMITTEE_NAME": "Hartsville-Trousdale County Water/Sewer Utility District",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1757289600000,
-        "EFFECTIVE_DATE": 1757289600000,
-        "EXPIRATION_DATE": 1914969600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Trousdale",
-        "SITE_LOCATION": "17 Water Plant Rd.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.119",
-        "LATITUDE": 36.375,
-        "LONGITUDE": -86.17750000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.18843399999997,
-          36.403699000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172751",
-        "PERMITTEE_NAME": "Johnny Farley - J&M Rental Solutions",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Trousdale",
-        "SITE_LOCATION": "297 West McMurry Boulevard",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172751",
-        "LATITUDE": 36.403698999999996,
-        "LONGITUDE": -86.188434,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.17666599999995,
-          36.460555000000056
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNG670751",
-        "PERMITTEE_NAME": "Columbia Gulf Transmission, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Hydrostatic",
-        "ISSUANCE_DATE": 1777420800000,
-        "EFFECTIVE_DATE": 1777593600000,
-        "EXPIRATION_DATE": 1935273600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Trousdale",
-        "SITE_LOCATION": "Hartsville Compressor Station",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG670751",
-        "LATITUDE": 36.460555,
-        "LONGITUDE": -86.176666,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.25591999999995,
-          36.303570000000036
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2507.72",
-        "PERMITTEE_NAME": "Michael Bobel - Tennessee Wildlife Resources Agency",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1750204800000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Trousdale",
-        "SITE_LOCATION": "Hwy 231 N, Lock 5 Refuge",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.72",
-        "LATITUDE": 36.30357,
-        "LONGITUDE": -86.25591999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.15462099999996,
-          36.41028300000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2507.56",
-        "PERMITTEE_NAME": "Anthony Natale",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1749427200000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Trousdale",
-        "SITE_LOCATION": "1035 Halltown Road ",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.56",
-        "LATITUDE": 36.410283,
-        "LONGITUDE": -86.15462099999999,
+        "SITE_LOCATION": "6450 Beasleys Bend Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172631",
+        "LATITUDE": 36.356183,
+        "LONGITUDE": -86.21385,
         "permit_status": "Active"
       }
     }

@@ -6,13 +6,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.51930999999996,
-          35.98102600000004
+          -85.47667199999995,
+          35.93261300000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172515",
-        "PERMITTEE_NAME": "Jeremy Johnson",
+        "PERMIT_NUMBER": "TNR172506",
+        "PERMITTEE_NAME": "Circle K",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -20,10 +20,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "Duck Pond Road ",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172515",
-        "LATITUDE": 35.981026,
-        "LONGITUDE": -85.51930999999999,
+        "SITE_LOCATION": "488 West Bockman Way",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172506",
+        "LATITUDE": 35.932612999999996,
+        "LONGITUDE": -85.476672,
         "permit_status": "Active"
       }
     },
@@ -32,13 +32,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.61939999999998,
-          36.02770000000004
+          -85.57888599999995,
+          35.91364100000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172563",
-        "PERMITTEE_NAME": "MUBA Ventures, LLC",
+        "PERMIT_NUMBER": "TNR172507",
+        "PERMITTEE_NAME": "MRW Environmental, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -46,10 +46,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "387 Cane Hollow Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172563",
-        "LATITUDE": 36.0277,
-        "LONGITUDE": -85.6194,
+        "SITE_LOCATION": "Old Kentucky Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172507",
+        "LATITUDE": 35.913641,
+        "LONGITUDE": -85.578886,
         "permit_status": "Active"
       }
     },
@@ -58,13 +58,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.52999999999997,
-          36.05666700000006
+          -85.46955999999994,
+          35.89197000000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172565",
-        "PERMITTEE_NAME": "Upper Cumberland Regional Airport",
+        "PERMIT_NUMBER": "TNR172602",
+        "PERMITTEE_NAME": "J.M. Passons",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -72,10 +72,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "750 Airport Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172565",
-        "LATITUDE": 36.056667,
-        "LONGITUDE": -85.53,
+        "SITE_LOCATION": "Jenna Passons Ln",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172602",
+        "LATITUDE": 35.89197,
+        "LONGITUDE": -85.46956,
         "permit_status": "Active"
       }
     },
@@ -84,13 +84,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57526999999999,
-          36.023408000000074
+          -85.46774999999997,
+          35.93839600000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172641",
-        "PERMITTEE_NAME": "Madison Steele",
+        "PERMIT_NUMBER": "TNR172590",
+        "PERMITTEE_NAME": "Bob Young",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -98,10 +98,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "Clog Valley Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172641",
-        "LATITUDE": 36.023407999999996,
-        "LONGITUDE": -85.57526999999999,
+        "SITE_LOCATION": "329 RIVERVIEW DR",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172590",
+        "LATITUDE": 35.938396,
+        "LONGITUDE": -85.46775,
         "permit_status": "Active"
       }
     },
@@ -110,50 +110,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.34517999999997,
-          35.960500000000025
+          -85.59482499999996,
+          36.04417500000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172486",
-        "PERMITTEE_NAME": "TBTNLP, LLC",
-        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_NUMBER": "TNR172497",
+        "PERMITTEE_NAME": "State of Tennessee",
+        "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "Coal Bank Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172486",
-        "LATITUDE": 35.9605,
-        "LONGITUDE": -85.34518,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.57552999999996,
-          35.804580000000044
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2607.18",
-        "PERMITTEE_NAME": "Andy Haston",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1772582400000,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "1779 Rogers Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.18",
-        "LATITUDE": 35.80458,
-        "LONGITUDE": -85.57553,
+        "SITE_LOCATION": "4000 Burgess Falls Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172497",
+        "LATITUDE": 36.044174999999996,
+        "LONGITUDE": -85.594825,
         "permit_status": "Active"
       }
     },
@@ -214,13 +188,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.47667199999995,
-          35.93261300000006
+          -85.45661099999995,
+          35.92412000000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172506",
-        "PERMITTEE_NAME": "Circle K",
+        "PERMIT_NUMBER": "TNR172446",
+        "PERMITTEE_NAME": "Swami Property Inc",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -228,88 +202,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "488 West Bockman Way",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172506",
-        "LATITUDE": 35.932612999999996,
-        "LONGITUDE": -85.476672,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.57888599999995,
-          35.91364100000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172507",
-        "PERMITTEE_NAME": "MRW Environmental, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "Old Kentucky Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172507",
-        "LATITUDE": 35.913641,
-        "LONGITUDE": -85.578886,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.54219999999998,
-          36.053600000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2507.81",
-        "PERMITTEE_NAME": "Tony Maggart II - O'Connor Utility District",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1752019200000,
-        "EFFECTIVE_DATE": 1752019200000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "South Bunker Hill Road and Mack Floyd Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.81",
-        "LATITUDE": 36.0536,
-        "LONGITUDE": -85.54220000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.59482499999996,
-          36.04417500000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172497",
-        "PERMITTEE_NAME": "State of Tennessee",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "4000 Burgess Falls Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172497",
-        "LATITUDE": 36.044174999999996,
-        "LONGITUDE": -85.594825,
+        "SITE_LOCATION": "315 East Bockman Way",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172446",
+        "LATITUDE": 35.924119999999995,
+        "LONGITUDE": -85.456611,
         "permit_status": "Active"
       }
     },
@@ -344,13 +240,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.45661099999995,
-          35.92412000000007
+          -85.46764999999994,
+          35.92665000000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172446",
-        "PERMITTEE_NAME": "Swami Property Inc",
+        "PERMIT_NUMBER": "NR2607.52",
+        "PERMITTEE_NAME": "Matt Stennett- Middle TN Natural Gas",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1788825600000,
+        "EFFECTIVE_DATE": 1788825600000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "10 S Carter Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.52",
+        "LATITUDE": 35.926649999999995,
+        "LONGITUDE": -85.46764999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.48938899999996,
+          35.96534600000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172852",
+        "PERMITTEE_NAME": "J&S Construction",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -358,10 +280,36 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "315 East Bockman Way",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172446",
-        "LATITUDE": 35.924119999999995,
-        "LONGITUDE": -85.456611,
+        "SITE_LOCATION": "801 North Spring Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172852",
+        "LATITUDE": 35.965346,
+        "LONGITUDE": -85.489389,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.50699999999995,
+          36.03880000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR25.224",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1760313600000,
+        "EFFECTIVE_DATE": 1760313600000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "SR-111, Replace Culvert, M22LTR2_C93_SMLSTR_J&B_SR-111_LM15.76",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.224",
+        "LATITUDE": 36.0388,
+        "LONGITUDE": -85.507,
         "permit_status": "Active"
       }
     },
@@ -396,24 +344,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.48478699999998,
-          35.92511500000006
+          -85.34517999999997,
+          35.960500000000025
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172300",
-        "PERMITTEE_NAME": "Lynn Hickey",
-        "PERMITTING_ACTION": "Active",
+        "PERMIT_NUMBER": "TNR172486",
+        "PERMITTEE_NAME": "TBTNLP, LLC",
+        "PERMITTING_ACTION": "Incomplete",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "Off Industrial Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172300",
-        "LATITUDE": 35.925115,
-        "LONGITUDE": -85.484787,
+        "SITE_LOCATION": "Coal Bank Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172486",
+        "LATITUDE": 35.9605,
+        "LONGITUDE": -85.34518,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.57552999999996,
+          35.804580000000044
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2607.18",
+        "PERMITTEE_NAME": "Andy Haston",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1772582400000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "1779 Rogers Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.18",
+        "LATITUDE": 35.80458,
+        "LONGITUDE": -85.57553,
         "permit_status": "Active"
       }
     },
@@ -422,24 +396,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50699999999995,
-          36.03880000000004
+          -85.44551399999995,
+          35.91813500000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR25.224",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR172849",
+        "PERMITTEE_NAME": "State of Tennessee Department of General Services",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "798 Country Club Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172849",
+        "LATITUDE": 35.918135,
+        "LONGITUDE": -85.445514,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.54219999999998,
+          36.053600000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2507.81",
+        "PERMITTEE_NAME": "Tony Maggart II - O'Connor Utility District",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1760313600000,
-        "EFFECTIVE_DATE": 1760313600000,
+        "ISSUANCE_DATE": 1752019200000,
+        "EFFECTIVE_DATE": 1752019200000,
         "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "SR-111, Replace Culvert, M22LTR2_C93_SMLSTR_J&B_SR-111_LM15.76",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.224",
-        "LATITUDE": 36.0388,
-        "LONGITUDE": -85.507,
+        "SITE_LOCATION": "South Bunker Hill Road and Mack Floyd Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.81",
+        "LATITUDE": 36.0536,
+        "LONGITUDE": -85.54220000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.48680299999995,
+          35.954225000000065
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172873",
+        "PERMITTEE_NAME": "Capital Communities",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1792627200000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "Mose Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172873",
+        "LATITUDE": 35.954225,
+        "LONGITUDE": -85.486803,
         "permit_status": "Active"
       }
     },
@@ -500,6 +526,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.48478699999998,
+          35.92511500000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172300",
+        "PERMITTEE_NAME": "Lynn Hickey",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "Off Industrial Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172300",
+        "LATITUDE": 35.925115,
+        "LONGITUDE": -85.484787,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.47357199999999,
           35.94717600000007
         ]
@@ -526,24 +578,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.48439999999994,
-          35.92700000000008
+          -85.50639499999994,
+          36.04166900000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR053557",
-        "PERMITTEE_NAME": "United Parcel Service, Inc.",
+        "PERMIT_NUMBER": "TNR051289",
+        "PERMITTEE_NAME": "Kyle Scott DBA Scott's Auto Salvage and Sales",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1756425600000,
-        "EFFECTIVE_DATE": 1756425600000,
+        "ISSUANCE_DATE": 1766102400000,
+        "EFFECTIVE_DATE": 1766102400000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "630 Industrial Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053557",
-        "LATITUDE": 35.927,
-        "LONGITUDE": -85.48440000000001,
+        "SITE_LOCATION": "5840 ROBERTS MATTHEWS HIGHWAY",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051289",
+        "LATITUDE": 36.041669,
+        "LONGITUDE": -85.506395,
         "permit_status": "Active"
       }
     },
@@ -630,50 +682,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50639499999994,
-          36.04166900000007
+          -85.48439999999994,
+          35.92700000000008
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR051289",
-        "PERMITTEE_NAME": "Kyle Scott DBA Scott's Auto Salvage and Sales",
+        "PERMIT_NUMBER": "TNR053557",
+        "PERMITTEE_NAME": "United Parcel Service, Inc.",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1766102400000,
-        "EFFECTIVE_DATE": 1766102400000,
+        "ISSUANCE_DATE": 1756425600000,
+        "EFFECTIVE_DATE": 1756425600000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "5840 ROBERTS MATTHEWS HIGHWAY",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051289",
-        "LATITUDE": 36.041669,
-        "LONGITUDE": -85.506395,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.48616099999998,
-          35.91662100000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053634",
-        "PERMITTEE_NAME": "BASF Corporation",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1754870400000,
-        "EFFECTIVE_DATE": 1754870400000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "200 Iris Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053634",
-        "LATITUDE": 35.916621,
-        "LONGITUDE": -85.486161,
+        "SITE_LOCATION": "630 Industrial Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053557",
+        "LATITUDE": 35.927,
+        "LONGITUDE": -85.48440000000001,
         "permit_status": "Active"
       }
     },
@@ -700,6 +726,32 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR056347",
         "LATITUDE": 35.946318,
         "LONGITUDE": -85.46860000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.48616099999998,
+          35.91662100000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR053634",
+        "PERMITTEE_NAME": "BASF Corporation",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1754870400000,
+        "EFFECTIVE_DATE": 1754870400000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "200 Iris Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053634",
+        "LATITUDE": 35.916621,
+        "LONGITUDE": -85.486161,
         "permit_status": "Active"
       }
     },
@@ -760,32 +812,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.48938899999996,
-          35.96534600000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR058577",
-        "PERMITTEE_NAME": "INCA PRODUCTS ACQUISITION CORP.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1765929600000,
-        "EFFECTIVE_DATE": 1765929600000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "801 North Spring Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058577",
-        "LATITUDE": 35.965346,
-        "LONGITUDE": -85.489389,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -85.57817299999994,
           35.953666000000055
         ]
@@ -812,6 +838,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.48938899999996,
+          35.96534600000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR058577",
+        "PERMITTEE_NAME": "INCA PRODUCTS ACQUISITION CORP.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1765929600000,
+        "EFFECTIVE_DATE": 1765929600000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "801 North Spring Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058577",
+        "LATITUDE": 35.965346,
+        "LONGITUDE": -85.489389,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.45900899999998,
           35.91194600000006
         ]
@@ -830,6 +882,110 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058752",
         "LATITUDE": 35.911946,
         "LONGITUDE": -85.459009,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.47203699999994,
+          35.92799900000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR059105",
+        "PERMITTEE_NAME": "Premier Ag Co-op, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761224270000,
+        "EFFECTIVE_DATE": 1761224270000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "19 DEPOT STREET",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059105",
+        "LATITUDE": 35.927999,
+        "LONGITUDE": -85.472037,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.26499999999999,
+          35.87250000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "937012",
+        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1789603200000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1875830400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "332se Jenny's Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:937012",
+        "LATITUDE": 35.8725,
+        "LONGITUDE": -85.265,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.27611099999996,
+          35.88277800000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "937015",
+        "PERMITTEE_NAME": "Mr. and Mrs. Ron Mitchell",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1781136000000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1873497600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "332ne Trib-clifty Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:937015",
+        "LATITUDE": 35.882778,
+        "LONGITUDE": -85.276111,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.38333299999994,
+          35.93444400000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "937019",
+        "PERMITTEE_NAME": "Rimrock Mesa 1 Association",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1766361600000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1857859200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "332nw Wildcat Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:937019",
+        "LATITUDE": 35.934444,
+        "LONGITUDE": -85.383333,
         "permit_status": "Active"
       }
     },
@@ -994,110 +1150,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.26499999999999,
-          35.87250000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "937012",
-        "PERMITTEE_NAME": "Tennessee Wildlife Resources Agency (TWRA)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1789603200000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1875830400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "332se Jenny's Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:937012",
-        "LATITUDE": 35.8725,
-        "LONGITUDE": -85.265,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.27611099999996,
-          35.88277800000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "937015",
-        "PERMITTEE_NAME": "Mr. and Mrs. Ron Mitchell",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1781136000000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1873497600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "332ne Trib-clifty Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:937015",
-        "LATITUDE": 35.882778,
-        "LONGITUDE": -85.276111,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.38333299999994,
-          35.93444400000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "937019",
-        "PERMITTEE_NAME": "Rimrock Mesa 1 Association",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1766361600000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1857859200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "332nw Wildcat Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:937019",
-        "LATITUDE": 35.934444,
-        "LONGITUDE": -85.383333,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.47203699999994,
-          35.92799900000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR059105",
-        "PERMITTEE_NAME": "Premier Ag Co-op, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761224270000,
-        "EFFECTIVE_DATE": 1761224270000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "19 DEPOT STREET",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059105",
-        "LATITUDE": 35.927999,
-        "LONGITUDE": -85.472037,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -85.49997899999994,
           35.90876300000008
         ]
@@ -1202,13 +1254,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.46774999999997,
-          35.93839600000007
+          -85.52999999999997,
+          36.05666700000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172590",
-        "PERMITTEE_NAME": "Bob Young",
+        "PERMIT_NUMBER": "TNR172565",
+        "PERMITTEE_NAME": "Upper Cumberland Regional Airport",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1216,10 +1268,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "329 RIVERVIEW DR",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172590",
-        "LATITUDE": 35.938396,
-        "LONGITUDE": -85.46775,
+        "SITE_LOCATION": "750 Airport Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172565",
+        "LATITUDE": 36.056667,
+        "LONGITUDE": -85.53,
         "permit_status": "Active"
       }
     },
@@ -1228,13 +1280,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.46955999999994,
-          35.89197000000007
+          -85.51930999999996,
+          35.98102600000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172602",
-        "PERMITTEE_NAME": "J.M. Passons",
+        "PERMIT_NUMBER": "TNR172515",
+        "PERMITTEE_NAME": "Jeremy Johnson",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1242,10 +1294,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "Jenna Passons Ln",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172602",
-        "LATITUDE": 35.89197,
-        "LONGITUDE": -85.46956,
+        "SITE_LOCATION": "Duck Pond Road ",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172515",
+        "LATITUDE": 35.981026,
+        "LONGITUDE": -85.51930999999999,
         "permit_status": "Active"
       }
     },
@@ -1254,13 +1306,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.51299999999998,
-          36.08000000000004
+          -85.61939999999998,
+          36.02770000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172392",
-        "PERMITTEE_NAME": "Titan Timberwalk Holdings, LLC ",
+        "PERMIT_NUMBER": "TNR172563",
+        "PERMITTEE_NAME": "MUBA Ventures, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1268,192 +1320,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "Lovelady Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172392",
-        "LATITUDE": 36.08,
-        "LONGITUDE": -85.513,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.48680299999995,
-          35.954225000000065
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172873",
-        "PERMITTEE_NAME": "Capital Communities",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1792627200000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "Mose Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172873",
-        "LATITUDE": 35.954225,
-        "LONGITUDE": -85.486803,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.44551399999995,
-          35.91813500000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172849",
-        "PERMITTEE_NAME": "State of Tennessee Department of General Services",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "798 Country Club Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172849",
-        "LATITUDE": 35.918135,
-        "LONGITUDE": -85.445514,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.44551399999995,
-          35.91813500000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172849.1",
-        "PERMITTEE_NAME": "Amanda Brantley- FTM Contracting",
-        "PERMITTING_ACTION": "Pending",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "798 Country Club Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172849.1",
-        "LATITUDE": 35.918135,
-        "LONGITUDE": -85.445514,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.46764999999994,
-          35.92665000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2607.52",
-        "PERMITTEE_NAME": "Matt Stennett- Middle TN Natural Gas",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1788825600000,
-        "EFFECTIVE_DATE": 1788825600000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "10 S Carter Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.52",
-        "LATITUDE": 35.926649999999995,
-        "LONGITUDE": -85.46764999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.51453999999995,
-          35.84627500000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2507.33",
-        "PERMITTEE_NAME": "Quebeck-Walling Utility District- Johnathan Demps",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1743033600000,
-        "EFFECTIVE_DATE": 1743033600000,
-        "EXPIRATION_DATE": 1775520000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "McMinnville Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.33",
-        "LATITUDE": 35.846275,
-        "LONGITUDE": -85.51454,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.32051999999999,
-          35.95163300000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2507.43",
-        "PERMITTEE_NAME": "Susan Roe",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1747267200000,
-        "EFFECTIVE_DATE": 1747267200000,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "170 Short Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.43",
-        "LATITUDE": 35.951633,
-        "LONGITUDE": -85.32052,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.47669999999994,
-          35.93500000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172739",
-        "PERMITTEE_NAME": "City of Sparta",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "White",
-        "SITE_LOCATION": "123 MOORE ST SPARTA SPLASH PAD",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172739",
-        "LATITUDE": 35.935,
-        "LONGITUDE": -85.47670000000001,
+        "SITE_LOCATION": "387 Cane Hollow Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172563",
+        "LATITUDE": 36.0277,
+        "LONGITUDE": -85.6194,
         "permit_status": "Active"
       }
     },
@@ -1488,24 +1358,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.45320499999997,
-          35.93740400000007
+          -85.47669999999994,
+          35.93500000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR26.196",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR172739",
+        "PERMITTEE_NAME": "City of Sparta",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1792368000000,
-        "EFFECTIVE_DATE": 1792368000000,
-        "EXPIRATION_DATE": 1905033600000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "254-262 N Main St",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.196",
-        "LATITUDE": 35.937404,
-        "LONGITUDE": -85.453205,
+        "SITE_LOCATION": "123 MOORE ST SPARTA SPLASH PAD",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172739",
+        "LATITUDE": 35.935,
+        "LONGITUDE": -85.47670000000001,
         "permit_status": "Active"
       }
     },
@@ -1514,25 +1384,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.49253399999998,
-          35.88054400000004
+          -85.32051999999999,
+          35.95163300000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172889",
-        "PERMITTEE_NAME": "Frank Deltoro- Delcorp",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
+        "PERMIT_NUMBER": "NR2507.43",
+        "PERMITTEE_NAME": "Susan Roe",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1747267200000,
+        "EFFECTIVE_DATE": 1747267200000,
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "3127 McMinnville Hwy",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172889",
-        "LATITUDE": 35.880544,
-        "LONGITUDE": -85.49253399999999,
-        "permit_status": "Pending"
+        "SITE_LOCATION": "170 Short Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.43",
+        "LATITUDE": 35.951633,
+        "LONGITUDE": -85.32052,
+        "permit_status": "Active"
       }
     },
     {
@@ -1540,13 +1410,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.48938899999996,
-          35.96534600000007
+          -85.51453999999995,
+          35.84627500000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172852",
-        "PERMITTEE_NAME": "J&S Construction",
+        "PERMIT_NUMBER": "NR2507.33",
+        "PERMITTEE_NAME": "Quebeck-Walling Utility District- Johnathan Demps",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1743033600000,
+        "EFFECTIVE_DATE": 1743033600000,
+        "EXPIRATION_DATE": 1775520000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "McMinnville Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.33",
+        "LATITUDE": 35.846275,
+        "LONGITUDE": -85.51454,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.51299999999998,
+          36.08000000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172392",
+        "PERMITTEE_NAME": "Titan Timberwalk Holdings, LLC ",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1554,10 +1450,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "801 North Spring Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172852",
-        "LATITUDE": 35.965346,
-        "LONGITUDE": -85.489389,
+        "SITE_LOCATION": "Lovelady Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172392",
+        "LATITUDE": 36.08,
+        "LONGITUDE": -85.513,
         "permit_status": "Active"
       }
     },
@@ -1592,24 +1488,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.46561299999996,
-          35.834415000000035
+          -85.44551399999995,
+          35.91813500000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172704",
-        "PERMITTEE_NAME": "Joel Passons",
-        "PERMITTING_ACTION": "Active",
+        "PERMIT_NUMBER": "TNR172849.1",
+        "PERMITTEE_NAME": "Fuel Tank Maintenance Co. LLC dba FTM Contracting",
+        "PERMITTING_ACTION": "Pending",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": 1796774400000,
+        "COUNTY": "White",
+        "SITE_LOCATION": "798 Country Club Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172849.1",
+        "LATITUDE": 35.918135,
+        "LONGITUDE": -85.445514,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.48645599999998,
+          35.90165900000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR054441",
+        "PERMITTEE_NAME": "Cooper Recycling, L.L.C.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761091200000,
+        "EFFECTIVE_DATE": 1761091200000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "3186 east gooseneck road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172704",
-        "LATITUDE": 35.834415,
-        "LONGITUDE": -85.46561299999999,
+        "SITE_LOCATION": "1500 MCMINNVILLE HWY",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR054441",
+        "LATITUDE": 35.901658999999995,
+        "LONGITUDE": -85.48645599999999,
         "permit_status": "Active"
       }
     },
@@ -1670,24 +1592,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.48645599999998,
-          35.90165900000005
+          -85.46561299999996,
+          35.834415000000035
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR054441",
-        "PERMITTEE_NAME": "Cooper Recycling, L.L.C.",
+        "PERMIT_NUMBER": "TNR172704",
+        "PERMITTEE_NAME": "Joel Passons",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761091200000,
-        "EFFECTIVE_DATE": 1761091200000,
-        "EXPIRATION_DATE": 1909008000000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "White",
-        "SITE_LOCATION": "1500 MCMINNVILLE HWY",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR054441",
-        "LATITUDE": 35.901658999999995,
-        "LONGITUDE": -85.48645599999999,
+        "SITE_LOCATION": "3186 east gooseneck road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172704",
+        "LATITUDE": 35.834415,
+        "LONGITUDE": -85.46561299999999,
         "permit_status": "Active"
       }
     },
@@ -1714,6 +1636,84 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.111",
         "LATITUDE": 36.004448,
         "LONGITUDE": -85.34900499999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.45320499999997,
+          35.93740400000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR26.196",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1792368000000,
+        "EFFECTIVE_DATE": 1792368000000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "254-262 N Main St",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR26.196",
+        "LATITUDE": 35.937404,
+        "LONGITUDE": -85.453205,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.49253399999998,
+          35.88054400000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172889",
+        "PERMITTEE_NAME": "Frank Deltoro- Delcorp",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "3127 McMinnville Hwy",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172889",
+        "LATITUDE": 35.880544,
+        "LONGITUDE": -85.49253399999999,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.57526999999999,
+          36.023408000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172641",
+        "PERMITTEE_NAME": "Madison Steele",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "White",
+        "SITE_LOCATION": "Clog Valley Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172641",
+        "LATITUDE": 36.023407999999996,
+        "LONGITUDE": -85.57526999999999,
         "permit_status": "Active"
       }
     }
