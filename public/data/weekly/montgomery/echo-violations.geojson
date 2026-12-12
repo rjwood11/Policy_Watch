@@ -205,46 +205,6 @@
       "type": "Feature",
       "properties": {
         "CWPName": "CLARKSVILLE QUARRY",
-        "SourceID": "TN0026476",
-        "RegistryID": "110007189390",
-        "FacLat": "36.542592",
-        "FacLong": "-87.369642",
-        "PermitName": "Vulcan Construction Materials, LLC",
-        "CWPStatus": "No Violation Identified",
-        "CWPSNCStatus": null,
-        "CWPVioStatus": null,
-        "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "1",
-        "CWPViolStatus": "No",
-        "CWPQtrsWithSNC": "0",
-        "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "_V___________",
-        "ViolFlag": "1",
-        "CurrVioFlag": "0",
-        "CurrSvFlag": "0",
-        "EffExceeds": "1",
-        "VioLastYear": "0",
-        "echo_source_id": "TN0026476",
-        "echo_display_name": "CLARKSVILLE QUARRY",
-        "echo_violation_count": 1.0,
-        "echo_current_violation": false,
-        "echo_significant_violation": false,
-        "echo_latest_violation": "Violation 11 quarters ago",
-        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110007189390",
-        "echo_status_label": "Recent violation"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.369642,
-          36.542592
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "CWPName": "CLARKSVILLE QUARRY",
         "SourceID": "TN0066583",
         "RegistryID": "110009786570",
         "FacLat": "36.53709",
@@ -278,6 +238,46 @@
         "coordinates": [
           -87.40029,
           36.53709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "CWPName": "CLARKSVILLE QUARRY",
+        "SourceID": "TN0026476",
+        "RegistryID": "110007189390",
+        "FacLat": "36.542592",
+        "FacLong": "-87.369642",
+        "PermitName": "Vulcan Construction Materials, LLC",
+        "CWPStatus": "No Violation Identified",
+        "CWPSNCStatus": null,
+        "CWPVioStatus": null,
+        "CWPSNCStatusDate": "06/30/2026",
+        "CWPQtrsWithNC": "1",
+        "CWPViolStatus": "No",
+        "CWPQtrsWithSNC": "0",
+        "CWPSNCEventDesc": null,
+        "CWP13qtrsComplHistory": "_V___________",
+        "ViolFlag": "1",
+        "CurrVioFlag": "0",
+        "CurrSvFlag": "0",
+        "EffExceeds": "1",
+        "VioLastYear": "0",
+        "echo_source_id": "TN0026476",
+        "echo_display_name": "CLARKSVILLE QUARRY",
+        "echo_violation_count": 1.0,
+        "echo_current_violation": false,
+        "echo_significant_violation": false,
+        "echo_latest_violation": "Violation 11 quarters ago",
+        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110007189390",
+        "echo_status_label": "Recent violation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.369642,
+          36.542592
         ]
       }
     },
@@ -478,46 +478,6 @@
         "coordinates": [
           -87.259798,
           36.578274
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "CWPName": "IMI TN INC. CLARKSVILLE QUARRY",
-        "SourceID": "TNG110074",
-        "RegistryID": "110064252874",
-        "FacLat": "36.54248",
-        "FacLong": "-87.36974",
-        "PermitName": "imi Tennessee, Inc.",
-        "CWPStatus": "No Violation Identified",
-        "CWPSNCStatus": null,
-        "CWPVioStatus": null,
-        "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "2",
-        "CWPViolStatus": "No",
-        "CWPQtrsWithSNC": "0",
-        "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "___V____V____",
-        "ViolFlag": "1",
-        "CurrVioFlag": "0",
-        "CurrSvFlag": "0",
-        "EffExceeds": "2",
-        "VioLastYear": "1",
-        "echo_source_id": "TNG110074",
-        "echo_display_name": "IMI TN INC. CLARKSVILLE QUARRY",
-        "echo_violation_count": 2.0,
-        "echo_current_violation": false,
-        "echo_significant_violation": false,
-        "echo_latest_violation": "Violation 4 quarters ago",
-        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110064252874",
-        "echo_status_label": "Recent violation"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.36974,
-          36.54248
         ]
       }
     },

@@ -5,46 +5,6 @@
       "type": "Feature",
       "properties": {
         "CWPName": "COCKE COUNTY QUARRY",
-        "SourceID": "TN0066613",
-        "RegistryID": "110009786589",
-        "FacLat": "35.950301",
-        "FacLong": "-83.179962",
-        "PermitName": "Cocke County Highway Dept.",
-        "CWPStatus": "No Violation Identified",
-        "CWPSNCStatus": null,
-        "CWPVioStatus": null,
-        "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "4",
-        "CWPViolStatus": "No",
-        "CWPQtrsWithSNC": "0",
-        "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "VVVV_________",
-        "ViolFlag": "1",
-        "CurrVioFlag": "0",
-        "CurrSvFlag": "0",
-        "EffExceeds": "0",
-        "VioLastYear": "0",
-        "echo_source_id": "TN0066613",
-        "echo_display_name": "COCKE COUNTY QUARRY",
-        "echo_violation_count": 4.0,
-        "echo_current_violation": false,
-        "echo_significant_violation": false,
-        "echo_latest_violation": "Violation 9 quarters ago",
-        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110009786589",
-        "echo_status_label": "Recent violation"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.179962,
-          35.950301
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "CWPName": "COCKE COUNTY QUARRY",
         "SourceID": "TN0070726",
         "RegistryID": "110071944487",
         "FacLat": "35.93572",
@@ -78,6 +38,46 @@
         "coordinates": [
           -83.18917,
           35.93572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "CWPName": "COCKE COUNTY QUARRY",
+        "SourceID": "TN0066613",
+        "RegistryID": "110009786589",
+        "FacLat": "35.950301",
+        "FacLong": "-83.179962",
+        "PermitName": "Cocke County Highway Dept.",
+        "CWPStatus": "No Violation Identified",
+        "CWPSNCStatus": null,
+        "CWPVioStatus": null,
+        "CWPSNCStatusDate": "06/30/2026",
+        "CWPQtrsWithNC": "4",
+        "CWPViolStatus": "No",
+        "CWPQtrsWithSNC": "0",
+        "CWPSNCEventDesc": null,
+        "CWP13qtrsComplHistory": "VVVV_________",
+        "ViolFlag": "1",
+        "CurrVioFlag": "0",
+        "CurrSvFlag": "0",
+        "EffExceeds": "0",
+        "VioLastYear": "0",
+        "echo_source_id": "TN0066613",
+        "echo_display_name": "COCKE COUNTY QUARRY",
+        "echo_violation_count": 4.0,
+        "echo_current_violation": false,
+        "echo_significant_violation": false,
+        "echo_latest_violation": "Violation 9 quarters ago",
+        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110009786589",
+        "echo_status_label": "Recent violation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.179962,
+          35.950301
         ]
       }
     },
@@ -285,46 +285,6 @@
       "type": "Feature",
       "properties": {
         "CWPName": "SONOCO PRODUCTS COMPANY",
-        "SourceID": "TN0003735",
-        "RegistryID": "110001129047",
-        "FacLat": "36.01745",
-        "FacLong": "-83.20576",
-        "PermitName": "Sonoco Products Company",
-        "CWPStatus": "Violation Identified",
-        "CWPSNCStatus": null,
-        "CWPVioStatus": "Other Violation",
-        "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "2",
-        "CWPViolStatus": "Yes",
-        "CWPQtrsWithSNC": "1",
-        "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "___S_______V_",
-        "ViolFlag": "1",
-        "CurrVioFlag": "1",
-        "CurrSvFlag": "0",
-        "EffExceeds": "10",
-        "VioLastYear": "1",
-        "echo_source_id": "TN0003735",
-        "echo_display_name": "SONOCO PRODUCTS COMPANY",
-        "echo_violation_count": 2.0,
-        "echo_current_violation": true,
-        "echo_significant_violation": false,
-        "echo_latest_violation": "Violation Identified",
-        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110001129047",
-        "echo_status_label": "Current violation"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.20576,
-          36.01745
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "CWPName": "SONOCO PRODUCTS COMPANY",
         "SourceID": "TNR055894",
         "RegistryID": "110001129047",
         "FacLat": "36.01745",
@@ -350,6 +310,46 @@
         "echo_current_violation": true,
         "echo_significant_violation": true,
         "echo_latest_violation": "SNC DMR Non-Receipt Violation (06/30/2026)",
+        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110001129047",
+        "echo_status_label": "Current violation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.20576,
+          36.01745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "CWPName": "SONOCO PRODUCTS COMPANY",
+        "SourceID": "TN0003735",
+        "RegistryID": "110001129047",
+        "FacLat": "36.01745",
+        "FacLong": "-83.20576",
+        "PermitName": "Sonoco Products Company",
+        "CWPStatus": "Violation Identified",
+        "CWPSNCStatus": null,
+        "CWPVioStatus": "Other Violation",
+        "CWPSNCStatusDate": "06/30/2026",
+        "CWPQtrsWithNC": "2",
+        "CWPViolStatus": "Yes",
+        "CWPQtrsWithSNC": "1",
+        "CWPSNCEventDesc": null,
+        "CWP13qtrsComplHistory": "___S_______V_",
+        "ViolFlag": "1",
+        "CurrVioFlag": "1",
+        "CurrSvFlag": "0",
+        "EffExceeds": "10",
+        "VioLastYear": "1",
+        "echo_source_id": "TN0003735",
+        "echo_display_name": "SONOCO PRODUCTS COMPANY",
+        "echo_violation_count": 2.0,
+        "echo_current_violation": true,
+        "echo_significant_violation": false,
+        "echo_latest_violation": "Violation Identified",
         "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110001129047",
         "echo_status_label": "Current violation"
       },

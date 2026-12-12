@@ -564,6 +564,46 @@
     {
       "type": "Feature",
       "properties": {
+        "CWPName": "HALE QUARRIES - HUGHES CREEK QUARRY",
+        "SourceID": "TNRM26019",
+        "RegistryID": "110072314135",
+        "FacLat": "35.959386",
+        "FacLong": "-85.135663",
+        "PermitName": "Hale Quarries LLC",
+        "CWPStatus": "Violation Identified",
+        "CWPSNCStatus": null,
+        "CWPVioStatus": null,
+        "CWPSNCStatusDate": "06/30/2026",
+        "CWPQtrsWithNC": "1",
+        "CWPViolStatus": "Yes",
+        "CWPQtrsWithSNC": "0",
+        "CWPSNCEventDesc": null,
+        "CWP13qtrsComplHistory": "____________V",
+        "ViolFlag": "1",
+        "CurrVioFlag": "1",
+        "CurrSvFlag": "0",
+        "EffExceeds": "0",
+        "VioLastYear": "1",
+        "echo_source_id": "TNRM26019",
+        "echo_display_name": "HALE QUARRIES - HUGHES CREEK QUARRY",
+        "echo_violation_count": 1.0,
+        "echo_current_violation": true,
+        "echo_significant_violation": false,
+        "echo_latest_violation": "Violation Identified",
+        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110072314135",
+        "echo_status_label": "Current violation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.135663,
+          35.959386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "CWPName": "HAMILTON CONSULTING & CONSTRUCTION D/B/A J. PAUL SMITH CONSTRUCTION CRESTON ROAD",
         "SourceID": "TNR059829",
         "RegistryID": "110071508587",

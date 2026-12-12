@@ -484,46 +484,6 @@
     {
       "type": "Feature",
       "properties": {
-        "CWPName": "CHICKAMAUGA LOCK REPLACEMENT PROJECT",
-        "SourceID": "TNG110454",
-        "RegistryID": "110070251301",
-        "FacLat": "35.108345",
-        "FacLong": "-85.230283",
-        "PermitName": "Shimmick Construction Company, Inc.",
-        "CWPStatus": "No Violation Identified",
-        "CWPSNCStatus": null,
-        "CWPVioStatus": null,
-        "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "2",
-        "CWPViolStatus": "No",
-        "CWPQtrsWithSNC": "0",
-        "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "__V_____V____",
-        "ViolFlag": "1",
-        "CurrVioFlag": "0",
-        "CurrSvFlag": "0",
-        "EffExceeds": "2",
-        "VioLastYear": "1",
-        "echo_source_id": "TNG110454",
-        "echo_display_name": "CHICKAMAUGA LOCK REPLACEMENT PROJECT",
-        "echo_violation_count": 2.0,
-        "echo_current_violation": false,
-        "echo_significant_violation": false,
-        "echo_latest_violation": "Violation 4 quarters ago",
-        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110070251301",
-        "echo_status_label": "Recent violation"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.230283,
-          35.108345
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "CWPName": "CITY OF CHATTANOOGA BIRCHWOOD LANDFILL",
         "SourceID": "TNR050250",
         "RegistryID": "110043806049",
