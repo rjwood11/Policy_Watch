@@ -1,3 +1,4 @@
+import { formatStreamPercentage } from "@/lib/streamStatus";
 import { GlossaryText } from "@/components/GlossaryText";
 
 export type LayerKey = "watershed" | "utilities" | "protected" | "landfills" | "superfund" | "wastewater" | "landuse" | "districts" | "impaired" | "permits" | "echo";
@@ -12,10 +13,12 @@ export type LegendGroup = {
     symbol: "line" | "dashed" | "area" | "point";
     count?: number;
     percentage?: number;
+    statePercentage?: number;
   }>;
   status?: string;
   note?: string;
 };
+
 
 export function CountyMapLegend({ groups }: { groups: LegendGroup[] }) {
   return (
@@ -52,8 +55,15 @@ export function CountyMapLegend({ groups }: { groups: LegendGroup[] }) {
                         <span><GlossaryText text={entry.label} /></span>
                       </span>
                       {entry.percentage !== undefined && !group.status ? (
-                        <span className="ml-auto shrink-0 tabular-nums text-white/75" aria-label={`${entry.percentage.toFixed(1)}% of county stream miles`}>
-                          {entry.percentage.toFixed(1)}% of stream miles
+                        <span className="grid w-full grid-cols-2 gap-3 tabular-nums text-white/75">
+                          <span>
+                            <span className="block text-xs text-white/60">County</span>
+                            {formatStreamPercentage(entry.percentage)} of stream miles
+                          </span>
+                          <span>
+                            <span className="block text-xs text-white/60">State average</span>
+                            {entry.statePercentage !== undefined ? `${formatStreamPercentage(entry.statePercentage)} of stream miles` : "Unavailable"}
+                          </span>
                         </span>
                       ) : entry.count !== undefined && !group.status ? (
                         <span className="shrink-0 tabular-nums text-white/75" aria-label={`${entry.count.toLocaleString()} loaded records`}>

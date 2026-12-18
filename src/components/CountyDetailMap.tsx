@@ -1,5 +1,7 @@
 "use client";
 
+import { streamStatusPercentages } from "@/lib/streamStatus";
+
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { MobileDisclosure } from "@/components/MobileDisclosure";
@@ -1940,11 +1942,13 @@ function LayerToggle({
 function CountyDetailMapView({
   echoUpdatedAt,
   map,
-  streamMiles
+  streamMiles,
+  stateStreamMiles
 }: {
   echoUpdatedAt?: string;
   map: CountyMapRecord;
   streamMiles: CountyRecord["streamMiles"];
+  stateStreamMiles: CountyRecord["streamMiles"];
 }) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
@@ -1986,13 +1990,8 @@ function CountyDetailMapView({
   const countyBounds = useMemo(() => collectionBounds([map.county as FeatureCollection]), [map]);
   // County summaries measure streams clipped to the county boundary. Live EPA
   // features intersect a bounding box and may extend beyond the county.
-  const percentage = (miles: number) => streamMiles.total > 0 ? (miles / streamMiles.total) * 100 : undefined;
-  const epaStats = {
-    polluted: percentage(streamMiles.impaired),
-    good: percentage(streamMiles.fullAttainment),
-    threatened: percentage(streamMiles.otherAssessed),
-    unassessed: percentage(streamMiles.notAssessed)
-  };
+  const epaStats = streamStatusPercentages(streamMiles);
+  const stateStats = streamStatusPercentages(stateStreamMiles);
 
   const permitStats = useMemo(() => {
     const active = permits.features.filter((feature) => feature.properties?.permit_status === "Active").length;
@@ -2085,12 +2084,12 @@ function CountyDetailMapView({
       key: "impaired", label: "EPA impaired status",
       status: streamMiles.total > 0 ? undefined : "No county stream mileage data available.",
       entries: [
-        { label: "Polluted", color: "#c6283e", symbol: "line", percentage: epaStats.polluted },
-        { label: "Good", color: "#2e7d4f", symbol: "line", percentage: epaStats.good },
-        { label: "Threatened", color: "#b87500", symbol: "line", percentage: epaStats.threatened },
-        { label: "Unassessed", color: "#7554a1", symbol: "line", percentage: epaStats.unassessed }
+        { label: "Polluted", color: "#c6283e", symbol: "line", percentage: epaStats.polluted, statePercentage: stateStats.polluted },
+        { label: "Good", color: "#2e7d4f", symbol: "line", percentage: epaStats.good, statePercentage: stateStats.good },
+        { label: "Threatened", color: "#b87500", symbol: "line", percentage: epaStats.threatened, statePercentage: stateStats.threatened },
+        { label: "Unassessed", color: "#7554a1", symbol: "line", percentage: epaStats.unassessed, statePercentage: stateStats.unassessed }
       ],
-      note: `Percent of ${streamMiles.total.toLocaleString(undefined, { maximumFractionDigits: 1 })} mapped stream miles within ${map.name} County, from the local 2026 assessment summary. Polluted = impaired; Good = fully supporting; Threatened = assessed as threatened; Unassessed = not assessed. These county totals do not change with zoom and may differ from live EPA map records. Rounded percentages may not total 100%.`
+      note: `Percent of ${streamMiles.total.toLocaleString(undefined, { maximumFractionDigits: 1 })} mapped stream miles within ${map.name} County, from the local 2026 assessment summary. Polluted = impaired; Good = fully supporting; Threatened = assessed as threatened; Unassessed = not assessed. State averages are weighted by stream miles across all 95 county summaries; shared boundary waters may contribute to more than one county. These county totals do not change with zoom and may differ from live EPA map records. Rounded percentages may not total 100%.`
     },
     {
       key: "districts", label: "Legislative districts",
@@ -2958,12 +2957,14 @@ export function CountyDetailMap({
   echoUpdatedAt,
   slug,
   name,
-  streamMiles
+  streamMiles,
+  stateStreamMiles
 }: {
   echoUpdatedAt?: string;
   slug: string;
   name: string;
   streamMiles: CountyRecord["streamMiles"];
+  stateStreamMiles: CountyRecord["streamMiles"];
 }) {
   const [map, setMap] = useState<CountyMapRecord | null>(null);
   const [loadFailed, setLoadFailed] = useState(false);
@@ -2999,7 +3000,7 @@ export function CountyDetailMap({
   }, [slug]);
 
   if (map) {
-    return <CountyDetailMapView echoUpdatedAt={echoUpdatedAt} map={map} streamMiles={streamMiles} />;
+    return <CountyDetailMapView echoUpdatedAt={echoUpdatedAt} map={map} streamMiles={streamMiles} stateStreamMiles={stateStreamMiles} />;
   }
 
   return (

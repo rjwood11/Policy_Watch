@@ -1,13 +1,14 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { PrintedStreamStatus } from "@/components/PrintedStreamStatus";
 import { PrintCountyReport } from "@/components/PrintCountyReport";
 import { CensusAttribution } from "@/components/CensusAttribution";
 import { CountyDetailMap } from "@/components/CountyDetailMap";
 import { GlossaryText } from "@/components/GlossaryText";
 import { MobileDisclosure } from "@/components/MobileDisclosure";
 import type { CountyRecord, StateRank } from "@/lib/data";
-import { getCounty, getCountyIndex, getDataSources } from "@/lib/data";
+import { getCounty, getCountyIndex, getDataSources, getStateStreamMiles } from "@/lib/data";
 import { getCountyIntroduction } from "@/lib/countyIntroductions";
 import {
   TENNESSEE_CONGRESSIONAL_ELECTION_WINNERS,
@@ -388,6 +389,7 @@ export default async function CountyPage({
 
   const county = getCounty(slug);
   const introduction = getCountyIntroduction(slug);
+  const stateStreamMiles = getStateStreamMiles();
   const sources = getDataSources();
   const echoSource = sources.find((source) => source.dataset === "EPA ECHO CWA permit compliance");
   const populationIndicator = findIndicator(county, "acs-pop");
@@ -426,6 +428,7 @@ export default async function CountyPage({
               County background: <a href={introduction.sourceUrl} target="_blank" rel="noreferrer">Wikipedia</a>
             </p>
           </MobileDisclosure>
+          <PrintedStreamStatus countyMiles={county.streamMiles} stateMiles={stateStreamMiles} />
         </div>
         <CountyContextTile county={county} />
       </section>
@@ -433,7 +436,7 @@ export default async function CountyPage({
       <SectionJumpNav />
       <p className="county-print-only county-report-address">County webpage: https://rjwood11.github.io/Policy_Watch/counties/{county.slug}/</p>
 
-      <div className="county-screen-map"><CountyDetailMap echoUpdatedAt={echoSource?.lastUpdated} name={county.name} slug={county.slug} streamMiles={county.streamMiles} /></div>
+      <div className="county-screen-map"><CountyDetailMap echoUpdatedAt={echoSource?.lastUpdated} name={county.name} slug={county.slug} streamMiles={county.streamMiles} stateStreamMiles={stateStreamMiles} /></div>
       <p className="county-print-only">Interactive map layers and detailed records are available on the county webpage. This report summarizes county data; it does not reproduce the interactive map.</p>
 
       <section id="rivers" className="grid scroll-mt-6 gap-6 lg:grid-cols-[1fr_0.85fr]">

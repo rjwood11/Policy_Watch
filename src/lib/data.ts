@@ -182,6 +182,18 @@ export function getCounty(slug: string) {
   return readJson<CountyRecord>(["counties", `${slug}.json`]);
 }
 
+/** Mileage-weighted statewide comparison using the same summaries as counties. */
+export function getStateStreamMiles(): CountyRecord["streamMiles"] {
+  const totals = { impaired: 0, fullAttainment: 0, notAssessed: 0, otherAssessed: 0, total: 0 };
+  for (const county of getCountyIndex()) {
+    const miles = getCounty(county.slug).streamMiles;
+    for (const key of Object.keys(totals) as Array<keyof typeof totals>) {
+      totals[key] += miles[key];
+    }
+  }
+  return totals;
+}
+
 export function getDataSources() {
   return readJson<DataSourceRecord[]>(["metadata", "data-sources.json"]);
 }

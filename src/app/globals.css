@@ -159,4 +159,12 @@ a {
   .county-report > * + * { margin-top: 7pt !important; }
   .county-report > section:first-of-type li { padding: 0; }
   .county-report > section:last-of-type > ul { font-size: 9pt; }
+  .county-report .printed-stream-status { margin-top: 9pt; break-inside: avoid; }
+  .printed-stream-status table { width: 100%; border-collapse: collapse; font-size: 10pt; }
+  .printed-stream-status caption { text-align: left; font-weight: 600; margin-bottom: 4pt; }
+  .printed-stream-status th, .printed-stream-status td { padding: 3pt 2pt; border-bottom: 0.5pt solid #bbb; }
+  .printed-stream-status th { text-align: left; }
+  .printed-stream-status td { text-align: right; font-variant-numeric: tabular-nums; }
+  .printed-stream-status thead th:not(:first-child) { text-align: right; }
+  .county-report .printed-stream-status p { margin-top: 4pt; font-size: 9pt; }
 }
