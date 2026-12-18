@@ -65,6 +65,7 @@ export default function HomePage() {
         <p className="mt-2 text-xs text-ink/60">
           Updated on <time dateTime={latestRefresh}>{latestRefresh}</time>
         </p>
+        <Link href="/statewide" className="mt-4 inline-flex min-h-11 items-center rounded-md border border-river/30 px-4 py-2 text-sm font-semibold text-river">Explore the statewide map and layers</Link>
       </section>
 
       <section>

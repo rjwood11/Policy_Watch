@@ -32,6 +32,7 @@ from scripts.normalize.spatial_processing import simplify_for_web, spatial_label
 from scripts.refresh.superfund import apply_cached_superfund
 from scripts.refresh.decentralized_wastewater import apply_cached as apply_cached_wastewater
 from scripts.refresh.landuse import apply_cached_landuse_metadata
+from scripts.refresh.ms4 import apply_cached_ms4
 from scripts.summaries.county_contracts import write_county_map_payloads, write_metadata, write_processed_summary
 from scripts.validate.validate_prototype_outputs import validate_outputs
 
@@ -148,6 +149,7 @@ def main(inputs: dict | None = None) -> None:
     apply_cached_superfund()
     apply_cached_wastewater()
     apply_cached_landuse_metadata()
+    apply_cached_ms4()
 
     errors = validate_outputs()
     if errors:

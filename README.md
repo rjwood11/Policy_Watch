@@ -6,6 +6,7 @@ Water Policy Watch helps people explore water quality and environmental conditio
 
 ## What you can do
 
+- Open the Statewide overview for all county map layers across Tennessee, with population, stream status, and screening context.
 - Choose a county from the Tennessee map or county directory.
 - Explore rivers, water-quality assessments, watersheds, water permits, and compliance records.
 - Turn map layers on and off to view drinking-water service areas, decentralized wastewater systems, protected lands, landfills, Superfund sites, land cover, and legislative districts.
@@ -16,6 +17,8 @@ Water Policy Watch helps people explore water quality and environmental conditio
 ## How it works
 
 The application combines saved county data with interactive maps. Most summaries and map layers are prepared in advance. Some map information comes from public services when you open a county page; saved copies provide a fallback for certain layers.
+
+The statewide page loads layers as they are selected. Its static JSON exports are assembled during `npm run build`, using the existing prepared data; shared facility and permit IDs are deduplicated, and overlapping views of the same polygon are merged. MS4 areas use a saved TDEC snapshot, with small county files and a statewide file. Refresh it with `npm run data:refresh-ms4` or the existing online refresh command; failed downloads preserve the previous data. Statewide land cover combines the existing county rasters in the browser. Run `npm run check:statewide` after a build to verify export coverage and record IDs. Statewide stream percentages use mileage-weighted county summaries, including their shared-boundary caveat.
 
 The website is hosted on GitHub Pages. Data updates are managed separately, so different datasets can reflect different reporting periods and update dates.
 

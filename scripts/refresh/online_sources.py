@@ -60,6 +60,7 @@ def record(names, status: str, *, successful: bool = False) -> None:
                     "Superfund sites": "superfund", "Land use / land cover": "land-cover",
                     "Decentralized wastewater systems": "decentralized-wastewater",
                     "Decentralized wastewater permit details": "decentralized-wastewater-permits",
+                    "MS4 stormwater permit areas": "ms4-areas",
                 }.get(source["dataset"], source["dataset"]))] = TODAY
     write_json(config.METADATA_DIR / "data-sources.json", sources)
     write_json(config.METADATA_DIR / "last-updated.json", dates)
@@ -287,7 +288,7 @@ def configure_registry() -> None:
         if name == "TDEC DWR public water resources permits":
             source["refreshFrequency"] = "Weekly local refresh; published to GitHub"
             source.setdefault("refreshStatus", "Awaiting first local refresh")
-        elif name in GIS_DATASETS or name in {"EPA ECHO CWA permit compliance", "Superfund sites", "Decentralized wastewater systems", "Decentralized wastewater permit details"}:
+        elif name in GIS_DATASETS or name in {"EPA ECHO CWA permit compliance", "Superfund sites", "Decentralized wastewater systems", "Decentralized wastewater permit details", "MS4 stormwater permit areas"}:
             source["refreshFrequency"] = "Weekly check; latest available agency release"
             source.setdefault("refreshStatus", "Awaiting first scheduled refresh")
         elif name == "Land use / land cover":
@@ -369,6 +370,8 @@ def main():
     run("Superfund", {"Superfund sites"}, lambda: transaction(superfund))
     from scripts.refresh.decentralized_wastewater import refresh as refresh_wastewater
     run("decentralized wastewater", {"Decentralized wastewater systems"}, lambda: transaction(refresh_wastewater))
+    from scripts.refresh.ms4 import refresh as refresh_ms4
+    run("MS4 areas", {"MS4 stormwater permit areas"}, refresh_ms4)
     if args.include_landcover or date.today().day <= 7:
         run("land cover", {"Land use / land cover"}, lambda: transaction(refresh_landcover))
     for source in registry():

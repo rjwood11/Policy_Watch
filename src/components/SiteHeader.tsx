@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRef, useState, type ReactNode } from "react";
 
 const links = [
-  ["/", "Home"], ["/counties", "Counties"], ["/rankings", "Rankings"],
+  ["/", "Home"], ["/statewide", "Statewide"], ["/counties", "Counties"], ["/rankings", "Rankings"],
   ["/sources", "Data sources"], ["/glossary", "Glossary"]
 ];
 
@@ -31,7 +31,7 @@ export function SiteHeader({ credit }: { credit: ReactNode }) {
           <span>
             <span className="block text-lg font-semibold leading-6">PolicyWatch</span>
             <span className="block text-[11px] leading-4 text-ink/65 lg:hidden">Harpeth Conservancy</span>
-            <span className="hidden text-xs uppercase tracking-normal text-ink/55 lg:block">Tennessee county intelligence</span>
+            <span className="hidden text-xs uppercase tracking-normal text-ink/55 lg:block">Tennessee water and policy context</span>
           </span>
         </Link>
         <button

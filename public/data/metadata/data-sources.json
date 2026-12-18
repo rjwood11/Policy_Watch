@@ -246,5 +246,16 @@
     "refreshFrequency": "Weekly check; latest available agency release",
     "refreshStatus": "Refresh failed; previous data retained",
     "notes": "Joined by exact normalized SOP/TN permit number, across all permit actions. Permittee is the agency's listed entity, not independently verified legal ownership. Unmatched systems retain their survey names with no inferred owner. When TDEC rejects access, earlier permit details and their retrieval dates are retained independently of survey updates."
+  },
+  {
+    "dataset": "MS4 stormwater permit areas",
+    "purpose": "Map municipal stormwater permit areas on county and statewide maps.",
+    "sourceName": "TDEC MS4 Areas",
+    "sourceUrl": "https://tdec-division-of-water-tdec.hub.arcgis.com/datasets/ms4-areas/about",
+    "refreshFrequency": "Existing online data refresh; manual: npm run data:refresh-ms4",
+    "lastUpdated": "2026-12-18",
+    "lastChecked": "2026-12-18",
+    "refreshStatus": "Current",
+    "notes": "Saved TDEC polygons are served locally. Source topology is repaired and map display geometry is simplified at 20 metres; area IDs and permit attributes are retained. County files contain areas intersecting the county boundary; statewide maps use the complete snapshot. Boundaries are approximate and may not be verified by permittees. TDEC excludes universities and TDOT areas. The local refresh date is separate from agency record/edit dates. Failed downloads retain the previous complete cache."
   }
 ]

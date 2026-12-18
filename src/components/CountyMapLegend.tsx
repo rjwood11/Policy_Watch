@@ -18,6 +18,7 @@ export type LegendGroup = {
   status?: string;
   note?: string;
   source?: { url: string; label: string };
+  percentageScope?: "county" | "state";
 };
 
 
@@ -56,6 +57,7 @@ export function CountyMapLegend({ groups }: { groups: LegendGroup[] }) {
                         <span><GlossaryText text={entry.label} /></span>
                       </span>
                       {entry.percentage !== undefined && !group.status ? (
+                        group.percentageScope === "state" ? <span className="ml-auto tabular-nums text-white/75">{formatStreamPercentage(entry.percentage)} of stream miles</span> :
                         <span className="grid w-full grid-cols-2 gap-3 tabular-nums text-white/75">
                           <span>
                             <span className="block text-xs text-white/60">County</span>

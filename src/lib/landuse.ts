@@ -19,10 +19,71 @@ export type CountyLandUse = {
 
 type LandUseManifest = {
   year: number;
+  resolutionMeters: number;
   groundResolutionMeters: number;
   classes: LandUseClass[];
   counties: Record<string, CountyLandUse>;
 };
+
+/** Place the small county rasters by their geographic bounds on a common sampling grid. */
+export async function loadStateLandUse(signal: AbortSignal): Promise<LoadedLandUse> {
+  const response = await fetch(assetPath("/data/landuse/manifest.json"), { signal });
+  if (!response.ok) throw new Error("Land-cover data unavailable");
+  const manifest = await response.json() as LandUseManifest;
+  const entries = Object.values(manifest.counties);
+  if (!entries.length) throw new Error("No statewide land-cover data");
+  const bounds: CountyLandUse["bounds"] = [
+    Math.min(...entries.map((entry) => entry.bounds[0])), Math.min(...entries.map((entry) => entry.bounds[1])),
+    Math.max(...entries.map((entry) => entry.bounds[2])), Math.max(...entries.map((entry) => entry.bounds[3]))
+  ];
+  const resolution = manifest.resolutionMeters;
+  if (!(resolution > 0)) throw new Error("Invalid land-cover resolution");
+  const width = Math.round((bounds[2] - bounds[0]) / resolution);
+  const height = Math.round((bounds[3] - bounds[1]) / resolution);
+  const canvas = document.createElement("canvas");
+  canvas.width = width;
+  canvas.height = height;
+  const context = canvas.getContext("2d", { willReadFrequently: true });
+  if (!context) throw new Error("Could not assemble statewide land cover");
+  context.imageSmoothingEnabled = false;
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(6, entries.length) }, async () => {
+    while (next < entries.length) {
+      signal.throwIfAborted();
+      const entry = entries[next++];
+      const image = new Image();
+      image.src = assetPath(entry.imageUrl);
+      await image.decode();
+      signal.throwIfAborted();
+      if (image.naturalWidth !== entry.width || image.naturalHeight !== entry.height) throw new Error("Land-cover dimensions do not match metadata");
+      context.drawImage(
+        image,
+        (entry.bounds[0] - bounds[0]) / resolution,
+        (bounds[3] - entry.bounds[3]) / resolution,
+        (entry.bounds[2] - entry.bounds[0]) / resolution,
+        (entry.bounds[3] - entry.bounds[1]) / resolution
+      );
+    }
+  }));
+  const lon = (x: number) => x / 6378137 * 180 / Math.PI;
+  const lat = (y: number) => (2 * Math.atan(Math.exp(y / 6378137)) - Math.PI / 2) * 180 / Math.PI;
+  const pixels = context.getImageData(0, 0, width, height).data;
+  const classesByColor = new Map(manifest.classes.map((item) => [Number.parseInt(item.color.slice(1), 16), item]));
+  const classCounts: Record<string, number> = {};
+  for (let offset = 0; offset < pixels.length; offset += 4) {
+    if (!pixels[offset + 3]) continue;
+    const category = classesByColor.get((pixels[offset] << 16) | (pixels[offset + 1] << 8) | pixels[offset + 2]);
+    if (category) classCounts[category.id] = (classCounts[category.id] ?? 0) + 1;
+  }
+  return {
+    county: {
+      width, height, bounds, classCounts, imageUrl: canvas.toDataURL("image/png"),
+      coordinates: [[lon(bounds[0]), lat(bounds[3])], [lon(bounds[2]), lat(bounds[3])], [lon(bounds[2]), lat(bounds[1])], [lon(bounds[0]), lat(bounds[1])]]
+    },
+    year: manifest.year, resolution: manifest.groundResolutionMeters,
+    pixels, classesByColor
+  };
+}
 
 export type LoadedLandUse = {
   county: CountyLandUse;

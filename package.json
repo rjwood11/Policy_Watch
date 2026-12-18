@@ -17,17 +17,20 @@
     "data:refresh-echo": "python -m scripts.refresh.weekly_layers --source echo --metadata-if-changed",
     "data:refresh-superfund": "python -m scripts.refresh.superfund",
     "data:refresh-wastewater": "python -m scripts.refresh.decentralized_wastewater",
+    "data:refresh-ms4": "python -m scripts.refresh.ms4",
     "data:build-landuse": "python -m scripts.refresh.landuse",
     "data:build": "python -m scripts.summaries.build_prototype_data",
     "data:archive": "python -m scripts.common.source_archive snapshot",
     "data:archive-verify": "python -m scripts.common.source_archive verify",
     "data:archive-list": "python -m scripts.common.source_archive list",
-    "check": "npm run lint && npm run build"
+    "check": "npm run lint && npm run build",
+    "check:statewide": "node scripts/validate/statewide-export.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
     "maplibre-gl": "^5.5.0",
     "next": "15.5.19",
+    "polygon-clipping": "^0.15.7",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },

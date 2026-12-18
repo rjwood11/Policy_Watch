@@ -1,6 +1,7 @@
 "use client";
 
 import { loadMs4Areas, MS4_SOURCE_URL } from "@/lib/ms4";
+import { STATEWIDE_LAYERS, type StatewideLayerData } from "@/lib/statewideTypes";
 import { streamStatusPercentages } from "@/lib/streamStatus";
 
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
@@ -21,7 +22,7 @@ import type {
   Position
 } from "geojson";
 import type { CountyMapRecord, CountyRecord } from "@/lib/data";
-import { loadCountyLandUse, sampleLandUse, type LoadedLandUse, type LandUseClass } from "@/lib/landuse";
+import { loadCountyLandUse, loadStateLandUse, sampleLandUse, type LoadedLandUse, type LandUseClass } from "@/lib/landuse";
 import { CountyMapLegend, type LayerKey, type LegendGroup } from "@/components/CountyMapLegend";
 import {
   TENNESSEE_LEGISLATORS,
@@ -639,16 +640,23 @@ function echoFacilityCollection(payload: unknown): FeatureCollection {
   return facilitiesToFeatureCollection(payload);
 }
 
+const sourceCollections = new WeakMap<GeoJSONSource, FeatureCollection>();
+
 function setGeoJsonSource(map: MapLibreMap, id: string, data: FeatureCollection) {
   const existing = map.getSource(id) as GeoJSONSource | undefined;
   if (existing) {
-    existing.setData(data);
+    if (sourceCollections.get(existing) !== data) {
+      existing.setData(data);
+      sourceCollections.set(existing, data);
+    }
     return;
   }
   map.addSource(id, {
     type: "geojson",
     data
   });
+  const source = map.getSource(id) as GeoJSONSource;
+  sourceCollections.set(source, data);
 }
 
 function ensureLayer(map: MapLibreMap, layer: maplibregl.LayerSpecification) {
@@ -2001,17 +2009,26 @@ function LayerToggle({
   );
 }
 
-function CountyDetailMapView({
+export function CountyDetailMapView({
   echoUpdatedAt,
-  map,
+  map: initialMap,
   streamMiles,
-  stateStreamMiles
+  stateStreamMiles,
+  statewide = false
 }: {
   echoUpdatedAt?: string;
   map: CountyMapRecord;
   streamMiles: CountyRecord["streamMiles"];
   stateStreamMiles: CountyRecord["streamMiles"];
+  statewide?: boolean;
 }) {
+  const [stateMapLayers, setStateMapLayers] = useState<Partial<CountyMapRecord>>({});
+  const map = useMemo(() => statewide ? { ...initialMap, ...stateMapLayers } : initialMap, [initialMap, stateMapLayers, statewide]);
+  const areaName = statewide ? "Tennessee" : `${map.name} County`;
+  const [stateLayerStatus, setStateLayerStatus] = useState<Partial<Record<LayerKey, string>>>({});
+  const [stateLayerAttempt, setStateLayerAttempt] = useState(0);
+  const loadedStateLayers = useRef(new Set<LayerKey>());
+  const stateRequests = useRef(new Map<LayerKey, AbortController>());
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const popupRef = useRef<maplibregl.Popup | null>(null);
@@ -2025,8 +2042,10 @@ function CountyDetailMapView({
 
   const [mapReady, setMapReady] = useState(false);
   const [ms4Areas, setMs4Areas] = useState<FeatureCollection>(EMPTY_COLLECTION);
-  const [ms4Status, setMs4Status] = useState("Select MS4 areas to load current TDEC data.");
+  const [ms4Status, setMs4Status] = useState("Select MS4 areas to load saved TDEC data.");
   const [ms4LastEdited, setMs4LastEdited] = useState<number>();
+  const [ms4RetrievedAt, setMs4RetrievedAt] = useState("");
+  const ms4Loaded = useRef(false);
   const [ms4Attempt, setMs4Attempt] = useState(0);
   const [epaImpairment, setEpaImpairment] = useState<FeatureCollection>(EMPTY_COLLECTION);
   const [permits, setPermits] = useState<FeatureCollection>(EMPTY_COLLECTION);
@@ -2054,7 +2073,7 @@ function CountyDetailMapView({
     echo: false
   });
 
-  const countyBounds = useMemo(() => collectionBounds([map.county as FeatureCollection]), [map]);
+  const countyBounds = useMemo(() => collectionBounds([map.county as FeatureCollection]), [map.county]);
   // County summaries measure streams clipped to the county boundary. Live EPA
   // features intersect a bounding box and may extend beyond the county.
   const epaStats = streamStatusPercentages(streamMiles);
@@ -2151,11 +2170,11 @@ function CountyDetailMapView({
       key: "ms4", label: "MS4 stormwater permit areas",
       status: ms4Status || undefined,
       entries: [{ label: "MS4 permit area", color: "#be185d", borderColor: "#831843", symbol: "area", count: ms4Areas.features.length }],
-      note: `Municipal Separate Storm Sewer System permit areas intersecting this county. Boundaries are approximate; some are not verified by permittees. Universities and TDOT areas are excluded. Click an area for its name and permit number.${ms4LastEdited ? ` TDEC service data last edited ${formatArcGisDate(ms4LastEdited)}.` : ""}`,
-      source: { url: MS4_SOURCE_URL, label: "TDEC MS4 Areas · live source" }
+      note: `Municipal Separate Storm Sewer System permit areas intersecting ${areaName}. Boundaries are approximate; some are not verified by permittees. Universities and TDOT areas are excluded. Click an area for its name and permit number.${ms4LastEdited ? ` TDEC source data last edited ${formatArcGisDate(ms4LastEdited)}.` : ""}${ms4RetrievedAt ? ` Local copy refreshed ${ms4RetrievedAt}.` : ""}`,
+      source: { url: MS4_SOURCE_URL, label: "TDEC MS4 Areas · source" }
     },
     {
-      key: "impaired", label: "EPA impaired status",
+      key: "impaired", label: "EPA impaired status", percentageScope: statewide ? "state" : "county",
       status: streamMiles.total > 0 ? undefined : "No county stream mileage data available.",
       entries: [
         { label: "Polluted", color: "#c6283e", symbol: "line", percentage: epaStats.polluted, statePercentage: stateStats.polluted },
@@ -2163,7 +2182,7 @@ function CountyDetailMapView({
         { label: "Threatened", color: "#b87500", symbol: "line", percentage: epaStats.threatened, statePercentage: stateStats.threatened },
         { label: "Unassessed", color: "#7554a1", symbol: "line", percentage: epaStats.unassessed, statePercentage: stateStats.unassessed }
       ],
-      note: `Percent of ${streamMiles.total.toLocaleString(undefined, { maximumFractionDigits: 1 })} mapped stream miles within ${map.name} County, from the local 2026 assessment summary. Polluted = impaired; Good = fully supporting; Threatened = assessed as threatened; Unassessed = not assessed. State averages are weighted by stream miles across all 95 county summaries; shared boundary waters may contribute to more than one county. These county totals do not change with zoom and may differ from live EPA map records. Rounded percentages may not total 100%.`
+      note: statewide ? "Percent of mapped stream miles, weighted by mileage across all 95 county summaries (local 2026 assessment). Shared boundary waters may contribute to more than one county. Polluted = impaired; Good = fully supporting; Threatened = threatened; Unassessed = not assessed. Rounded percentages may not total 100%." : `Percent of ${streamMiles.total.toLocaleString(undefined, { maximumFractionDigits: 1 })} mapped stream miles within ${map.name} County, from the local 2026 assessment summary. Polluted = impaired; Good = fully supporting; Threatened = assessed as threatened; Unassessed = not assessed. State averages are weighted by stream miles across all 95 county summaries; shared boundary waters may contribute to more than one county. These county totals do not change with zoom and may differ from live EPA map records. Rounded percentages may not total 100%.`
     },
     {
       key: "districts", label: "Legislative districts",
@@ -2238,9 +2257,60 @@ function CountyDetailMapView({
       key: "landuse", label: "Land use / land cover",
       entries: landUseLegend?.classes.map((category) => ({ label: category.label, color: category.color, symbol: "area" })) ?? [],
       status: landUseLegend ? undefined : landUseStatus || "Loading land cover...",
-      note: landUseLegend ? `${landUseLegend.year} USGS Annual NLCD. Categories present in this county; hover over the map for details.` : undefined
+      note: landUseLegend ? `${landUseLegend.year} USGS Annual NLCD. Categories present in ${areaName}; hover over the map for details.` : undefined
     }
   ];
+
+  const displayedLegendGroups = legendGroups.map((group) => {
+    if (!statewide || !STATEWIDE_LAYERS.some((key) => key === group.key)) return group;
+    return { ...group, status: stateLayerStatus[group.key] || (loadedStateLayers.current.has(group.key) ? undefined : "Loading statewide layer...") };
+  });
+
+  useEffect(() => {
+    const requests = stateRequests.current;
+    return () => { requests.forEach((controller) => controller.abort()); requests.clear(); };
+  }, []);
+
+  useEffect(() => {
+    if (!statewide) return;
+    for (const layer of STATEWIDE_LAYERS) {
+      if (!visibleLayers[layer] || loadedStateLayers.current.has(layer) || stateRequests.current.has(layer)) continue;
+      const controller = new AbortController();
+      stateRequests.current.set(layer, controller);
+      const timeout = window.setTimeout(() => controller.abort(), 60000);
+      setStateLayerStatus((current) => ({ ...current, [layer]: "Loading statewide layer..." }));
+      void fetch(assetPath(`/map-data/statewide/${layer}.json`), { signal: controller.signal }).then(async (response) => {
+        if (!response.ok) throw new Error("Layer unavailable");
+        const data = await response.json() as StatewideLayerData;
+        if (controller.signal.aborted) return;
+        if (layer === "impaired") {
+          if (!data.map?.impairment?.features) throw new Error("Invalid stream layer");
+          setEpaImpairment(localImpairmentFallback({ ...initialMap, impairment: data.map.impairment }));
+          setEpaStatusLabel("Local 2026 statewide assessment lines, assembled from county data.");
+        } else if (layer === "permits" || layer === "echo") {
+          if (data.collection?.type !== "FeatureCollection" || !Array.isArray(data.collection.features)) throw new Error("Invalid permit layer");
+          if (layer === "permits") {
+            setPermits(data.collection);
+            setPermitStatusLabel(`${data.collection.features.length.toLocaleString()} active or pending permit records from the statewide prepared data`);
+          } else {
+            setEchoViolations(data.collection);
+            setEchoStatusLabel(`Statewide prepared ECHO records${echoUpdatedAt ? ` updated ${echoUpdatedAt}` : ""}`);
+          }
+        } else {
+          if (!data.map || !Object.keys(data.map).length) throw new Error("Invalid statewide layer");
+          setStateMapLayers((current) => ({ ...current, ...data.map }));
+        }
+        loadedStateLayers.current.add(layer);
+        setStateLayerStatus((current) => ({ ...current, [layer]: "" }));
+      }).catch(() => {
+        // A timeout is retryable; an unmounted view has already cleared its requests.
+        if (stateRequests.current.get(layer) === controller) setStateLayerStatus((current) => ({ ...current, [layer]: "Statewide layer unavailable. Use Retry unavailable layers to try again." }));
+      }).finally(() => {
+        window.clearTimeout(timeout);
+        if (stateRequests.current.get(layer) === controller) stateRequests.current.delete(layer);
+      });
+    }
+  }, [statewide, visibleLayers, stateLayerAttempt, initialMap, echoUpdatedAt]);
 
   const echoViolationRecords = useMemo(() => {
     return [...echoViolations.features].sort((a, b) => {
@@ -2263,27 +2333,29 @@ function CountyDetailMapView({
   }, [echoViolations]);
 
   useEffect(() => {
-    if (!visibleLayers.ms4) return;
+    if (!visibleLayers.ms4 || ms4Loaded.current) return;
     let cancelled = false;
     const controller = new AbortController();
     const timeout = window.setTimeout(() => controller.abort(), 30000);
-    setMs4Status("Loading current TDEC MS4 areas...");
+    setMs4Status("Loading saved MS4 areas...");
     setMs4Areas(EMPTY_COLLECTION);
     setMs4LastEdited(undefined);
-    void loadMs4Areas(map.county as FeatureCollection, controller.signal).then(({ collection, lastEdited }) => {
+    void loadMs4Areas(map.slug, controller.signal).then(({ collection, lastEdited, retrievedAt }) => {
       if (cancelled) return;
       setMs4Areas(collection);
       setMs4LastEdited(lastEdited);
-      setMs4Status(collection.features.length ? "" : "No MS4 areas are mapped by TDEC for this county. This dataset excludes universities and TDOT areas.");
+      setMs4RetrievedAt(retrievedAt);
+      ms4Loaded.current = true;
+      setMs4Status(collection.features.length ? "" : `No MS4 areas are mapped by TDEC for ${areaName}. This dataset excludes universities and TDOT areas.`);
     }).catch(() => {
-      if (!cancelled) setMs4Status("TDEC MS4 service unavailable. Retry to load current areas.");
+      if (!cancelled) setMs4Status("Saved MS4 data unavailable. Retry to load the layer.");
     }).finally(() => window.clearTimeout(timeout));
     return () => {
       cancelled = true;
       controller.abort();
       window.clearTimeout(timeout);
     };
-  }, [map.county, visibleLayers.ms4, ms4Attempt]);
+  }, [map.slug, visibleLayers.ms4, ms4Attempt, areaName]);
 
   useEffect(() => {
     if (mapReady && mapRef.current) setGeoJsonSource(mapRef.current, "ms4-areas", ms4Areas);
@@ -2337,7 +2409,7 @@ function CountyDetailMapView({
     }
     const controller = new AbortController();
     setLandUseStatus("Loading land cover...");
-    loadCountyLandUse(map.slug, controller.signal).then((data) => {
+    (statewide ? loadStateLandUse(controller.signal) : loadCountyLandUse(map.slug, controller.signal)).then((data) => {
       if (controller.signal.aborted) {
         return;
       }
@@ -2368,10 +2440,10 @@ function CountyDetailMapView({
       }
     });
     return () => controller.abort();
-  }, [map.slug, mapReady, visibleLayers.landuse]);
+  }, [map.slug, mapReady, visibleLayers.landuse, statewide]);
 
   useEffect(() => {
-    if (!countyBounds) {
+    if (statewide || !countyBounds) {
       return;
     }
 
@@ -2443,7 +2515,7 @@ function CountyDetailMapView({
     return () => {
       cancelled = true;
     };
-  }, [countyBounds, echoUpdatedAt, map]);
+  }, [countyBounds, echoUpdatedAt, map, statewide]);
 
   useEffect(() => {
     const mapInstance = mapRef.current;
@@ -2467,11 +2539,17 @@ function CountyDetailMapView({
     setGeoJsonSource(mapInstance, "echo-violations", echoViolations);
     addCountyMapLayers(mapInstance);
 
-    mapInstance.fitBounds(paddedBounds(countyBounds), {
-      padding: 44,
-      duration: 0
-    });
-  }, [countyBounds, echoViolations, epaImpairment, map, mapReady, permits]);
+    if (statewide) {
+      mapInstance.setPaintProperty("county-outline", "line-width", 0.8);
+      mapInstance.setPaintProperty("epa-impairment-line", "line-width", ["interpolate", ["linear"], ["zoom"], 5, 0.4, 8, 1.2, 12, 2.6]);
+    }
+  }, [countyBounds, echoViolations, epaImpairment, map, mapReady, permits, statewide]);
+
+  useEffect(() => {
+    if (mapReady && mapRef.current && countyBounds) {
+      mapRef.current.fitBounds(paddedBounds(countyBounds), { padding: 44, duration: 0 });
+    }
+  }, [countyBounds, mapReady]);
 
   useEffect(() => {
     const mapInstance = mapRef.current;
@@ -2768,7 +2846,7 @@ function CountyDetailMapView({
     try {
       const searchText = /\b(TN|Tennessee)\b/i.test(query)
         ? query
-        : `${query}, ${map.name} County, TN`;
+        : statewide ? `${query}, TN` : `${query}, ${map.name} County, TN`;
       const params = new URLSearchParams({
         SingleLine: searchText,
         outFields: "Match_addr,Score,Addr_type,Subregion,City,Postal",
@@ -2788,7 +2866,7 @@ function CountyDetailMapView({
 
       setAddressResults(candidates);
       if (candidates.length === 0) {
-        setAddressStatus("No matches inside this county.");
+        setAddressStatus(statewide ? "No matches in Tennessee." : "No matches inside this county.");
         return;
       }
 
@@ -2840,8 +2918,8 @@ function CountyDetailMapView({
   return (
     <section id="county-map" className="card scroll-mt-6 overflow-hidden">
       <div className="border-b border-ink/10 p-4 sm:p-6">
-        <p className="text-xs uppercase tracking-normal text-river">County map</p>
-        <h2 className="mt-2 text-2xl font-semibold">{map.name} County interactive map</h2>
+        <p className="text-xs uppercase tracking-normal text-river">{statewide ? "Statewide map" : "County map"}</p>
+        <h2 className="mt-2 text-2xl font-semibold">{areaName} interactive map</h2>
         <p className="mt-2 text-sm leading-6 text-ink/75 lg:hidden">Explore water, permits, and policy layers. Open Layers to choose what appears on the map.</p>
         <p className="mt-3 hidden max-w-3xl text-sm leading-6 text-ink/75 lg:block">
           <GlossaryText text="Address search, EPA assessment status, legislative districts, MS4 stormwater permit areas, protected areas, drinking water utility areas, decentralized wastewater systems, landfill locations, TDEC permit records, EPA ECHO compliance signals, and HUC8 watershed areas are now layered on an interactive map." />
@@ -2894,7 +2972,7 @@ function CountyDetailMapView({
                   label="Decentralized wastewater"
                   onChange={(checked) => setVisibleLayers((current) => ({ ...current, wastewater: checked }))}
                 />
-                {(map.superfundSites?.features.length ?? 0) > 0 ? (
+                {statewide || (map.superfundSites?.features.length ?? 0) > 0 ? (
                   <LayerToggle
                     checked={visibleLayers.superfund}
                     label="Superfund sites"
@@ -2944,11 +3022,14 @@ function CountyDetailMapView({
                   <p className="text-xs leading-5 text-ink/65" role="status">{landUseStatus}</p>
                 ) : null}
               </div>
+              {statewide && Object.entries(stateLayerStatus).some(([key, status]) => visibleLayers[key as LayerKey] && status.includes("unavailable")) ? (
+                <button type="button" onClick={() => setStateLayerAttempt((value) => value + 1)} className="mt-3 min-h-11 rounded-md border border-ink/20 px-3 py-2 text-sm font-semibold text-river">Retry unavailable layers</button>
+              ) : null}
             </MobileDisclosure>
           </div>
 
           <div className="order-3">
-            <CountyMapLegend groups={legendGroups.filter((group) => visibleLayers[group.key])} />
+            <CountyMapLegend groups={displayedLegendGroups.filter((group) => visibleLayers[group.key])} />
           </div>
         </aside>
         <div className="order-2 min-w-0 space-y-4 lg:col-start-1 lg:row-start-1">
@@ -2963,7 +3044,7 @@ function CountyDetailMapView({
                 type="search"
                 value={addressQuery}
                 onChange={(event) => setAddressQuery(event.target.value)}
-                placeholder={`Search ${map.name} County`}
+                placeholder={`Search ${areaName}`}
                 className="min-w-0 flex-1 rounded-lg border border-ink/15 bg-sand px-3 py-2 text-sm text-ink outline-none ring-0"
               />
               <button
@@ -3000,7 +3081,7 @@ function CountyDetailMapView({
         <div className="order-4 grid min-w-0 gap-4 md:grid-cols-2 lg:col-start-1 lg:row-start-2">
           <div className="rounded-lg border border-ink/10 bg-white/90 p-5">
             <p className="text-xs uppercase tracking-normal text-river">ECHO permit violations</p>
-            {echoViolationRecords.length > 0 ? (
+            {statewide && !loadedStateLayers.current.has("echo") ? <p className="mt-4 text-sm text-ink/70">{visibleLayers.echo ? stateLayerStatus.echo || "Loading ECHO records..." : "Turn on ECHO violations to see statewide permit compliance records."}</p> : echoViolationRecords.length > 0 ? (
               <>
                 <div className="mt-4 max-h-72 space-y-2 overflow-auto pr-1">
                   {echoViolationRecords.slice(0, 8).map((feature, index) => {
@@ -3028,34 +3109,40 @@ function CountyDetailMapView({
                 {echoViolationRecords.length > 8 ? (
                   <p className="mt-3 text-xs leading-5 text-ink/60">
                     Showing 8 of {echoViolationRecords.length.toLocaleString()} ECHO records. Use the map markers for
-                    the full county layer.
+                    the full {statewide ? "statewide" : "county"} layer.
                   </p>
                 ) : null}
               </>
             ) : (
               <p className="mt-4 text-sm leading-6 text-ink/65">
-                No current or recent ECHO CWA permit violations are listed for this county.
+                No current or recent ECHO CWA permit violations are listed for {areaName}.
               </p>
             )}
           </div>
 
           <div className="rounded-lg border border-ink/10 bg-white/90 p-5 text-sm leading-6 text-ink/70">
             <p className="text-xs uppercase tracking-normal text-river">Map inclusions</p>
-            <p className="mt-4">{epaStatusLabel}</p>
+            {statewide ? <>
+              <p className="mt-4">All county map layers are available across Tennessee. Select the layers you need, then zoom in for details.</p>
+              <p className="mt-2">Most layers use the latest prepared datasets in this site; update dates vary by source. MS4 areas use a saved TDEC snapshot, with its refresh date shown in the legend. No records in a layer does not establish that an area has no environmental concerns.</p>
+              <Link href="/sources" className="mt-3 inline-block">Review data sources and dates</Link>
+            </> : <>            <p className="mt-4">{epaStatusLabel}</p>
             <p className="mt-2">{utilityStatusLabel}</p>
             <p className="mt-2">{protectedAreaStatusLabel}</p>
             <p className="mt-2">{landfillStatusLabel}</p>
             <p className="mt-2">
-              {wastewaterFeatures.length} decentralized wastewater survey permit locations in {map.name} County
+              {wastewaterFeatures.length} decentralized wastewater survey permit locations in {areaName}
               {map.decentralizedWastewaterUpdatedAt ? `; retrieved ${map.decentralizedWastewaterUpdatedAt}` : ""}.
               {wastewaterFeatures.length === 0 ? " No systems are listed here in this TDEC survey; other systems may exist." : " Click a purple point for the SOP number, system name, and listed permittee."}
             </p>
             <p className="mt-2">
-              {map.superfundSites?.features.length ?? 0} EPA Superfund sites associated with {map.name} County
+              {map.superfundSites?.features.length ?? 0} EPA Superfund sites associated with {areaName}
               {map.superfundUpdatedAt ? `; retrieved ${map.superfundUpdatedAt}` : ""}.
             </p>
             <p className="mt-2">{permitStatusLabel}</p>
             <p className="mt-2">{echoStatusLabel}</p>
+            </>}
+
           </div>
         </div>
       </div>
