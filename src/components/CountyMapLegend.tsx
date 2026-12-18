@@ -11,6 +11,7 @@ export type LegendGroup = {
     borderColor?: string;
     symbol: "line" | "dashed" | "area" | "point";
     count?: number;
+    percentage?: number;
   }>;
   status?: string;
   note?: string;
@@ -50,7 +51,11 @@ export function CountyMapLegend({ groups }: { groups: LegendGroup[] }) {
                         </span>
                         <span><GlossaryText text={entry.label} /></span>
                       </span>
-                      {entry.count !== undefined && !group.status ? (
+                      {entry.percentage !== undefined && !group.status ? (
+                        <span className="shrink-0 tabular-nums text-white/75" aria-label={`${entry.percentage.toFixed(1)}% of county stream miles`}>
+                          {entry.percentage.toFixed(1)}%
+                        </span>
+                      ) : entry.count !== undefined && !group.status ? (
                         <span className="shrink-0 tabular-nums text-white/75" aria-label={`${entry.count.toLocaleString()} loaded records`}>
                           {entry.count.toLocaleString()}
                         </span>

@@ -433,7 +433,7 @@ export default async function CountyPage({
       <SectionJumpNav />
       <p className="county-print-only county-report-address">County webpage: https://rjwood11.github.io/Policy_Watch/counties/{county.slug}/</p>
 
-      <div className="county-screen-map"><CountyDetailMap echoUpdatedAt={echoSource?.lastUpdated} name={county.name} slug={county.slug} /></div>
+      <div className="county-screen-map"><CountyDetailMap echoUpdatedAt={echoSource?.lastUpdated} name={county.name} slug={county.slug} streamMiles={county.streamMiles} /></div>
       <p className="county-print-only">Interactive map layers and detailed records are available on the county webpage. This report summarizes county data; it does not reproduce the interactive map.</p>
 
       <section id="rivers" className="grid scroll-mt-6 gap-6 lg:grid-cols-[1fr_0.85fr]">

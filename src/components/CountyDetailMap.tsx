@@ -17,7 +17,7 @@ import type {
   Geometry,
   Position
 } from "geojson";
-import type { CountyMapRecord } from "@/lib/data";
+import type { CountyMapRecord, CountyRecord } from "@/lib/data";
 import { loadCountyLandUse, sampleLandUse, type LoadedLandUse, type LandUseClass } from "@/lib/landuse";
 import { CountyMapLegend, type LayerKey, type LegendGroup } from "@/components/CountyMapLegend";
 import {
@@ -1932,10 +1932,12 @@ function LayerToggle({
 
 function CountyDetailMapView({
   echoUpdatedAt,
-  map
+  map,
+  streamMiles
 }: {
   echoUpdatedAt?: string;
   map: CountyMapRecord;
+  streamMiles: CountyRecord["streamMiles"];
 }) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
@@ -1975,16 +1977,14 @@ function CountyDetailMapView({
   });
 
   const countyBounds = useMemo(() => collectionBounds([map.county as FeatureCollection]), [map]);
-  const epaStats = useMemo(() => {
-    const features = epaImpairment.features;
-    return {
-      polluted: features.filter((feature) => feature.properties?.isimpaired === "Y").length,
-      good: features.filter(
-        (feature) => feature.properties?.isassessed === "Y" && feature.properties?.isimpaired !== "Y"
-      ).length,
-      unassessed: features.filter((feature) => feature.properties?.isassessed !== "Y").length
-    };
-  }, [epaImpairment]);
+  // County summaries measure streams clipped to the county boundary. Live EPA
+  // features intersect a bounding box and may extend beyond the county.
+  const percentage = (miles: number) => streamMiles.total > 0 ? (miles / streamMiles.total) * 100 : undefined;
+  const epaStats = {
+    polluted: percentage(streamMiles.impaired),
+    good: percentage(streamMiles.fullAttainment + streamMiles.otherAssessed),
+    unassessed: percentage(streamMiles.notAssessed)
+  };
 
   const permitStats = useMemo(() => {
     const active = permits.features.filter((feature) => feature.properties?.permit_status === "Active").length;
@@ -2074,12 +2074,14 @@ function CountyDetailMapView({
   const wastewaterFeatures = map.decentralizedWastewater?.features ?? [];
   const legendGroups: LegendGroup[] = [
     {
-      key: "impaired", label: "EPA impaired status", status: remoteLegendStatus(epaStatusLabel),
+      key: "impaired", label: "EPA impaired status",
+      status: streamMiles.total > 0 ? undefined : "No county stream mileage data available.",
       entries: [
-        { label: "Polluted", color: "#c6283e", symbol: "line", count: epaStats.polluted },
-        { label: "Good", color: "#2e7d4f", symbol: "line", count: epaStats.good },
-        { label: "Unassessed", color: "#7554a1", symbol: "line", count: epaStats.unassessed }
-      ]
+        { label: "Polluted", color: "#c6283e", symbol: "line", percentage: epaStats.polluted },
+        { label: "Good", color: "#2e7d4f", symbol: "line", percentage: epaStats.good },
+        { label: "Unassessed", color: "#7554a1", symbol: "line", percentage: epaStats.unassessed }
+      ],
+      note: `Percent of ${streamMiles.total.toLocaleString(undefined, { maximumFractionDigits: 1 })} mapped stream miles within ${map.name} County, from the local 2026 assessment summary. Polluted = impaired; Good = assessed but not impaired; Unassessed = not assessed.${streamMiles.otherAssessed > 0 ? ` Good includes ${streamMiles.otherAssessed.toFixed(1)} threatened miles.` : ""} These county totals do not change with zoom and may differ from live EPA map records. Rounded percentages may not total 100%.`
     },
     {
       key: "districts", label: "Legislative districts",
@@ -2946,11 +2948,13 @@ function CountyDetailMapView({
 export function CountyDetailMap({
   echoUpdatedAt,
   slug,
-  name
+  name,
+  streamMiles
 }: {
   echoUpdatedAt?: string;
   slug: string;
   name: string;
+  streamMiles: CountyRecord["streamMiles"];
 }) {
   const [map, setMap] = useState<CountyMapRecord | null>(null);
   const [loadFailed, setLoadFailed] = useState(false);
@@ -2986,7 +2990,7 @@ export function CountyDetailMap({
   }, [slug]);
 
   if (map) {
-    return <CountyDetailMapView echoUpdatedAt={echoUpdatedAt} map={map} />;
+    return <CountyDetailMapView echoUpdatedAt={echoUpdatedAt} map={map} streamMiles={streamMiles} />;
   }
 
   return (
