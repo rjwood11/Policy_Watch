@@ -37,7 +37,7 @@ export function CountyMapLegend({ groups }: { groups: LegendGroup[] }) {
               {group.entries.length > 0 ? (
                 <ul className="mt-3 space-y-3 text-sm">
                   {group.entries.map((entry) => (
-                    <li key={entry.label} className="flex items-start justify-between gap-3">
+                    <li key={entry.label} className="flex flex-wrap items-start justify-between gap-x-3 gap-y-1">
                       <span className="flex items-center gap-3">
                         <span className="flex h-5 w-7 shrink-0 items-center justify-center" aria-hidden="true">
                           {entry.symbol === "line" || entry.symbol === "dashed" ? (
@@ -52,8 +52,8 @@ export function CountyMapLegend({ groups }: { groups: LegendGroup[] }) {
                         <span><GlossaryText text={entry.label} /></span>
                       </span>
                       {entry.percentage !== undefined && !group.status ? (
-                        <span className="shrink-0 tabular-nums text-white/75" aria-label={`${entry.percentage.toFixed(1)}% of county stream miles`}>
-                          {entry.percentage.toFixed(1)}%
+                        <span className="ml-auto shrink-0 tabular-nums text-white/75" aria-label={`${entry.percentage.toFixed(1)}% of county stream miles`}>
+                          {entry.percentage.toFixed(1)}% of stream miles
                         </span>
                       ) : entry.count !== undefined && !group.status ? (
                         <span className="shrink-0 tabular-nums text-white/75" aria-label={`${entry.count.toLocaleString()} loaded records`}>

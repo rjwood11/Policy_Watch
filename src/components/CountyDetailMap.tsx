@@ -338,6 +338,9 @@ function epaStatus(properties: GeoJsonProperties | null | undefined) {
   if (properties?.isimpaired === "Y") {
     return "Polluted";
   }
+  if (properties?.isthreatened === "Y") {
+    return "Threatened";
+  }
   if (properties?.isassessed === "Y") {
     return "Good";
   }
@@ -678,9 +681,11 @@ function localImpairmentFallback(map: CountyMapRecord): FeatureCollection {
           reportingcycle: "2026",
           status_label: status.includes("Not Supporting")
             ? "Polluted"
-            : status === "Not Assessed"
-              ? "Unassessed"
-              : "Good",
+            : status === "Threatened"
+              ? "Threatened"
+              : status === "Not Assessed"
+                ? "Unassessed"
+                : "Good",
           source_label: "Local 2026 303(d) fallback"
         }
       } as Feature;
@@ -1185,6 +1190,8 @@ function addCountyMapLayers(map: MapLibreMap) {
         "case",
         ["==", ["get", "isimpaired"], "Y"],
         "#c6283e",
+        ["==", ["get", "isthreatened"], "Y"],
+        "#b87500",
         ["==", ["get", "isassessed"], "Y"],
         "#2e7d4f",
         "#7554a1"
@@ -1982,7 +1989,8 @@ function CountyDetailMapView({
   const percentage = (miles: number) => streamMiles.total > 0 ? (miles / streamMiles.total) * 100 : undefined;
   const epaStats = {
     polluted: percentage(streamMiles.impaired),
-    good: percentage(streamMiles.fullAttainment + streamMiles.otherAssessed),
+    good: percentage(streamMiles.fullAttainment),
+    threatened: percentage(streamMiles.otherAssessed),
     unassessed: percentage(streamMiles.notAssessed)
   };
 
@@ -2079,9 +2087,10 @@ function CountyDetailMapView({
       entries: [
         { label: "Polluted", color: "#c6283e", symbol: "line", percentage: epaStats.polluted },
         { label: "Good", color: "#2e7d4f", symbol: "line", percentage: epaStats.good },
+        { label: "Threatened", color: "#b87500", symbol: "line", percentage: epaStats.threatened },
         { label: "Unassessed", color: "#7554a1", symbol: "line", percentage: epaStats.unassessed }
       ],
-      note: `Percent of ${streamMiles.total.toLocaleString(undefined, { maximumFractionDigits: 1 })} mapped stream miles within ${map.name} County, from the local 2026 assessment summary. Polluted = impaired; Good = assessed but not impaired; Unassessed = not assessed.${streamMiles.otherAssessed > 0 ? ` Good includes ${streamMiles.otherAssessed.toFixed(1)} threatened miles.` : ""} These county totals do not change with zoom and may differ from live EPA map records. Rounded percentages may not total 100%.`
+      note: `Percent of ${streamMiles.total.toLocaleString(undefined, { maximumFractionDigits: 1 })} mapped stream miles within ${map.name} County, from the local 2026 assessment summary. Polluted = impaired; Good = fully supporting; Threatened = assessed as threatened; Unassessed = not assessed. These county totals do not change with zoom and may differ from live EPA map records. Rounded percentages may not total 100%.`
     },
     {
       key: "districts", label: "Legislative districts",
