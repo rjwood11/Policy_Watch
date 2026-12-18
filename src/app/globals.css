@@ -73,3 +73,90 @@ a {
   max-height: min(320px, 60vh);
   overflow-y: auto;
 }
+
+/* County printing uses the same content and data as the screen report. */
+.county-print-only { display: none; }
+
+@media print {
+  @page { size: letter portrait; margin: 0.5in; }
+
+  body:has(.county-report) { background: white !important; min-height: 0; }
+  body:has(.county-report) > header,
+  body:has(.county-report) > footer,
+  .county-report nav,
+  .county-report button,
+  .county-print-controls,
+  .county-screen-map,
+  .county-report > div:first-of-type { display: none !important; }
+
+  .county-report.shell {
+    max-width: none;
+    padding: 0;
+    margin: 0;
+    color: #111;
+    font-size: 10pt;
+    line-height: 1.3;
+  }
+  .county-report *, .county-report *::before, .county-report *::after {
+    color: #111 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  .county-report .county-print-only { display: block; font-size: 9pt; }
+  .county-report .mobile-disclosure-content { display: block !important; }
+  .county-report .lg\:hidden { display: none !important; }
+  .county-report .lg\:block { display: block !important; }
+  .county-report > * + * { margin-top: 9pt !important; }
+  .county-report .card { padding: 9pt; border: 0.5pt solid #aaa; border-radius: 0; }
+  .county-report section.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; align-items: start; }
+  .county-report aside { min-width: 0; }
+  .county-report h1 { font-size: 23pt; line-height: 1.1; }
+  .county-report h2 { font-size: 14pt; line-height: 1.2; }
+  .county-report h3 { font-size: 12pt; line-height: 1.2; }
+  .county-report p, .county-report li, .county-report dt, .county-report dd,
+  .county-report span, .county-report a { font-size: inherit; line-height: inherit; }
+  .county-report .text-xs { font-size: 9pt; line-height: 1.25; }
+  .county-report .text-xl, .county-report .text-2xl { font-size: 13pt; }
+  .county-report [class*="mt-"] { margin-top: 5pt; }
+  .county-report [class*="space-y-"] > * + * { margin-top: 5pt; }
+  .county-report dl.grid { grid-template-columns: 1fr 1fr; gap: 6pt; }
+  .county-report dl.grid > div, .county-report li { padding: 4pt; border-radius: 0; }
+  .county-report [class*="pt-"], .county-report [class*="pb-"] { padding-top: 4pt; padding-bottom: 4pt; }
+  .county-report h1, .county-report h2, .county-report h3, .county-report dt { break-after: avoid; }
+  .county-report li, .county-report dl.grid > div { break-inside: avoid; }
+  .county-report p { orphans: 3; widows: 3; }
+  .county-report a { text-decoration: none; overflow-wrap: anywhere; }
+  .county-report abbr { text-decoration: none; }
+  .county-report details { padding: 0; border: 0; }
+  .county-report summary { display: none; }
+  .county-report .county-report-address { overflow-wrap: anywhere; }
+}
+
+@media print {
+  /* Keep river definitions wide enough to read without tall, narrow columns. */
+  .county-report #rivers { grid-template-columns: 1fr; }
+  .county-report #rivers > article > dl { grid-template-columns: repeat(3, 1fr); }
+  .county-report #rivers > aside { display: grid; grid-template-columns: 1fr 1fr; gap: 10pt; }
+  .county-report #rivers > aside > * { margin-top: 0; }
+  .county-report > section:last-of-type > ul { display: grid; grid-template-columns: 1fr 1fr; gap: 5pt 10pt; }
+  .county-report > section:last-of-type > ul > li { margin-top: 0; }
+}
+@media print {
+  .county-report #rivers > article { display: grid; grid-template-columns: 1fr 1fr; gap: 5pt 10pt; }
+  .county-report #rivers > article > :not(div) { grid-column: 1 / -1; }
+  .county-report #permits dl.grid { grid-template-columns: repeat(3, 1fr); }
+  .county-report #rivers > article > div { margin-top: 0; }
+}
+@media print {
+  .county-report * { line-height: 1.3 !important; }
+  .county-report h1, .county-report h2, .county-report h3 { line-height: 1.15 !important; }
+}
+@media print {
+  .county-report .card { padding: 7pt; }
+  .county-report [class*="mt-"] { margin-top: 3pt; }
+  .county-report [class*="space-y-"] > * + * { margin-top: 3pt; }
+  .county-report > * + * { margin-top: 7pt !important; }
+  .county-report > section:first-of-type li { padding: 0; }
+  .county-report > section:last-of-type > ul { font-size: 9pt; }
+}

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { PrintCountyReport } from "@/components/PrintCountyReport";
+import { CensusAttribution } from "@/components/CensusAttribution";
 import { CountyDetailMap } from "@/components/CountyDetailMap";
 import { GlossaryText } from "@/components/GlossaryText";
 import { MobileDisclosure } from "@/components/MobileDisclosure";
@@ -397,7 +399,8 @@ export default async function CountyPage({
   const scenicIndicator = findIndicator(county, "scenic-river-miles");
 
   return (
-    <div className="shell space-y-4 py-4 lg:space-y-8 lg:py-10">
+    <div className="county-report shell space-y-4 py-4 lg:space-y-8 lg:py-10">
+      <p className="county-print-only">Harpeth Conservancy | Water Policy Watch | County report | Rebuilt {county.buildDate}</p>
       <div className="flex flex-wrap items-center gap-2 text-sm text-ink/70">
         <Link href="/">Home</Link>
         <span>/</span>
@@ -416,6 +419,7 @@ export default async function CountyPage({
             <div><dt className="text-ink/65">Impaired river miles</dt><dd className="mt-1 text-base font-semibold text-ink">{county.streamMiles.impaired.toFixed(1)} mi</dd></div>
             <div><dt className="text-ink/65">Active water permits</dt><dd className="mt-1 text-base font-semibold text-ink">{county.permittingSummary.activePermits.toLocaleString()}</dd></div>
           </dl>
+          <PrintCountyReport />
           <MobileDisclosure title={`About ${county.name} County`}>
             <p className="mt-3 max-w-3xl text-sm leading-7 text-ink/75 lg:mt-5">{introduction.summary}</p>
             <p className="mt-2 text-xs text-ink/60">
@@ -427,8 +431,10 @@ export default async function CountyPage({
       </section>
 
       <SectionJumpNav />
+      <p className="county-print-only county-report-address">County webpage: https://rjwood11.github.io/Policy_Watch/counties/{county.slug}/</p>
 
-      <CountyDetailMap echoUpdatedAt={echoSource?.lastUpdated} name={county.name} slug={county.slug} />
+      <div className="county-screen-map"><CountyDetailMap echoUpdatedAt={echoSource?.lastUpdated} name={county.name} slug={county.slug} /></div>
+      <p className="county-print-only">Interactive map layers and detailed records are available on the county webpage. This report summarizes county data; it does not reproduce the interactive map.</p>
 
       <section id="rivers" className="grid scroll-mt-6 gap-6 lg:grid-cols-[1fr_0.85fr]">
         <article className="card p-7">
@@ -646,6 +652,7 @@ export default async function CountyPage({
           Review the full source registry
         </Link>
       </section>
+      <div className="county-print-only"><CensusAttribution /></div>
       <p className="text-sm text-ink/75">
         Unfamiliar term? <Link href="/glossary">Browse acronyms and map terms</Link> for plain-language definitions.
       </p>

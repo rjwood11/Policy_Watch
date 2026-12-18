@@ -19,7 +19,7 @@ export function MobileDisclosure({ title, children }: { title: string; children:
         <span>{title}</span>
         <span aria-hidden="true" className="shrink-0 text-lg text-river">{open ? "−" : "+"}</span>
       </button>
-      <div id={id} className={open ? "block" : "hidden lg:block"}>{children}</div>
+      <div id={id} className={`mobile-disclosure-content ${open ? "block" : "hidden lg:block"}`}>{children}</div>
     </>
   );
 }
