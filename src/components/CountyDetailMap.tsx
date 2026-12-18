@@ -1027,8 +1027,15 @@ function addCountyMapLayers(map: MapLibreMap) {
     source: "water-utilities",
     filter: ["==", ["get", "pwsid"], "__none__"],
     paint: {
-      "fill-color": "#f5bf54",
-      "fill-opacity": 0.34
+      "fill-color": [
+        "match",
+        ["get", "source_group"],
+        "surface", "#2e7d9a",
+        "groundwater", "#6f8f5f",
+        "mixed", "#af8401",
+        "#8a9890"
+      ],
+      "fill-opacity": 0.48
     }
   });
   ensureLayer(map, {
@@ -1037,7 +1044,14 @@ function addCountyMapLayers(map: MapLibreMap) {
     source: "water-utilities",
     filter: ["==", ["get", "pwsid"], "__none__"],
     paint: {
-      "line-color": "#2f3834",
+      "line-color": [
+        "match",
+        ["get", "source_group"],
+        "surface", "#1f5f78",
+        "groundwater", "#547a5b",
+        "mixed", "#8b742f",
+        "#66746c"
+      ],
       "line-opacity": 0.98,
       "line-width": 3.8
     }
