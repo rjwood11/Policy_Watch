@@ -18,6 +18,7 @@ export const GLOSSARY = [
   { term: "HUC8", name: "Eight-digit Hydrologic Unit Code", meaning: "The code for a subbasin-scale drainage area used for watershed context on county maps." },
   { term: "JSON", name: "JavaScript Object Notation", meaning: "A file format used to store the app's prepared data. GeoJSON adds geographic shapes and locations." },
   { term: "NC", name: "Noncompliance", meaning: "A reported failure to meet a permit requirement. Quarter counts measure affected periods, not individual incidents." },
+  { term: "MS4", name: "Municipal Separate Storm Sewer System", meaning: "A stormwater collection and drainage system covered by an NPDES stormwater permit. The mapped areas approximate the permit boundaries; they do not show individual pipes or outfalls.", source: "https://tdec-division-of-water-tdec.hub.arcgis.com/datasets/ms4-areas/about" },
   { term: "NLCD", name: "National Land Cover Database", meaning: "USGS imagery classifications of the land surface, such as forest, agriculture, or developed land. These are not zoning categories.", source: "https://www.usgs.gov/centers/eros/science/annual-nlcd-data-access" },
   { term: "NPDES", name: "National Pollutant Discharge Elimination System", meaning: "The Clean Water Act permit program for regulated pollutant discharges." },
   { term: "NPL", name: "National Priorities List", meaning: "The Superfund program's list of priority sites. A deleted listing does not necessarily mean no contamination remains.", source: "https://www.epa.gov/superfund/superfund-national-priorities-list-npl" },

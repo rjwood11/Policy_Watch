@@ -1,5 +1,6 @@
 "use client";
 
+import { loadMs4Areas, MS4_SOURCE_URL } from "@/lib/ms4";
 import { streamStatusPercentages } from "@/lib/streamStatus";
 
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
@@ -126,6 +127,7 @@ const TNMAP_LOCATOR_URL =
   "https://tnmap.tn.gov/arcgis/rest/services/LOCATORS/TN_COMPOSITE/GeocodeServer/findAddressCandidates";
 
 const LAYER_GROUPS: Record<LayerKey, string[]> = {
+  ms4: ["ms4-fill", "ms4-line", "ms4-hover-fill", "ms4-hover-line"],
   landuse: ["landuse-raster"],
   superfund: ["superfund-sites"],
   wastewater: ["decentralized-wastewater"],
@@ -176,6 +178,7 @@ const INTERACTIVE_LAYERS = [
   "permit-pending",
   "epa-impairment-line",
   "protected-area-hit-fill",
+  "ms4-fill",
   "utility-hit-fill",
   "house-hit-fill",
   "senate-hit-fill",
@@ -195,6 +198,7 @@ const HOVER_LAYERS = [
   "landfill-pending",
   "landfill-inactive",
   "protected-area-hit-fill",
+  "ms4-fill",
   "utility-hit-fill",
   "watershed-fill"
 ];
@@ -872,6 +876,25 @@ async function loadEchoViolations(countyName: string) {
 }
 
 function addCountyMapLayers(map: MapLibreMap) {
+  ensureLayer(map, {
+    id: "ms4-fill", type: "fill", source: "ms4-areas",
+    paint: { "fill-color": "#be185d", "fill-opacity": 0.2 }
+  });
+  ensureLayer(map, {
+    id: "ms4-line", type: "line", source: "ms4-areas",
+    paint: { "line-color": "#831843", "line-width": 2, "line-opacity": 0.9 }
+  });
+  ensureLayer(map, {
+    id: "ms4-hover-fill", type: "fill", source: "ms4-areas",
+    filter: ["==", ["get", "OBJECTID"], -1],
+    paint: { "fill-color": "#be185d", "fill-opacity": 0.36 }
+  });
+  ensureLayer(map, {
+    id: "ms4-hover-line", type: "line", source: "ms4-areas",
+    filter: ["==", ["get", "OBJECTID"], -1],
+    paint: { "line-color": "#831843", "line-width": 4 }
+  });
+
   ensureLayer(map, {
     id: "watershed-fill",
     type: "fill",
@@ -1670,7 +1693,22 @@ function landfillPopupHtml(properties: GeoJsonProperties | null | undefined) {
   `;
 }
 
+function ms4PopupHtml(properties: GeoJsonProperties | null | undefined) {
+  const updated = formatArcGisDate(properties?.LASTUPDATE ?? properties?.LAST_EDITED_DATE);
+  const verified = propertyText(properties, "VERIFIED").trim().toLowerCase() === "yes";
+  return `<div class="space-y-1 text-sm">
+    <p class="font-semibold">${escapeHtml(propertyText(properties, "NAME") || "MS4 permit area")}</p>
+    <p>Municipal Separate Storm Sewer System (MS4)</p>
+    <p>Permit: ${escapeHtml(propertyText(properties, "PERMIT_NUM") || "Not listed")}</p>
+    <p>Boundary verification: ${verified ? "Marked verified by TDEC" : "Not marked verified by TDEC"}</p>
+    ${updated ? `<p>Record updated: ${escapeHtml(updated)}</p>` : ""}
+    <p>Approximate permit area, not a legal boundary or a map of pipes and outfalls.</p>
+    <a href="${MS4_SOURCE_URL}" target="_blank" rel="noopener noreferrer">TDEC MS4 Areas source</a>
+  </div>`;
+}
+
 function hoverPopupHtml(feature: maplibregl.MapGeoJSONFeature) {
+  if (feature.layer.id.startsWith("ms4-")) return ms4PopupHtml(feature.properties);
   if (feature.layer.id.startsWith("landfill")) {
     return landfillPopupHtml(feature.properties);
   }
@@ -1694,6 +1732,7 @@ function hoverPopupHtml(feature: maplibregl.MapGeoJSONFeature) {
 }
 
 function popupHtml(feature: maplibregl.MapGeoJSONFeature) {
+  if (feature.layer.id.startsWith("ms4-")) return ms4PopupHtml(feature.properties);
   const properties = feature.properties ?? {};
 
   if (feature.layer.id === "decentralized-wastewater") {
@@ -1806,6 +1845,8 @@ function setLayerFilter(map: MapLibreMap, layerId: string, filter: MapFilter) {
 }
 
 function clearHoverHighlight(map: MapLibreMap) {
+  setLayerFilter(map, "ms4-hover-fill", ["==", ["get", "OBJECTID"], -1]);
+  setLayerFilter(map, "ms4-hover-line", ["==", ["get", "OBJECTID"], -1]);
   setLayerFilter(map, "watershed-hover-fill", ["==", ["get", "huc8"], "__none__"]);
   setLayerFilter(map, "watershed-hover-line", ["==", ["get", "huc8"], "__none__"]);
   setLayerFilter(map, "utility-hover-fill", ["==", ["get", "pwsid"], "__none__"]);
@@ -1819,6 +1860,7 @@ function clearHoverHighlight(map: MapLibreMap) {
 }
 
 function hoverFeatureKey(feature: maplibregl.MapGeoJSONFeature) {
+  if (feature.layer.id.startsWith("ms4-")) return `ms4:${feature.properties.OBJECTID}`;
   if (feature.layer.id.startsWith("landfill")) {
     const landfillId = propertyText(feature.properties, "landfill_id");
     return landfillId ? `landfill:${landfillId}` : "";
@@ -1859,6 +1901,12 @@ function hoverFeatureKey(feature: maplibregl.MapGeoJSONFeature) {
 
 function setHoverHighlight(map: MapLibreMap, feature: maplibregl.MapGeoJSONFeature) {
   clearHoverHighlight(map);
+
+  if (feature.layer.id.startsWith("ms4-")) {
+    setLayerFilter(map, "ms4-hover-fill", ["==", ["get", "OBJECTID"], feature.properties.OBJECTID]);
+    setLayerFilter(map, "ms4-hover-line", ["==", ["get", "OBJECTID"], feature.properties.OBJECTID]);
+    return;
+  }
 
   if (feature.layer.id.startsWith("landfill")) {
     const landfillId = propertyText(feature.properties, "landfill_id");
@@ -1976,6 +2024,10 @@ function CountyDetailMapView({
   const markerRef = useRef<maplibregl.Marker | null>(null);
 
   const [mapReady, setMapReady] = useState(false);
+  const [ms4Areas, setMs4Areas] = useState<FeatureCollection>(EMPTY_COLLECTION);
+  const [ms4Status, setMs4Status] = useState("Select MS4 areas to load current TDEC data.");
+  const [ms4LastEdited, setMs4LastEdited] = useState<number>();
+  const [ms4Attempt, setMs4Attempt] = useState(0);
   const [epaImpairment, setEpaImpairment] = useState<FeatureCollection>(EMPTY_COLLECTION);
   const [permits, setPermits] = useState<FeatureCollection>(EMPTY_COLLECTION);
   const [echoViolations, setEchoViolations] = useState<FeatureCollection>(EMPTY_COLLECTION);
@@ -1988,6 +2040,7 @@ function CountyDetailMapView({
   const [landUseStatus, setLandUseStatus] = useState("");
   const [landUseLegend, setLandUseLegend] = useState<{ year: number; classes: LandUseClass[] } | null>(null);
   const [visibleLayers, setVisibleLayers] = useState<Record<LayerKey, boolean>>({
+    ms4: false,
     watershed: false,
     utilities: false,
     protected: false,
@@ -2095,6 +2148,13 @@ function CountyDetailMapView({
   const wastewaterFeatures = map.decentralizedWastewater?.features ?? [];
   const legendGroups: LegendGroup[] = [
     {
+      key: "ms4", label: "MS4 stormwater permit areas",
+      status: ms4Status || undefined,
+      entries: [{ label: "MS4 permit area", color: "#be185d", borderColor: "#831843", symbol: "area", count: ms4Areas.features.length }],
+      note: `Municipal Separate Storm Sewer System permit areas intersecting this county. Boundaries are approximate; some are not verified by permittees. Universities and TDOT areas are excluded. Click an area for its name and permit number.${ms4LastEdited ? ` TDEC service data last edited ${formatArcGisDate(ms4LastEdited)}.` : ""}`,
+      source: { url: MS4_SOURCE_URL, label: "TDEC MS4 Areas · live source" }
+    },
+    {
       key: "impaired", label: "EPA impaired status",
       status: streamMiles.total > 0 ? undefined : "No county stream mileage data available.",
       entries: [
@@ -2201,6 +2261,33 @@ function CountyDetailMapView({
       );
     });
   }, [echoViolations]);
+
+  useEffect(() => {
+    if (!visibleLayers.ms4) return;
+    let cancelled = false;
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 30000);
+    setMs4Status("Loading current TDEC MS4 areas...");
+    setMs4Areas(EMPTY_COLLECTION);
+    setMs4LastEdited(undefined);
+    void loadMs4Areas(map.county as FeatureCollection, controller.signal).then(({ collection, lastEdited }) => {
+      if (cancelled) return;
+      setMs4Areas(collection);
+      setMs4LastEdited(lastEdited);
+      setMs4Status(collection.features.length ? "" : "No MS4 areas are mapped by TDEC for this county. This dataset excludes universities and TDOT areas.");
+    }).catch(() => {
+      if (!cancelled) setMs4Status("TDEC MS4 service unavailable. Retry to load current areas.");
+    }).finally(() => window.clearTimeout(timeout));
+    return () => {
+      cancelled = true;
+      controller.abort();
+      window.clearTimeout(timeout);
+    };
+  }, [map.county, visibleLayers.ms4, ms4Attempt]);
+
+  useEffect(() => {
+    if (mapReady && mapRef.current) setGeoJsonSource(mapRef.current, "ms4-areas", ms4Areas);
+  }, [mapReady, ms4Areas]);
 
   useEffect(() => {
     if (!containerRef.current || mapRef.current) {
@@ -2364,6 +2451,7 @@ function CountyDetailMapView({
       return;
     }
 
+    if (!mapInstance.getSource("ms4-areas")) setGeoJsonSource(mapInstance, "ms4-areas", EMPTY_COLLECTION);
     setGeoJsonSource(mapInstance, "watersheds", map.watersheds as FeatureCollection);
     setGeoJsonSource(mapInstance, "county", map.county as FeatureCollection);
     setGeoJsonSource(mapInstance, "senate", map.districts.senate as FeatureCollection);
@@ -2566,14 +2654,14 @@ function CountyDetailMapView({
         return;
       }
 
-      const utilityFeature = hoverFeatures.find((feature) => feature.layer.id.startsWith("utility"));
+      const serviceAreaFeature = hoverFeatures.find((feature) => feature.layer.id.startsWith("ms4-") || feature.layer.id.startsWith("utility"));
 
-      if (utilityFeature) {
-        const key = hoverFeatureKey(utilityFeature);
-        const html = hoverPopupHtml(utilityFeature);
+      if (serviceAreaFeature) {
+        const key = hoverFeatureKey(serviceAreaFeature);
+        const html = hoverPopupHtml(serviceAreaFeature);
 
         if (key && key !== hoveredFeatureKeyRef.current) {
-          setHoverHighlight(mapInstance, utilityFeature);
+          setHoverHighlight(mapInstance, serviceAreaFeature);
           hoveredFeatureKeyRef.current = key;
         }
 
@@ -2756,7 +2844,7 @@ function CountyDetailMapView({
         <h2 className="mt-2 text-2xl font-semibold">{map.name} County interactive map</h2>
         <p className="mt-2 text-sm leading-6 text-ink/75 lg:hidden">Explore water, permits, and policy layers. Open Layers to choose what appears on the map.</p>
         <p className="mt-3 hidden max-w-3xl text-sm leading-6 text-ink/75 lg:block">
-          <GlossaryText text="Address search, EPA assessment status, legislative districts, protected areas, drinking water utility areas, decentralized wastewater systems, landfill locations, TDEC permit records, EPA ECHO compliance signals, and HUC8 watershed areas are now layered on an interactive map." />
+          <GlossaryText text="Address search, EPA assessment status, legislative districts, MS4 stormwater permit areas, protected areas, drinking water utility areas, decentralized wastewater systems, landfill locations, TDEC permit records, EPA ECHO compliance signals, and HUC8 watershed areas are now layered on an interactive map." />
         </p>
         <Link href="/glossary" className="mt-2 inline-block text-sm">Acronyms and map terms explained</Link>
       </div>
@@ -2778,6 +2866,14 @@ function CountyDetailMapView({
                   label="Legislative districts"
                   onChange={(checked) => setVisibleLayers((current) => ({ ...current, districts: checked }))}
                 />
+                <LayerToggle
+                  checked={visibleLayers.ms4}
+                  label="MS4 stormwater permit areas"
+                  onChange={(checked) => setVisibleLayers((current) => ({ ...current, ms4: checked }))}
+                />
+                {visibleLayers.ms4 && ms4Status.includes("unavailable") ? (
+                  <button type="button" onClick={() => setMs4Attempt((attempt) => attempt + 1)} className="min-h-11 rounded-md border border-ink/20 px-3 py-2 text-sm font-semibold text-river">Retry MS4 areas</button>
+                ) : null}
                 <LayerToggle
                   checked={visibleLayers.utilities}
                   label="Drinking water utilities"

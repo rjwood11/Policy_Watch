@@ -1,7 +1,7 @@
 import { formatStreamPercentage } from "@/lib/streamStatus";
 import { GlossaryText } from "@/components/GlossaryText";
 
-export type LayerKey = "watershed" | "utilities" | "protected" | "landfills" | "superfund" | "wastewater" | "landuse" | "districts" | "impaired" | "permits" | "echo";
+export type LayerKey = "watershed" | "utilities" | "ms4" | "protected" | "landfills" | "superfund" | "wastewater" | "landuse" | "districts" | "impaired" | "permits" | "echo";
 
 export type LegendGroup = {
   key: LayerKey;
@@ -17,6 +17,7 @@ export type LegendGroup = {
   }>;
   status?: string;
   note?: string;
+  source?: { url: string; label: string };
 };
 
 
@@ -75,6 +76,7 @@ export function CountyMapLegend({ groups }: { groups: LegendGroup[] }) {
                 </ul>
               ) : null}
               {group.note ? <p className="mt-3 text-xs leading-5 text-white/70"><GlossaryText text={group.note} /></p> : null}
+              {group.source ? <a href={group.source.url} target="_blank" rel="noreferrer" className="mt-2 inline-block text-xs text-white underline hover:text-white">{group.source.label}</a> : null}
             </div>
           ))}
         </div>
