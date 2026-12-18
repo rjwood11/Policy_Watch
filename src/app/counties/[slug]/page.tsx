@@ -335,6 +335,12 @@ function LocalActionCard({ county }: { county: CountyRecord }) {
             {item}
           </li>
         ))}
+        <li className="rounded-md bg-sand px-4 py-3">
+          <a href="https://www.tn.gov/content/tn/environment/contacts/ask-tdec-questions.html" target="_blank" rel="noreferrer" className="font-semibold">
+            TDEC complaint and question form (Ask TDEC)
+          </a>
+          <p className="mt-2">Submit an informal water quality complaint or environmental question. Include the location and what you observed. This form does not accept formal complaints, appeals, or legal filings.</p>
+        </li>
       </ul>
       <div className="mt-4">
         <TennesseeWaterWatchCard county={county} />
