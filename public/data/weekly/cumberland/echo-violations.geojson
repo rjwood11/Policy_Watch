@@ -8,7 +8,7 @@
         "SourceID": "TN0047392",
         "RegistryID": "110009788284",
         "FacLat": "35.894444",
-        "FacLong": "-84.90972",
+        "FacLong": "-84.909722",
         "PermitName": "APAC Atlantic, Inc. Harrison Division",
         "CWPStatus": "No Violation Identified",
         "CWPSNCStatus": null,
@@ -36,7 +36,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.90972,
+          -84.909722,
           35.894444
         ]
       }
@@ -158,6 +158,46 @@
         "coordinates": [
           -84.96716,
           35.95425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "CWPName": "CHARLES WALDO PROPERTY",
+        "SourceID": "TNRM25020",
+        "RegistryID": "110072107788",
+        "FacLat": "35.90564",
+        "FacLong": "-84.87136",
+        "PermitName": "Charles Waldo dba Waldo's Stone Center",
+        "CWPStatus": "Violation Identified",
+        "CWPSNCStatus": null,
+        "CWPVioStatus": null,
+        "CWPSNCStatusDate": "06/30/2026",
+        "CWPQtrsWithNC": "1",
+        "CWPViolStatus": "Yes",
+        "CWPQtrsWithSNC": "0",
+        "CWPSNCEventDesc": null,
+        "CWP13qtrsComplHistory": "____________V",
+        "ViolFlag": "1",
+        "CurrVioFlag": "1",
+        "CurrSvFlag": "0",
+        "EffExceeds": "0",
+        "VioLastYear": "1",
+        "echo_source_id": "TNRM25020",
+        "echo_display_name": "CHARLES WALDO PROPERTY",
+        "echo_violation_count": 1.0,
+        "echo_current_violation": true,
+        "echo_significant_violation": false,
+        "echo_latest_violation": "Violation Identified",
+        "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110072107788",
+        "echo_status_label": "Current violation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.87136,
+          35.90564
         ]
       }
     },
@@ -850,28 +890,28 @@
         "FacLat": "35.972288",
         "FacLong": "-85.193576",
         "PermitName": "Crossville Housing Authority",
-        "CWPStatus": "No Violation Identified",
+        "CWPStatus": "Violation Identified",
         "CWPSNCStatus": null,
         "CWPVioStatus": null,
         "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "3",
-        "CWPViolStatus": "No",
+        "CWPQtrsWithNC": "4",
+        "CWPViolStatus": "Yes",
         "CWPQtrsWithSNC": "1",
         "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "S_____VV_____",
+        "CWP13qtrsComplHistory": "S_____VV____V",
         "ViolFlag": "1",
-        "CurrVioFlag": "0",
+        "CurrVioFlag": "1",
         "CurrSvFlag": "0",
         "EffExceeds": "4",
-        "VioLastYear": "0",
+        "VioLastYear": "1",
         "echo_source_id": "TN0027618",
         "echo_display_name": "PLEASANT HILL HOUSING PROJECT",
-        "echo_violation_count": 3.0,
-        "echo_current_violation": false,
+        "echo_violation_count": 4.0,
+        "echo_current_violation": true,
         "echo_significant_violation": false,
-        "echo_latest_violation": "Violation 5 quarters ago",
+        "echo_latest_violation": "Violation Identified",
         "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110010948056",
-        "echo_status_label": "Recent violation"
+        "echo_status_label": "Current violation"
       },
       "geometry": {
         "type": "Point",

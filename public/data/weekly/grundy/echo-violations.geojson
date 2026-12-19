@@ -170,28 +170,28 @@
         "FacLat": "35.464841",
         "FacLong": "-85.82815",
         "PermitName": "SRM Materials, LLC",
-        "CWPStatus": "No Violation Identified",
+        "CWPStatus": "Violation Identified",
         "CWPSNCStatus": null,
         "CWPVioStatus": null,
         "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "1",
-        "CWPViolStatus": "No",
+        "CWPQtrsWithNC": "2",
+        "CWPViolStatus": "Yes",
         "CWPQtrsWithSNC": "1",
         "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "__S__________",
+        "CWP13qtrsComplHistory": "__S_________V",
         "ViolFlag": "1",
-        "CurrVioFlag": "0",
+        "CurrVioFlag": "1",
         "CurrSvFlag": "0",
         "EffExceeds": "0",
-        "VioLastYear": "0",
+        "VioLastYear": "1",
         "echo_source_id": "TN0063711",
         "echo_display_name": "SRM TRI-COUNTY QUARRY",
-        "echo_violation_count": 1.0,
-        "echo_current_violation": false,
+        "echo_violation_count": 2.0,
+        "echo_current_violation": true,
         "echo_significant_violation": false,
-        "echo_latest_violation": "Significant noncompliance 10 quarters ago",
+        "echo_latest_violation": "Violation Identified",
         "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110006802255",
-        "echo_status_label": "Recent violation"
+        "echo_status_label": "Current violation"
       },
       "geometry": {
         "type": "Point",
@@ -207,8 +207,8 @@
         "CWPName": "TINSLEY SAND & GRAVEL, LLC - CLOUSE HILL SAND QUARRY",
         "SourceID": "TN0070664",
         "RegistryID": "110071076652",
-        "FacLat": "35.28676",
-        "FacLong": "-85.80841",
+        "FacLat": "35.286052",
+        "FacLong": "-85.808629",
         "PermitName": "Tinsley Sand & Gravel, LLC",
         "CWPStatus": "No Violation Identified",
         "CWPSNCStatus": null,
@@ -236,8 +236,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.80841,
-          35.28676
+          -85.808629,
+          35.286052
         ]
       }
     }

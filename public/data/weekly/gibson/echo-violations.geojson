@@ -7,8 +7,8 @@
         "CWPName": "AADG, INC. DBA CECO DOOR PRODUCTS",
         "SourceID": "TNR051854",
         "RegistryID": "110000374988",
-        "FacLat": "35.8924",
-        "FacLong": "-88.75777",
+        "FacLat": "35.89319",
+        "FacLong": "-88.75776",
         "PermitName": "ASSA ABLOY Entrance Systems US Inc.",
         "CWPStatus": "Significant/Category I Noncompliance",
         "CWPSNCStatus": "Failure to Report DMR - Not Received",
@@ -36,8 +36,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.75777,
-          35.8924
+          -88.75776,
+          35.89319
         ]
       }
     },
@@ -90,28 +90,28 @@
         "FacLat": "36.0879",
         "FacLong": "-88.8074",
         "PermitName": "City of Bradford",
-        "CWPStatus": "No Violation Identified",
+        "CWPStatus": "Violation Identified",
         "CWPSNCStatus": null,
         "CWPVioStatus": null,
         "CWPSNCStatusDate": "06/30/2026",
-        "CWPQtrsWithNC": "2",
-        "CWPViolStatus": "No",
+        "CWPQtrsWithNC": "3",
+        "CWPViolStatus": "Yes",
         "CWPQtrsWithSNC": "0",
         "CWPSNCEventDesc": null,
-        "CWP13qtrsComplHistory": "_____V____V__",
+        "CWP13qtrsComplHistory": "_____V____V_V",
         "ViolFlag": "1",
-        "CurrVioFlag": "0",
+        "CurrVioFlag": "1",
         "CurrSvFlag": "0",
         "EffExceeds": "1",
         "VioLastYear": "1",
         "echo_source_id": "TN0062022",
         "echo_display_name": "BRADFORD LAGOON",
-        "echo_violation_count": 2.0,
-        "echo_current_violation": false,
+        "echo_violation_count": 3.0,
+        "echo_current_violation": true,
         "echo_significant_violation": false,
-        "echo_latest_violation": "Violation 2 quarters ago",
+        "echo_latest_violation": "Violation Identified",
         "echo_detail_url": "https://echo.epa.gov/detailed-facility-report?fid=110009706354",
-        "echo_status_label": "Recent violation"
+        "echo_status_label": "Current violation"
       },
       "geometry": {
         "type": "Point",
