@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.94299999999998,
+          36.188000000000045
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172604",
+        "PERMITTEE_NAME": "Rogers Group Inc",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "149 Baker Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172604",
+        "LATITUDE": 36.188,
+        "LONGITUDE": -85.943,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.95670699999994,
           36.236144000000024
         ]
@@ -188,6 +214,110 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.96549999999996,
+          36.34310000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS19.226",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1580083200000,
+        "EFFECTIVE_DATE": 1580256000000,
+        "EXPIRATION_DATE": 1738022400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "SR-80, Near L.M. 4.2",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS19.226",
+        "LATITUDE": 36.3431,
+        "LONGITUDE": -85.9655,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.88609999999994,
+          36.22010000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS20.093",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1587686400000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "SR-264, Bank Stabilization at LM 9.8 maintenance",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.093",
+        "LATITUDE": 36.2201,
+        "LONGITUDE": -85.8861,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.94350999999995,
+          36.20462700000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR053907",
+        "PERMITTEE_NAME": "Bonnell Aluminum, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1755648000000,
+        "EFFECTIVE_DATE": 1755648000000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "Highway 53 Bonnell Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053907",
+        "LATITUDE": 36.204626999999995,
+        "LONGITUDE": -85.94350999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.93194999999997,
+          36.14107000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS23.022",
+        "PERMITTEE_NAME": "Michael Ward ",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "Hickman Creek Road S",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.022",
+        "LATITUDE": 36.14107,
+        "LONGITUDE": -85.93195,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.94256599999994,
           36.24520300000006
         ]
@@ -240,32 +370,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.93194999999997,
-          36.14107000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS23.022",
-        "PERMITTEE_NAME": "Michael Ward ",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "Hickman Creek Road S",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.022",
-        "LATITUDE": 36.14107,
-        "LONGITUDE": -85.93195,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -85.50289999999995,
           36.072100000000034
         ]
@@ -284,188 +388,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2307.41",
         "LATITUDE": 36.0721,
         "LONGITUDE": -85.50290000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.95279999999997,
-          36.24090000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2507.24",
-        "PERMITTEE_NAME": "Joey Nixon -  City of South Carthage",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1742774400000,
-        "EXPIRATION_DATE": 1775520000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "Main Street South",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.24",
-        "LATITUDE": 36.2409,
-        "LONGITUDE": -85.95280000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.96779999999995,
-          36.323300000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2407.92",
-        "PERMITTEE_NAME": "Mickey Barrett - Smith Co. Road Supervisor",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1729728000000,
-        "EXPIRATION_DATE": 1775520000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "Kemp Hollow Lane at SR-80",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2407.92",
-        "LATITUDE": 36.3233,
-        "LONGITUDE": -85.96780000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.94030399999997,
-          36.183058000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172649",
-        "PERMITTEE_NAME": "Phillip Hudson - Cumberland Supply Co., Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "Rogers Rd.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172649",
-        "LATITUDE": 36.183057999999996,
-        "LONGITUDE": -85.940304,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.02329999999995,
-          36.08880000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172628",
-        "PERMITTEE_NAME": "Luke Prichard & Robert Simpson",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "Alexandria Hwy",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172628",
-        "LATITUDE": 36.0888,
-        "LONGITUDE": -86.0233,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.96549999999996,
-          36.34310000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS19.226",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1580083200000,
-        "EFFECTIVE_DATE": 1580256000000,
-        "EXPIRATION_DATE": 1738022400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "SR-80, Near L.M. 4.2",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS19.226",
-        "LATITUDE": 36.3431,
-        "LONGITUDE": -85.9655,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.88609999999994,
-          36.22010000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS25.276",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1772064000000,
-        "EFFECTIVE_DATE": 1772064000000,
-        "EXPIRATION_DATE": 1929484800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "SR-264, Bank Stabilization at LM 9.8 maintenance",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.276",
-        "LATITUDE": 36.2201,
-        "LONGITUDE": -85.8861,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.95289299999996,
-          36.187144000000046
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2507.105",
-        "PERMITTEE_NAME": "Josh Tucker",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1756080000000,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "428 Gordonsville Hwy",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.105",
-        "LATITUDE": 36.187143999999996,
-        "LONGITUDE": -85.952893,
         "permit_status": "Active"
       }
     },
@@ -500,32 +422,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.06103099999996,
-          36.306403000000046
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2507.131",
-        "PERMITTEE_NAME": "Alfredo Arroyo Herrera - Homeowner",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "365 Kennys Bend Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.131",
-        "LATITUDE": 36.306402999999996,
-        "LONGITUDE": -86.061031,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -85.95926999999995,
           36.253490000000056
         ]
@@ -544,240 +440,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192441",
         "LATITUDE": 36.25349,
         "LONGITUDE": -85.95926999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.94350999999995,
-          36.20462700000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053907",
-        "PERMITTEE_NAME": "Bonnell Aluminum, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1755648000000,
-        "EFFECTIVE_DATE": 1755648000000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "Highway 53 Bonnell Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053907",
-        "LATITUDE": 36.204626999999995,
-        "LONGITUDE": -85.94350999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.88609999999994,
-          36.22010000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS20.093",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1587686400000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "SR-264, Bank Stabilization at LM 9.8 maintenance",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS20.093",
-        "LATITUDE": 36.2201,
-        "LONGITUDE": -85.8861,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.87384999999995,
-          36.12689000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172165",
-        "PERMITTEE_NAME": "Billy Woodard",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "Lancaster Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172165",
-        "LATITUDE": 36.126889999999996,
-        "LONGITUDE": -85.87384999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.91989999999998,
-          36.17480000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172271",
-        "PERMITTEE_NAME": "Trousdale Ferry Development LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "Trousdale Ferry Pike",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172271",
-        "LATITUDE": 36.174800000000005,
-        "LONGITUDE": -85.9199,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.91099999999994,
-          36.28380000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172212",
-        "PERMITTEE_NAME": "Tony Collins",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "4 Lake View Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172212",
-        "LATITUDE": 36.2838,
-        "LONGITUDE": -85.911,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.94633099999999,
-          36.18520500000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172542",
-        "PERMITTEE_NAME": "Josh Dixon",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "Baker lane ",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172542",
-        "LATITUDE": 36.185204999999996,
-        "LONGITUDE": -85.946331,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.94782499999997,
-          36.175451000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172253",
-        "PERMITTEE_NAME": "El Corral, Inc. ",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "Gordonsville Hwy",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172253",
-        "LATITUDE": 36.175450999999995,
-        "LONGITUDE": -85.947825,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.94599999999997,
-          36.25160000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2607.37",
-        "PERMITTEE_NAME": "Sam Gray- City of Carthage",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1783641600000,
-        "EFFECTIVE_DATE": 1783641600000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "McGinness Ave",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.37",
-        "LATITUDE": 36.2516,
-        "LONGITUDE": -85.946,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.94030399999997,
-          36.183058000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172875",
-        "PERMITTEE_NAME": "Phillip Hudson Jr.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "Rogers Rd.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172875",
-        "LATITUDE": 36.183057999999996,
-        "LONGITUDE": -85.940304,
         "permit_status": "Active"
       }
     },
@@ -812,58 +474,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.93989999999997,
-          36.268500000000074
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR053477",
-        "PERMITTEE_NAME": "Smith County Government",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1764028800000,
-        "EFFECTIVE_DATE": 1764028800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "370 Landfill Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053477",
-        "LATITUDE": 36.2685,
-        "LONGITUDE": -85.93990000000001,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.94592899999998,
-          36.226451000000054
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172553",
-        "PERMITTEE_NAME": "Barry H. Smith",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "134 SCMS Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172553",
-        "LATITUDE": 36.226451,
-        "LONGITUDE": -85.94592899999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -85.91829999999999,
           36.34080000000006
         ]
@@ -882,6 +492,266 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.59",
         "LATITUDE": 36.3408,
         "LONGITUDE": -85.9183,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.94030399999997,
+          36.183058000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172875",
+        "PERMITTEE_NAME": "Phillip Hudson Jr.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "Rogers Rd.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172875",
+        "LATITUDE": 36.183057999999996,
+        "LONGITUDE": -85.940304,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.93853499999994,
+          36.387114000000054
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2407.27",
+        "PERMITTEE_NAME": "Meredith Bullock",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "56 Sanderson Branch Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2407.27",
+        "LATITUDE": 36.387114,
+        "LONGITUDE": -85.938535,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.02329999999995,
+          36.08880000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172628",
+        "PERMITTEE_NAME": "Luke Prichard & Robert Simpson",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "Alexandria Hwy",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172628",
+        "LATITUDE": 36.0888,
+        "LONGITUDE": -86.0233,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.94030399999997,
+          36.183058000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172649",
+        "PERMITTEE_NAME": "Phillip Hudson - Cumberland Supply Co., Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "Rogers Rd.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172649",
+        "LATITUDE": 36.183057999999996,
+        "LONGITUDE": -85.940304,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.94599999999997,
+          36.25160000000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2607.37",
+        "PERMITTEE_NAME": "Sam Gray- City of Carthage",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1783641600000,
+        "EFFECTIVE_DATE": 1783641600000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "McGinness Ave",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.37",
+        "LATITUDE": 36.2516,
+        "LONGITUDE": -85.946,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.96779999999995,
+          36.323300000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2407.92",
+        "PERMITTEE_NAME": "Mickey Barrett - Smith Co. Road Supervisor",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1729728000000,
+        "EXPIRATION_DATE": 1775520000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "Kemp Hollow Lane at SR-80",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2407.92",
+        "LATITUDE": 36.3233,
+        "LONGITUDE": -85.96780000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.06103099999996,
+          36.306403000000046
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2507.131",
+        "PERMITTEE_NAME": "Alfredo Arroyo Herrera - Homeowner",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "365 Kennys Bend Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.131",
+        "LATITUDE": 36.306402999999996,
+        "LONGITUDE": -86.061031,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.94030399999997,
+          36.183058000000074
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172740",
+        "PERMITTEE_NAME": "BDGR Landholdings",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "Rogers Rd.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172740",
+        "LATITUDE": 36.183057999999996,
+        "LONGITUDE": -85.940304,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.95279999999997,
+          36.24090000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2507.24",
+        "PERMITTEE_NAME": "Joey Nixon -  City of South Carthage",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1742774400000,
+        "EXPIRATION_DATE": 1775520000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "Main Street South",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.24",
+        "LATITUDE": 36.2409,
+        "LONGITUDE": -85.95280000000001,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.95299999999997,
+          36.22550000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2507.23",
+        "PERMITTEE_NAME": "City of South Carthage - Joey Nixon",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1742947200000,
+        "EXPIRATION_DATE": 1775520000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "Main Street South",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.23",
+        "LATITUDE": 36.225500000000004,
+        "LONGITUDE": -85.953,
         "permit_status": "Active"
       }
     },
@@ -942,24 +812,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.94055599999996,
-          36.18305600000008
+          -85.89558899999997,
+          36.152626000000055
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR053862",
-        "PERMITTEE_NAME": "SHIROKI North America, Inc.",
+        "PERMIT_NUMBER": "NRS25.066",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1769558400000,
-        "EFFECTIVE_DATE": 1769558400000,
-        "EXPIRATION_DATE": 1909008000000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1767916800000,
+        "EFFECTIVE_DATE": 1767916800000,
+        "EXPIRATION_DATE": 1925596800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Smith",
-        "SITE_LOCATION": "165 SPICER DRIVE",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053862",
-        "LATITUDE": 36.183056,
-        "LONGITUDE": -85.940556,
+        "SITE_LOCATION": "SR-141 at LM 9.5",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.066",
+        "LATITUDE": 36.152626,
+        "LONGITUDE": -85.895589,
         "permit_status": "Active"
       }
     },
@@ -968,24 +838,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.95549999999997,
-          36.250500000000045
+          -85.96626399999997,
+          36.326531000000045
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2507.47",
-        "PERMITTEE_NAME": "US Army Corps of Engineers- Robert Green",
+        "PERMIT_NUMBER": "NR25.229",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1747785600000,
-        "EFFECTIVE_DATE": 1747785600000,
-        "EXPIRATION_DATE": null,
+        "ISSUANCE_DATE": 1760400000000,
+        "EFFECTIVE_DATE": 1760400000000,
+        "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Smith",
-        "SITE_LOCATION": "214 1st Ave W",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.47",
-        "LATITUDE": 36.2505,
-        "LONGITUDE": -85.9555,
+        "SITE_LOCATION": "SR-80, Emergency Bank Repair at LM 3.1, Peyton Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.229",
+        "LATITUDE": 36.326530999999996,
+        "LONGITUDE": -85.966264,
         "permit_status": "Active"
       }
     },
@@ -1020,24 +890,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.95299999999997,
-          36.22550000000007
+          -85.94055599999996,
+          36.18305600000008
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2507.23",
-        "PERMITTEE_NAME": "City of South Carthage - Joey Nixon",
+        "PERMIT_NUMBER": "TNR053862",
+        "PERMITTEE_NAME": "SHIROKI North America, Inc.",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1742947200000,
-        "EXPIRATION_DATE": 1775520000000,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1769558400000,
+        "EFFECTIVE_DATE": 1769558400000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Smith",
-        "SITE_LOCATION": "Main Street South",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.23",
-        "LATITUDE": 36.225500000000004,
-        "LONGITUDE": -85.953,
+        "SITE_LOCATION": "165 SPICER DRIVE",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053862",
+        "LATITUDE": 36.183056,
+        "LONGITUDE": -85.940556,
         "permit_status": "Active"
       }
     },
@@ -1098,13 +968,65 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.94030399999997,
-          36.183058000000074
+          -85.88609999999994,
+          36.22010000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172740",
-        "PERMITTEE_NAME": "BDGR Landholdings",
+        "PERMIT_NUMBER": "NRS25.276",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1772064000000,
+        "EFFECTIVE_DATE": 1772064000000,
+        "EXPIRATION_DATE": 1929484800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "SR-264, Bank Stabilization at LM 9.8 maintenance",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.276",
+        "LATITUDE": 36.2201,
+        "LONGITUDE": -85.8861,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.95549999999997,
+          36.250500000000045
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2507.47",
+        "PERMITTEE_NAME": "US Army Corps of Engineers- Robert Green",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1747785600000,
+        "EFFECTIVE_DATE": 1747785600000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Smith",
+        "SITE_LOCATION": "214 1st Ave W",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.47",
+        "LATITUDE": 36.2505,
+        "LONGITUDE": -85.9555,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.99050799999998,
+          36.281776000000036
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172721",
+        "PERMITTEE_NAME": "BDGR Landholdings, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1112,10 +1034,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Smith",
-        "SITE_LOCATION": "Rogers Rd.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172740",
-        "LATITUDE": 36.183057999999996,
-        "LONGITUDE": -85.940304,
+        "SITE_LOCATION": "Dixon Springs Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172721",
+        "LATITUDE": 36.281776,
+        "LONGITUDE": -85.99050799999999,
         "permit_status": "Active"
       }
     },
@@ -1124,24 +1046,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.96626399999997,
-          36.326531000000045
+          -85.94592899999998,
+          36.226451000000054
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR25.229",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR172553",
+        "PERMITTEE_NAME": "Barry H. Smith",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1760400000000,
-        "EFFECTIVE_DATE": 1760400000000,
-        "EXPIRATION_DATE": 1905033600000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Smith",
-        "SITE_LOCATION": "SR-80, Emergency Bank Repair at LM 3.1, Peyton Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.229",
-        "LATITUDE": 36.326530999999996,
-        "LONGITUDE": -85.966264,
+        "SITE_LOCATION": "134 SCMS Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172553",
+        "LATITUDE": 36.226451,
+        "LONGITUDE": -85.94592899999999,
         "permit_status": "Active"
       }
     },
@@ -1150,24 +1072,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.89558899999997,
-          36.152626000000055
+          -85.93989999999997,
+          36.268500000000074
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS25.066",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR053477",
+        "PERMITTEE_NAME": "Smith County Government",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1767916800000,
-        "EFFECTIVE_DATE": 1767916800000,
-        "EXPIRATION_DATE": 1925596800000,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1764028800000,
+        "EFFECTIVE_DATE": 1764028800000,
+        "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Smith",
-        "SITE_LOCATION": "SR-141 at LM 9.5",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.066",
-        "LATITUDE": 36.152626,
-        "LONGITUDE": -85.895589,
+        "SITE_LOCATION": "370 Landfill Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053477",
+        "LATITUDE": 36.2685,
+        "LONGITUDE": -85.93990000000001,
         "permit_status": "Active"
       }
     },
@@ -1176,24 +1098,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.93853499999994,
-          36.387114000000054
+          -85.95289299999996,
+          36.187144000000046
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2407.27",
-        "PERMITTEE_NAME": "Meredith Bullock",
+        "PERMIT_NUMBER": "NR2507.105",
+        "PERMITTEE_NAME": "Josh Tucker",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
+        "EFFECTIVE_DATE": 1756080000000,
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Smith",
-        "SITE_LOCATION": "56 Sanderson Branch Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2407.27",
-        "LATITUDE": 36.387114,
-        "LONGITUDE": -85.938535,
+        "SITE_LOCATION": "428 Gordonsville Hwy",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.105",
+        "LATITUDE": 36.187143999999996,
+        "LONGITUDE": -85.952893,
         "permit_status": "Active"
       }
     },
@@ -1280,13 +1202,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.94299999999998,
-          36.188000000000045
+          -85.94633099999999,
+          36.18520500000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172604",
-        "PERMITTEE_NAME": "Rogers Group Inc",
+        "PERMIT_NUMBER": "TNR172542",
+        "PERMITTEE_NAME": "Josh Dixon",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1294,36 +1216,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Smith",
-        "SITE_LOCATION": "149 Baker Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172604",
-        "LATITUDE": 36.188,
-        "LONGITUDE": -85.943,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.99050799999998,
-          36.281776000000036
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172721",
-        "PERMITTEE_NAME": "BDGR Landholdings, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Smith",
-        "SITE_LOCATION": "Dixon Springs Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172721",
-        "LATITUDE": 36.281776,
-        "LONGITUDE": -85.99050799999999,
+        "SITE_LOCATION": "Baker lane ",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172542",
+        "LATITUDE": 36.185204999999996,
+        "LONGITUDE": -85.946331,
         "permit_status": "Active"
       }
     }

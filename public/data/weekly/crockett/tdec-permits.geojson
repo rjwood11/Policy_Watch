@@ -6,6 +6,136 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -89.08890099999996,
+          35.712267000000054
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.014",
+        "PERMITTEE_NAME": "TN Department of Transportation",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1774224000000,
+        "EFFECTIVE_DATE": 1774224000000,
+        "EXPIRATION_DATE": 1805673600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Crockett",
+        "SITE_LOCATION": "SR-76; Industrial Access Support serving Project Mallard",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.014",
+        "LATITUDE": 35.712267,
+        "LONGITUDE": -89.08890099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.05453199999994,
+          35.83470900000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2602.019",
+        "PERMITTEE_NAME": "Rob Caldwell",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1775952000000,
+        "EFFECTIVE_DATE": 1776038400000,
+        "EXPIRATION_DATE": 1807488000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Crockett",
+        "SITE_LOCATION": "7371 Hwy 152",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.019",
+        "LATITUDE": 35.834709,
+        "LONGITUDE": -89.054532,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.08609999999999,
+          35.71280000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123114",
+        "PERMITTEE_NAME": "The Pictsweet Company",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Crockett",
+        "SITE_LOCATION": "10 Pictsweet Dr",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123114",
+        "LATITUDE": 35.7128,
+        "LONGITUDE": -89.0861,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.11581499999994,
+          35.77533900000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122493",
+        "PERMITTEE_NAME": "Kitzman Construction",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Crockett",
+        "SITE_LOCATION": "Woody Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122493",
+        "LATITUDE": 35.775338999999995,
+        "LONGITUDE": -89.115815,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.00144399999994,
+          35.81739100000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122544",
+        "PERMITTEE_NAME": "Joseph's Farm LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Crockett",
+        "SITE_LOCATION": "Salem Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122544",
+        "LATITUDE": 35.817391,
+        "LONGITUDE": -89.00144399999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -89.12906599999997,
           35.78038200000003
         ]
@@ -214,154 +344,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.08890099999996,
-          35.712267000000054
+          -88.99956399999996,
+          35.805356000000074
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR192334",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMIT_NUMBER": "TNR059440",
+        "PERMITTEE_NAME": "Paul Douglas",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1595116800000,
+        "EFFECTIVE_DATE": 1595203200000,
+        "EXPIRATION_DATE": 1751241600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Crockett",
-        "SITE_LOCATION": "SR-76; Industrial Access Support serving Project Mallard",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192334",
-        "LATITUDE": 35.712267,
-        "LONGITUDE": -89.08890099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.05453199999994,
-          35.83470900000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2602.019",
-        "PERMITTEE_NAME": "Rob Caldwell",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1775952000000,
-        "EFFECTIVE_DATE": 1776038400000,
-        "EXPIRATION_DATE": 1807488000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Crockett",
-        "SITE_LOCATION": "7371 Hwy 152",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.019",
-        "LATITUDE": 35.834709,
-        "LONGITUDE": -89.054532,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.08890099999996,
-          35.712267000000054
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2602.014",
-        "PERMITTEE_NAME": "TN Department of Transportation",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1774224000000,
-        "EFFECTIVE_DATE": 1774224000000,
-        "EXPIRATION_DATE": 1805673600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Crockett",
-        "SITE_LOCATION": "SR-76; Industrial Access Support serving Project Mallard",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.014",
-        "LATITUDE": 35.712267,
-        "LONGITUDE": -89.08890099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.08609999999999,
-          35.71280000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123114",
-        "PERMITTEE_NAME": "The Pictsweet Company",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Crockett",
-        "SITE_LOCATION": "10 Pictsweet Dr",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123114",
-        "LATITUDE": 35.7128,
-        "LONGITUDE": -89.0861,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.08609999999999,
-          35.71280000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123110",
-        "PERMITTEE_NAME": "The Pictsweet Company",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Crockett",
-        "SITE_LOCATION": "10 Pictsweet Dr",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123110",
-        "LATITUDE": 35.7128,
-        "LONGITUDE": -89.0861,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.08609999999999,
-          35.71280000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2502.100",
-        "PERMITTEE_NAME": "The Pictsweet Company",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1763942400000,
-        "EFFECTIVE_DATE": 1763942400000,
-        "EXPIRATION_DATE": 1795478400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Crockett",
-        "SITE_LOCATION": "10 Pictsweet Dr",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.100",
-        "LATITUDE": 35.7128,
-        "LONGITUDE": -89.0861,
+        "SITE_LOCATION": "932 Aubrey Fergerson Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059440",
+        "LATITUDE": 35.805355999999996,
+        "LONGITUDE": -88.99956399999999,
         "permit_status": "Active"
       }
     },
@@ -422,110 +422,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.98873699999996,
-          35.773829000000035
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123044",
-        "PERMITTEE_NAME": "William Griffin",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Crockett",
-        "SITE_LOCATION": "Poplar Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123044",
-        "LATITUDE": 35.773829,
-        "LONGITUDE": -88.988737,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.11581499999994,
-          35.77533900000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122493",
-        "PERMITTEE_NAME": "Kitzman Construction",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Crockett",
-        "SITE_LOCATION": "Woody Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122493",
-        "LATITUDE": 35.775338999999995,
-        "LONGITUDE": -89.115815,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.23892099999995,
-          35.89222900000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2602.053",
-        "PERMITTEE_NAME": "Crockett County Industrial Development Board",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Crockett",
-        "SITE_LOCATION": "Pugh Rd. @ Hwy. 412",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.053",
-        "LATITUDE": 35.892229,
-        "LONGITUDE": -89.23892099999999,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.23892099999995,
-          35.89222900000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123218",
-        "PERMITTEE_NAME": "Crockett County Industrial Development Board",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1795996800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Crockett",
-        "SITE_LOCATION": "Pugh Rd. @ Hwy. 412",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123218",
-        "LATITUDE": 35.892229,
-        "LONGITUDE": -89.23892099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -89.08609999999999,
           35.71280000000007
         ]
@@ -552,76 +448,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.08609999999999,
-          35.71280000000007
+          -89.23892099999995,
+          35.89222900000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR123089",
-        "PERMITTEE_NAME": "The Pictsweet Company",
+        "PERMIT_NUMBER": "NR2602.053",
+        "PERMITTEE_NAME": "Crockett County Industrial Development Board",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1797811200000,
+        "EFFECTIVE_DATE": 1797897600000,
+        "EXPIRATION_DATE": 1829347200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Crockett",
+        "SITE_LOCATION": "Pugh Rd. @ Hwy. 412",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2602.053",
+        "LATITUDE": 35.892229,
+        "LONGITUDE": -89.23892099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.23892099999995,
+          35.89222900000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123218",
+        "PERMITTEE_NAME": "Crockett County Industrial Development Board",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
+        "EFFECTIVE_DATE": 1795996800000,
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Crockett",
-        "SITE_LOCATION": "10 Pictsweet Dr",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123089",
-        "LATITUDE": 35.7128,
-        "LONGITUDE": -89.0861,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.11696299999994,
-          35.77956500000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNG830286",
-        "PERMITTEE_NAME": "Alamo Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "UST",
-        "ISSUANCE_DATE": 1707782400000,
-        "EFFECTIVE_DATE": 1707868800000,
-        "EXPIRATION_DATE": 1853884800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Crockett",
-        "SITE_LOCATION": "376 S. Bells St.",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG830286",
-        "LATITUDE": 35.779565,
-        "LONGITUDE": -89.116963,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.09452699999997,
-          35.74697400000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS25.266",
-        "PERMITTEE_NAME": "Direct Customer Solutions (Jackson Two)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1765238400000,
-        "EFFECTIVE_DATE": 1765238400000,
-        "EXPIRATION_DATE": 1922918400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Crockett",
-        "SITE_LOCATION": "US Highway 412 North",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.266",
-        "LATITUDE": 35.746974,
-        "LONGITUDE": -89.094527,
+        "SITE_LOCATION": "Pugh Rd. @ Hwy. 412",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123218",
+        "LATITUDE": 35.892229,
+        "LONGITUDE": -89.23892099999999,
         "permit_status": "Active"
       }
     },
@@ -656,6 +526,136 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -89.11696299999994,
+          35.77956500000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNG830286",
+        "PERMITTEE_NAME": "Alamo Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "UST",
+        "ISSUANCE_DATE": 1707782400000,
+        "EFFECTIVE_DATE": 1707868800000,
+        "EXPIRATION_DATE": 1853884800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Crockett",
+        "SITE_LOCATION": "376 S. Bells St.",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNG830286",
+        "LATITUDE": 35.779565,
+        "LONGITUDE": -89.116963,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.08890099999996,
+          35.712267000000054
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192334",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Crockett",
+        "SITE_LOCATION": "SR-76; Industrial Access Support serving Project Mallard",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192334",
+        "LATITUDE": 35.712267,
+        "LONGITUDE": -89.08890099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.09452699999997,
+          35.74697400000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS25.266",
+        "PERMITTEE_NAME": "Direct Customer Solutions (Jackson Two)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1765238400000,
+        "EFFECTIVE_DATE": 1765238400000,
+        "EXPIRATION_DATE": 1922918400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Crockett",
+        "SITE_LOCATION": "US Highway 412 North",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.266",
+        "LATITUDE": 35.746974,
+        "LONGITUDE": -89.094527,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.08609999999999,
+          35.71280000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.100",
+        "PERMITTEE_NAME": "The Pictsweet Company",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1763942400000,
+        "EFFECTIVE_DATE": 1763942400000,
+        "EXPIRATION_DATE": 1795478400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Crockett",
+        "SITE_LOCATION": "10 Pictsweet Dr",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.100",
+        "LATITUDE": 35.7128,
+        "LONGITUDE": -89.0861,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.08609999999999,
+          35.71280000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123110",
+        "PERMITTEE_NAME": "The Pictsweet Company",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Crockett",
+        "SITE_LOCATION": "10 Pictsweet Dr",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123110",
+        "LATITUDE": 35.7128,
+        "LONGITUDE": -89.0861,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -89.12906599999997,
           35.78038200000003
         ]
@@ -682,13 +682,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.00144399999994,
-          35.81739100000004
+          -88.98873699999996,
+          35.773829000000035
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122544",
-        "PERMITTEE_NAME": "Joseph's Farm LLC",
+        "PERMIT_NUMBER": "TNR123044",
+        "PERMITTEE_NAME": "William Griffin",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -696,10 +696,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Crockett",
-        "SITE_LOCATION": "Salem Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122544",
-        "LATITUDE": 35.817391,
-        "LONGITUDE": -89.00144399999999,
+        "SITE_LOCATION": "Poplar Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123044",
+        "LATITUDE": 35.773829,
+        "LONGITUDE": -88.988737,
         "permit_status": "Active"
       }
     },
@@ -734,24 +734,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.99956399999996,
-          35.805356000000074
+          -89.08609999999999,
+          35.71280000000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR059440",
-        "PERMITTEE_NAME": "Paul Douglas",
+        "PERMIT_NUMBER": "TNR123089",
+        "PERMITTEE_NAME": "The Pictsweet Company",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1595116800000,
-        "EFFECTIVE_DATE": 1595203200000,
-        "EXPIRATION_DATE": 1751241600000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Crockett",
-        "SITE_LOCATION": "932 Aubrey Fergerson Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059440",
-        "LATITUDE": 35.805355999999996,
-        "LONGITUDE": -88.99956399999999,
+        "SITE_LOCATION": "10 Pictsweet Dr",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123089",
+        "LATITUDE": 35.7128,
+        "LONGITUDE": -89.0861,
         "permit_status": "Active"
       }
     }

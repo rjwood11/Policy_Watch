@@ -6,6 +6,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -87.58339099999995,
+          35.473122000000046
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS21.168",
+        "PERMITTEE_NAME": "Dwayne Siever",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1626912000000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lewis",
+        "SITE_LOCATION": "1126 Rockhouse Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.168",
+        "LATITUDE": 35.473122,
+        "LONGITUDE": -87.58339099999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.54383099999995,
+          35.549000000000035
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183037",
+        "PERMITTEE_NAME": "Hohenwald Estates LP",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lewis",
+        "SITE_LOCATION": "Between East Main Street and 350 Mill Avenue",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183037",
+        "LATITUDE": 35.549,
+        "LONGITUDE": -87.543831,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -87.55018699999994,
           35.542418000000055
         ]
@@ -110,13 +162,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.57749299999995,
-          35.54944000000006
+          -87.53359999999998,
+          35.53470000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR182789",
-        "PERMITTEE_NAME": "Hewlett Spencer, LLC",
+        "PERMIT_NUMBER": "TNR182895",
+        "PERMITTEE_NAME": "Summertown Metals, LLC",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -124,10 +176,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lewis",
-        "SITE_LOCATION": "864 W Main Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182789",
-        "LATITUDE": 35.54944,
-        "LONGITUDE": -87.57749299999999,
+        "SITE_LOCATION": "123 Progress Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182895",
+        "LATITUDE": 35.5347,
+        "LONGITUDE": -87.5336,
         "permit_status": "Active"
       }
     },
@@ -188,162 +240,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.53359999999998,
-          35.53470000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR182895",
-        "PERMITTEE_NAME": "Summertown Metals, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lewis",
-        "SITE_LOCATION": "123 Progress Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182895",
-        "LATITUDE": 35.5347,
-        "LONGITUDE": -87.5336,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.56897699999996,
-          35.45480900000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2508.4016",
-        "PERMITTEE_NAME": "Kyle Hamm",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1747353600000,
-        "EFFECTIVE_DATE": 1747353600000,
-        "EXPIRATION_DATE": 1778803200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lewis",
-        "SITE_LOCATION": "Riverside Valley Farm",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4016",
-        "LATITUDE": 35.454809,
-        "LONGITUDE": -87.56897699999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.57374899999996,
-          35.55170300000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR183245",
-        "PERMITTEE_NAME": "Tennessee State VOC School",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lewis",
-        "SITE_LOCATION": "813 West Main Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183245",
-        "LATITUDE": 35.551702999999996,
-        "LONGITUDE": -87.57374899999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.57489999999996,
-          35.52890000000008
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR25.286",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1763078400000,
-        "EFFECTIVE_DATE": 1763078400000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lewis",
-        "SITE_LOCATION": "SR-48 at LM 9.08",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.286",
-        "LATITUDE": 35.5289,
-        "LONGITUDE": -87.5749,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.43151899999998,
-          35.57804100000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS25.306",
-        "PERMITTEE_NAME": "Noel Latus dba Fall Hollow Campground Bed & Breakfast",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1787011200000,
-        "EFFECTIVE_DATE": 1786665600000,
-        "EXPIRATION_DATE": 1944345600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lewis",
-        "SITE_LOCATION": "1329 Columbia Hwy",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.306",
-        "LATITUDE": 35.578041,
-        "LONGITUDE": -87.431519,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.58339099999995,
-          35.473122000000046
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS21.168",
-        "PERMITTEE_NAME": "Dwayne Siever",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1626912000000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lewis",
-        "SITE_LOCATION": "1126 Rockhouse Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS21.168",
-        "LATITUDE": 35.473122,
-        "LONGITUDE": -87.58339099999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -87.53651299999996,
           35.554891000000055
         ]
@@ -362,32 +258,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183512",
         "LATITUDE": 35.554891,
         "LONGITUDE": -87.536513,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.47222199999999,
-          35.43750000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "517005",
-        "PERMITTEE_NAME": "Natchez Trace Wilderness Preserve",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1785974400000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1847232000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lewis",
-        "SITE_LOCATION": "51nw Chief Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:517005",
-        "LATITUDE": 35.4375,
-        "LONGITUDE": -87.472222,
         "permit_status": "Active"
       }
     },
@@ -448,12 +318,116 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -87.43151899999998,
+          35.57804100000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS25.306",
+        "PERMITTEE_NAME": "Noel Latus dba Fall Hollow Campground Bed & Breakfast",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1787011200000,
+        "EFFECTIVE_DATE": 1786665600000,
+        "EXPIRATION_DATE": 1944345600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lewis",
+        "SITE_LOCATION": "1329 Columbia Hwy",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.306",
+        "LATITUDE": 35.578041,
+        "LONGITUDE": -87.431519,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.55199499999998,
+          35.57228300000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2108.3428",
+        "PERMITTEE_NAME": "Jimmie Fite",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lewis",
+        "SITE_LOCATION": "801 Centerville Hwy",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2108.3428",
+        "LATITUDE": 35.572283,
+        "LONGITUDE": -87.55199499999999,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.57749299999995,
+          35.54944000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR182789",
+        "PERMITTEE_NAME": "Hewlett Spencer, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lewis",
+        "SITE_LOCATION": "864 W Main Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR182789",
+        "LATITUDE": 35.54944,
+        "LONGITUDE": -87.57749299999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.57374899999996,
+          35.55170300000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR183245",
+        "PERMITTEE_NAME": "Tennessee State VOC School",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lewis",
+        "SITE_LOCATION": "813 West Main Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183245",
+        "LATITUDE": 35.551702999999996,
+        "LONGITUDE": -87.57374899999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -87.56897699999996,
           35.45480900000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2508.4015",
+        "PERMIT_NUMBER": "NR2508.4016",
         "PERMITTEE_NAME": "Kyle Hamm",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
@@ -463,7 +437,7 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Lewis",
         "SITE_LOCATION": "Riverside Valley Farm",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4015",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4016",
         "LATITUDE": 35.454809,
         "LONGITUDE": -87.56897699999999,
         "permit_status": "Active"
@@ -500,6 +474,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -87.57489999999996,
+          35.52890000000008
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR25.286",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1763078400000,
+        "EFFECTIVE_DATE": 1763078400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lewis",
+        "SITE_LOCATION": "SR-48 at LM 9.08",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR25.286",
+        "LATITUDE": 35.5289,
+        "LONGITUDE": -87.5749,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -87.54992499999997,
           35.533210000000054
         ]
@@ -526,24 +526,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.54383099999995,
-          35.549000000000035
+          -87.56897699999996,
+          35.45480900000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR183037",
-        "PERMITTEE_NAME": "Hohenwald Estates LP",
+        "PERMIT_NUMBER": "NR2508.4015",
+        "PERMITTEE_NAME": "Kyle Hamm",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1747353600000,
+        "EFFECTIVE_DATE": 1747353600000,
+        "EXPIRATION_DATE": 1778803200000,
         "TERMINATION_DATE": null,
         "COUNTY": "Lewis",
-        "SITE_LOCATION": "Between East Main Street and 350 Mill Avenue",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR183037",
-        "LATITUDE": 35.549,
-        "LONGITUDE": -87.543831,
+        "SITE_LOCATION": "Riverside Valley Farm",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2508.4015",
+        "LATITUDE": 35.454809,
+        "LONGITUDE": -87.56897699999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.47222199999999,
+          35.43750000000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "517005",
+        "PERMITTEE_NAME": "Natchez Trace Wilderness Preserve",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1785974400000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1847232000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Lewis",
+        "SITE_LOCATION": "51nw Chief Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:517005",
+        "LATITUDE": 35.4375,
+        "LONGITUDE": -87.472222,
         "permit_status": "Active"
       }
     },
@@ -571,32 +597,6 @@
         "LATITUDE": 35.5415,
         "LONGITUDE": -87.57563999999999,
         "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.55199499999998,
-          35.57228300000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2108.3428",
-        "PERMITTEE_NAME": "Jimmie Fite",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Lewis",
-        "SITE_LOCATION": "801 Centerville Hwy",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2108.3428",
-        "LATITUDE": 35.572283,
-        "LONGITUDE": -87.55199499999999,
-        "permit_status": "Pending"
       }
     }
   ]
