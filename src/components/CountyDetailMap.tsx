@@ -24,6 +24,7 @@ import type {
 import type { CountyMapRecord, CountyRecord } from "@/lib/data";
 import { loadCountyLandUse, loadStateLandUse, sampleLandUse, type LoadedLandUse, type LandUseClass } from "@/lib/landuse";
 import { CountyMapLegend, type LayerKey, type LegendGroup } from "@/components/CountyMapLegend";
+import { MapLayerDetails } from "@/components/MapLayerDetails";
 import {
   TENNESSEE_LEGISLATORS,
   TENNESSEE_CONGRESSIONAL_ELECTION_WINNERS,
@@ -1715,7 +1716,9 @@ function ms4PopupHtml(properties: GeoJsonProperties | null | undefined) {
   </div>`;
 }
 
-function hoverPopupHtml(feature: maplibregl.MapGeoJSONFeature) {
+type PopupFeature = { layer: { id: string }; properties: GeoJsonProperties };
+
+function hoverPopupHtml(feature: PopupFeature) {
   if (feature.layer.id.startsWith("ms4-")) return ms4PopupHtml(feature.properties);
   if (feature.layer.id.startsWith("landfill")) {
     return landfillPopupHtml(feature.properties);
@@ -1739,7 +1742,7 @@ function hoverPopupHtml(feature: maplibregl.MapGeoJSONFeature) {
   return "";
 }
 
-function popupHtml(feature: maplibregl.MapGeoJSONFeature) {
+function popupHtml(feature: PopupFeature) {
   if (feature.layer.id.startsWith("ms4-")) return ms4PopupHtml(feature.properties);
   const properties = feature.properties ?? {};
 
@@ -2332,6 +2335,26 @@ export function CountyDetailMapView({
     });
   }, [echoViolations]);
 
+  const detailCollections = useMemo(() => {
+    const districts = (Object.keys(map.districts) as Array<keyof CountyMapRecord["districts"]>).flatMap((chamber) =>
+      featureCollection(map.districts[chamber] as FeatureCollection).features.map((feature) => {
+        const district = propertyText(feature.properties, "district");
+        const member = chamber === "congressional"
+          ? TENNESSEE_CONGRESSIONAL_ELECTION_WINNERS[`TN-${district.padStart(2, "0")}`]
+          : TENNESSEE_LEGISLATORS[`${chamber === "house" ? "H" : "S"}${district}`];
+        return { ...feature, properties: { ...feature.properties, panel_layer: `${chamber}-fill`,
+          panel_chamber: chamber === "congressional" ? "Congressional" : chamber === "house" ? "State House" : "State Senate",
+          panel_member: member ? `${member.name} (${member.party})${chamber === "congressional" ? " · 2026 election winner; term begins January 3, 2027" : ""}` : "Member not listed" } };
+      })
+    );
+    return {
+      impaired: epaImpairment.features, echo: echoViolationRecords, permits: permits.features,
+      ms4: ms4Areas.features, utilities: featureCollection(map.waterUtilities as FeatureCollection).features, protected: featureCollection(map.protectedAreas as FeatureCollection).features,
+      landfills: featureCollection(map.landfills as FeatureCollection).features, wastewater: featureCollection(map.decentralizedWastewater as FeatureCollection).features,
+      superfund: featureCollection(map.superfundSites as FeatureCollection).features, watershed: featureCollection(map.watersheds as FeatureCollection).features, districts, landuse: []
+    } satisfies Record<LayerKey, Feature[]>;
+  }, [map, epaImpairment, echoViolationRecords, permits, ms4Areas]);
+
   useEffect(() => {
     if (!visibleLayers.ms4 || ms4Loaded.current) return;
     let cancelled = false;
@@ -2895,24 +2918,28 @@ export function CountyDetailMapView({
     });
   }
 
-  function zoomToEchoFeature(feature: Feature) {
+  function zoomToLayerFeature(key: LayerKey, feature: Feature) {
     const mapInstance = mapRef.current;
-    const coordinates = pointCoordinates(feature);
-    if (!mapInstance || !coordinates) {
-      return;
-    }
-
+    const bounds = collectionBounds([{ type: "FeatureCollection", features: [feature] }]);
+    if (!mapInstance || !bounds) return;
+    const coordinates: [number, number] = pointCoordinates(feature) ?? [(bounds.minLon + bounds.maxLon) / 2, (bounds.minLat + bounds.maxLat) / 2];
+    const layerIds: Record<LayerKey, string> = {
+      echo: "echo-violations", impaired: "epa-impairment-line", permits: "permits",
+      utilities: "utility-fill", protected: "protected-area-fill", landfills: "landfills",
+      wastewater: "decentralized-wastewater", superfund: "superfund-sites", ms4: "ms4-fill",
+      watershed: "watershed-fill", districts: propertyText(feature.properties, "panel_layer"), landuse: "landuse"
+    };
     popupRef.current?.remove();
     popupRef.current = new maplibregl.Popup({ maxWidth: "320px" })
       .setLngLat(coordinates)
-      .setHTML(echoPopupHtml(feature.properties))
+      .setHTML(popupHtml({ layer: { id: layerIds[key] }, properties: feature.properties }))
       .addTo(mapInstance);
-
-    mapInstance.flyTo({
-      center: coordinates,
-      zoom: Math.max(mapInstance.getZoom(), 12.5),
-      essential: true
-    });
+    if (feature.geometry?.type === "Point") {
+      mapInstance.flyTo({ center: coordinates, zoom: Math.max(mapInstance.getZoom(), 12.5), essential: true });
+    } else {
+      mapInstance.fitBounds(paddedBounds(bounds), { padding: 44, maxZoom: 13 });
+    }
+    containerRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 
   return (
@@ -3081,46 +3108,16 @@ export function CountyDetailMapView({
 
         </div>
         <div className="order-4 grid min-w-0 gap-4 md:grid-cols-2 lg:col-start-1 lg:row-start-2">
-          <div className="rounded-lg border border-ink/10 bg-white/90 p-5">
-            <p className="text-xs uppercase tracking-normal text-river">ECHO permit violations</p>
-            {statewide && !loadedStateLayers.current.has("echo") ? <p className="mt-4 text-sm text-ink/70">{visibleLayers.echo ? stateLayerStatus.echo || "Loading ECHO records..." : "Turn on ECHO violations to see statewide permit compliance records."}</p> : echoViolationRecords.length > 0 ? (
-              <>
-                <div className="mt-4 max-h-72 space-y-2 overflow-auto pr-1">
-                  {echoViolationRecords.slice(0, 8).map((feature, index) => {
-                    const properties = feature.properties;
-                    const permitId = propertyText(properties, "echo_source_id") || propertyText(properties, "SourceID");
-                    const count = propertyNumber(properties, "echo_violation_count");
-
-                    return (
-                      <button
-                        type="button"
-                        key={`${permitId}-${propertyText(properties, "RegistryID")}-${index}`}
-                        onClick={() => zoomToEchoFeature(feature)}
-                        className="w-full rounded-lg border border-ink/10 bg-sand px-3 py-2 text-left text-sm text-ink transition hover:border-gold/45"
-                      >
-                        <span className="block truncate font-medium">
-                          {permitId || propertyText(properties, "echo_display_name")}
-                        </span>
-                        <span className="mt-1 block text-xs leading-5 text-ink/65">
-                          {count} noncompliance quarter{count === 1 ? "" : "s"} - <GlossaryText text={propertyText(properties, "echo_latest_violation")} />
-                        </span>
-                      </button>
-                    );
-                  })}
-                </div>
-                {echoViolationRecords.length > 8 ? (
-                  <p className="mt-3 text-xs leading-5 text-ink/60">
-                    Showing 8 of {echoViolationRecords.length.toLocaleString()} ECHO records. Use the map markers for
-                    the full {statewide ? "statewide" : "county"} layer.
-                  </p>
-                ) : null}
-              </>
-            ) : (
-              <p className="mt-4 text-sm leading-6 text-ink/65">
-                No current or recent ECHO CWA permit violations are listed for {areaName}.
-              </p>
-            )}
-          </div>
+          <MapLayerDetails
+            groups={displayedLegendGroups.filter((group) => visibleLayers[group.key]).map((group) => ({
+              key: group.key, label: group.label, features: detailCollections[group.key],
+              status: group.key === "impaired" ? (statewide ? stateLayerStatus.impaired || (!loadedStateLayers.current.has("impaired") ? "Loading statewide layer..." : undefined) : /loading/i.test(epaStatusLabel) ? epaStatusLabel : undefined)
+                : group.key === "ms4" ? remoteLegendStatus(ms4Status) : group.status
+            }))}
+            areaName={areaName}
+            onSelect={zoomToLayerFeature}
+            landUseClasses={landUseLegend?.classes ?? []}
+          />
 
           <div className="rounded-lg border border-ink/10 bg-white/90 p-5 text-sm leading-6 text-ink/70">
             <p className="text-xs uppercase tracking-normal text-river">Map inclusions</p>
