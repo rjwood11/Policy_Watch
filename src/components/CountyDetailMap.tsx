@@ -2917,17 +2917,19 @@ export function CountyDetailMapView({
 
   return (
     <section id="county-map" className="card scroll-mt-6 overflow-hidden">
-      <div className="border-b border-ink/10 p-4 sm:p-6">
-        <p className="text-xs uppercase tracking-normal text-river">{statewide ? "Statewide map" : "County map"}</p>
-        <h2 className="mt-2 text-2xl font-semibold">{areaName} interactive map</h2>
+      <div className={`border-b border-ink/10 ${statewide ? "px-4 py-3 sm:px-5" : "p-4 sm:p-6"}`}>
+        {!statewide && <p className="text-xs uppercase tracking-normal text-river">County map</p>}
+        <h2 className={`${statewide ? "" : "mt-2 "}text-2xl font-semibold`}>{areaName} interactive map</h2>
+        {!statewide && <>
         <p className="mt-2 text-sm leading-6 text-ink/75 lg:hidden">Explore water, permits, and policy layers. Open Layers to choose what appears on the map.</p>
         <p className="mt-3 hidden max-w-3xl text-sm leading-6 text-ink/75 lg:block">
           <GlossaryText text="Address search, EPA assessment status, legislative districts, MS4 stormwater permit areas, protected areas, drinking water utility areas, decentralized wastewater systems, landfill locations, TDEC permit records, EPA ECHO compliance signals, and HUC8 watershed areas are now layered on an interactive map." />
         </p>
         <Link href="/glossary" className="mt-2 inline-block text-sm">Acronyms and map terms explained</Link>
+        </>}
       </div>
 
-      <div className="grid min-w-0 gap-4 p-3 sm:p-6 lg:gap-6 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.75fr)]">
+      <div className={`grid min-w-0 gap-4 p-3 sm:p-6 lg:gap-6 ${statewide ? "lg:grid-cols-[minmax(0,1fr)_260px]" : "lg:grid-cols-[minmax(0,1.45fr)_minmax(0,0.75fr)]"}`}>
         <aside className="contents lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:block lg:space-y-4">
 
           <div className="order-1 rounded-lg border border-ink/10 bg-white/90 px-4 py-2 lg:p-5">
@@ -3032,19 +3034,19 @@ export function CountyDetailMapView({
             <CountyMapLegend groups={displayedLegendGroups.filter((group) => visibleLayers[group.key])} />
           </div>
         </aside>
-        <div className="order-2 min-w-0 space-y-4 lg:col-start-1 lg:row-start-1">
-          <form onSubmit={handleAddressSearch} className="rounded-lg border border-ink/10 bg-white/90 p-5">
-            <label htmlFor={`address-search-${map.slug}`} className="text-xs uppercase tracking-normal text-river">
+        <div className={`order-2 min-w-0 lg:col-start-1 lg:row-start-1 ${statewide ? "flex flex-col gap-4" : "space-y-4"}`}>
+          <form onSubmit={handleAddressSearch} className={`rounded-lg border border-ink/10 bg-white/90 ${statewide ? "order-2 p-3 lg:order-1" : "p-5"}`}>
+            <label htmlFor={`address-search-${map.slug}`} className={statewide ? "sr-only" : "text-xs uppercase tracking-normal text-river"}>
               Address search
             </label>
-            <p className="mt-2 text-sm text-ink/65">Include street address and city in your search prompt</p>
-            <div className="mt-4 flex gap-2">
+            {!statewide && <p className="mt-2 text-sm text-ink/65">Include street address and city in your search prompt</p>}
+            <div className={`${statewide ? "" : "mt-4 "}flex gap-2`}>
               <input
                 id={`address-search-${map.slug}`}
                 type="search"
                 value={addressQuery}
                 onChange={(event) => setAddressQuery(event.target.value)}
-                placeholder={`Search ${areaName}`}
+                placeholder={statewide ? "Street address and city" : `Search ${areaName}`}
                 className="min-w-0 flex-1 rounded-lg border border-ink/15 bg-sand px-3 py-2 text-sm text-ink outline-none ring-0"
               />
               <button
@@ -3073,8 +3075,8 @@ export function CountyDetailMapView({
             ) : null}
           </form>
 
-          <div className="overflow-hidden rounded-lg border border-ink/10 bg-mist">
-            <div ref={containerRef} className="h-[560px] min-h-[420px] w-full" />
+          <div className={`${statewide ? "order-1 lg:order-2 " : ""}overflow-hidden rounded-lg border border-ink/10 bg-mist`}>
+            <div ref={containerRef} className={statewide ? "h-[65svh] min-h-[420px] max-h-[760px] w-full" : "h-[560px] min-h-[420px] w-full"} />
           </div>
 
         </div>

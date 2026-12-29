@@ -32,16 +32,18 @@ export default function StatewidePage() {
     ["Unassessed stream miles", formatStreamPercentage(percentages.unassessed)]
   ];
 
-  return <div className="shell space-y-6 py-6 lg:py-10">
-    <section className="card border-river/30 p-5 sm:p-8">
+  return <div className="shell space-y-5 py-4 sm:py-6">
+    <header>
       <p className="text-xs font-semibold uppercase tracking-normal text-river">Tennessee</p>
       <h1 className="mt-2 text-3xl font-bold text-black sm:text-5xl">Statewide overview</h1>
-      <p className="mt-4 max-w-3xl text-sm leading-7 text-ink/75">Explore water quality, stormwater, utilities, protected lands, and policy context across Tennessee. Turn layers on and off, zoom to a community, and click map features for details.</p>
-      <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+    </header>
+
+    <StatewideMap streamMiles={miles} echoUpdatedAt={updated["epa-echo-cwa"]} />
+
+    <nav aria-label="Statewide resources" className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
         <Link href="/counties">Find a county report</Link>
         <Link href="/sources">Data sources and update dates</Link>
-      </div>
-    </section>
+    </nav>
 
     <dl className="grid grid-cols-2 gap-3 lg:grid-cols-4">
       {snapshot.map(([label, value]) => <div key={label} className="card p-4 sm:p-5">
@@ -49,8 +51,6 @@ export default function StatewidePage() {
         <dd className="mt-2 text-2xl font-semibold tabular-nums text-ink sm:text-3xl">{value}</dd>
       </div>)}
     </dl>
-
-    <StatewideMap streamMiles={miles} echoUpdatedAt={updated["epa-echo-cwa"]} />
 
     <section className="grid gap-5 lg:grid-cols-2" aria-label="Statewide context">
       <article className="card p-5 sm:p-7">
