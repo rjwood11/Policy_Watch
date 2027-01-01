@@ -6,6 +6,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.79457999999994,
+          36.53743000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172554",
+        "PERMITTEE_NAME": "Browning Cattle Company LLC",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Clay",
+        "SITE_LOCATION": "Leonard Rd. Location",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172554",
+        "LATITUDE": 36.53743,
+        "LONGITUDE": -85.79458,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.65618699999999,
           36.60082600000004
         ]
@@ -136,6 +162,32 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.41832999999997,
+          36.53806000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "SOP-19023",
+        "PERMITTEE_NAME": "Tennessee Wastewater Systems Inc.",
+        "PERMITTING_ACTION": "Pending",
+        "PERMIT_TYPE": "SOP",
+        "ISSUANCE_DATE": 1689206400000,
+        "EFFECTIVE_DATE": 1658707200000,
+        "EXPIRATION_DATE": 1816387200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Clay",
+        "SITE_LOCATION": "3377 Swan Ridge Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOP-19023",
+        "LATITUDE": 36.53806,
+        "LONGITUDE": -85.41833,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.54799999999994,
           36.53510000000006
         ]
@@ -155,6 +207,32 @@
         "LATITUDE": 36.5351,
         "LONGITUDE": -85.548,
         "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.79457999999994,
+          36.53743000000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TN0082385",
+        "PERMITTEE_NAME": "Browning Farm",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CAFO-Individual",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Clay",
+        "SITE_LOCATION": "Leonard Rd. Location",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TN0082385",
+        "LATITUDE": 36.53743,
+        "LONGITUDE": -85.79458,
+        "permit_status": "Pending"
       }
     },
     {
@@ -188,74 +266,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.69554399999998,
-          36.61537100000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2607.57",
-        "PERMITTEE_NAME": "Alyssa Robin Clements",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1788825600000,
-        "EFFECTIVE_DATE": 1788825600000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Clay",
-        "SITE_LOCATION": "471 Brays Knob Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.57",
-        "LATITUDE": 36.615370999999996,
-        "LONGITUDE": -85.695544,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.42753699999997,
-          36.503457000000026
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR058106",
-        "PERMITTEE_NAME": "MIKE'S AUTO SALES, LLC.",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1595116800000,
-        "EFFECTIVE_DATE": 1595203200000,
-        "EXPIRATION_DATE": 1751241600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Clay",
-        "SITE_LOCATION": "Hwy 52 (6460 Livingston Hwy)",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058106",
-        "LATITUDE": 36.503457,
-        "LONGITUDE": -85.427537,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -85.51097599999997,
           36.546910000000025
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR192450",
+        "PERMIT_NUMBER": "NRS25.067",
         "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1771804800000,
+        "EFFECTIVE_DATE": 1771804800000,
+        "EXPIRATION_DATE": 1929484800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Clay",
         "SITE_LOCATION": "SR-52",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192450",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.067",
         "LATITUDE": 36.54691,
         "LONGITUDE": -85.510976,
         "permit_status": "Active"
@@ -266,25 +292,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.79457999999994,
-          36.53743000000003
+          -85.50235999999995,
+          36.50638800000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TN0082385",
-        "PERMITTEE_NAME": "Browning Farm",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CAFO-Individual",
+        "PERMIT_NUMBER": "TNR172828",
+        "PERMITTEE_NAME": "Tiny Ventures, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Clay",
-        "SITE_LOCATION": "Leonard Rd. Location",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TN0082385",
-        "LATITUDE": 36.53743,
-        "LONGITUDE": -85.79458,
-        "permit_status": "Pending"
+        "SITE_LOCATION": "Off Modock Hollow Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172828",
+        "LATITUDE": 36.506388,
+        "LONGITUDE": -85.50236,
+        "permit_status": "Active"
       }
     },
     {
@@ -344,32 +370,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50235999999995,
-          36.50638800000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172828",
-        "PERMITTEE_NAME": "Tiny Ventures, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Clay",
-        "SITE_LOCATION": "Off Modock Hollow Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172828",
-        "LATITUDE": 36.506388,
-        "LONGITUDE": -85.50236,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -85.47040899999996,
           36.54255200000006
         ]
@@ -396,24 +396,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.51097599999997,
-          36.546910000000025
+          -85.42753699999997,
+          36.503457000000026
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS25.067",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1771804800000,
-        "EFFECTIVE_DATE": 1771804800000,
-        "EXPIRATION_DATE": 1929484800000,
+        "PERMIT_NUMBER": "TNR058106",
+        "PERMITTEE_NAME": "MIKE'S AUTO SALES, LLC.",
+        "PERMITTING_ACTION": "Pending",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1595116800000,
+        "EFFECTIVE_DATE": 1595203200000,
+        "EXPIRATION_DATE": 1751241600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Clay",
-        "SITE_LOCATION": "SR-52",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS25.067",
-        "LATITUDE": 36.54691,
-        "LONGITUDE": -85.510976,
+        "SITE_LOCATION": "Hwy 52 (6460 Livingston Hwy)",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058106",
+        "LATITUDE": 36.503457,
+        "LONGITUDE": -85.427537,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.69554399999998,
+          36.61537100000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2607.57",
+        "PERMITTEE_NAME": "Alyssa Robin Clements",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1788825600000,
+        "EFFECTIVE_DATE": 1788825600000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Clay",
+        "SITE_LOCATION": "471 Brays Knob Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.57",
+        "LATITUDE": 36.615370999999996,
+        "LONGITUDE": -85.695544,
         "permit_status": "Active"
       }
     },
@@ -422,25 +448,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.79457999999994,
-          36.53743000000003
+          -85.51097599999997,
+          36.546910000000025
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172554",
-        "PERMITTEE_NAME": "Browning Cattle Company LLC",
-        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_NUMBER": "TNR192450",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Clay",
-        "SITE_LOCATION": "Leonard Rd. Location",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172554",
-        "LATITUDE": 36.53743,
-        "LONGITUDE": -85.79458,
-        "permit_status": "Pending"
+        "SITE_LOCATION": "SR-52",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192450",
+        "LATITUDE": 36.54691,
+        "LONGITUDE": -85.510976,
+        "permit_status": "Active"
       }
     }
   ]

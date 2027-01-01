@@ -6,76 +6,50 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.93241999999998,
-          36.406310000000076
+          -85.01729999999998,
+          36.17010000000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2607.02",
-        "PERMITTEE_NAME": "Josh Neil- Amazing Grace Baptist Church",
+        "PERMIT_NUMBER": "TNR172420",
+        "PERMITTEE_NAME": "Jones Bros. Contractors, LLC",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1775606400000,
-        "EFFECTIVE_DATE": 1775606400000,
-        "EXPIRATION_DATE": 1905033600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "1570 McBroom Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.02",
-        "LATITUDE": 36.40631,
-        "LONGITUDE": -84.93242,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.09233999999998,
-          36.38427000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2507.127",
-        "PERMITTEE_NAME": "Ryan Reed- Fentress County Highway Department",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1764028800000,
-        "EFFECTIVE_DATE": 1764028800000,
-        "EXPIRATION_DATE": 1906329600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "N/A",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.127",
-        "LATITUDE": 36.38427,
-        "LONGITUDE": -85.09234,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.22917999999999,
-          36.058530000000076
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2407.19",
-        "PERMITTEE_NAME": "Dustin Wills",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
+        "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1714089600000,
-        "EXPIRATION_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Fentress",
-        "SITE_LOCATION": "570 Leistner Dr",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2407.19",
-        "LATITUDE": 36.05853,
-        "LONGITUDE": -85.22918,
+        "SITE_LOCATION": "Old Wright Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172420",
+        "LATITUDE": 36.170100000000005,
+        "LONGITUDE": -85.0173,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.86744999999996,
+          36.344512000000066
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR059809",
+        "PERMITTEE_NAME": "Edgar F. Parker, Jr. dba Parker Charcoal",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1761868800000,
+        "EFFECTIVE_DATE": 1761868800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "2560 Northup Falls Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059809",
+        "LATITUDE": 36.344512,
+        "LONGITUDE": -84.86744999999999,
         "permit_status": "Active"
       }
     },
@@ -474,154 +448,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.86744999999996,
-          36.344512000000066
+          -84.94879999999995,
+          36.53870000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR059809",
-        "PERMITTEE_NAME": "Edgar F. Parker, Jr. dba Parker Charcoal",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761868800000,
-        "EFFECTIVE_DATE": 1761868800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "2560 Northup Falls Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR059809",
-        "LATITUDE": 36.344512,
-        "LONGITUDE": -84.86744999999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.02109999999999,
-          36.16910000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172444",
-        "PERMITTEE_NAME": "Jones Bros. Contractors, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "160 Old Wright Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172444",
-        "LATITUDE": 36.1691,
-        "LONGITUDE": -85.0211,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.01729999999998,
-          36.17010000000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172420",
-        "PERMITTEE_NAME": "Jones Bros. Contractors, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "Old Wright Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172420",
-        "LATITUDE": 36.170100000000005,
-        "LONGITUDE": -85.0173,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.94327699999997,
-          36.57548900000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.258",
-        "PERMITTEE_NAME": "Brett Patton",
+        "PERMIT_NUMBER": "NR2507.87",
+        "PERMITTEE_NAME": "Amanda Lang",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1670457600000,
-        "EXPIRATION_DATE": 1743984000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "Near 3002 Rotten Fork Rd ",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.258",
-        "LATITUDE": 36.575489,
-        "LONGITUDE": -84.943277,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.93179799999996,
-          36.38913800000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR050335",
-        "PERMITTEE_NAME": "Jamestown Auto Salvage",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1752710400000,
-        "EFFECTIVE_DATE": 1752710400000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "299 Spring St",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050335",
-        "LATITUDE": 36.389137999999996,
-        "LONGITUDE": -84.931798,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.02555699999994,
-          36.550767000000064
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2307.39",
-        "PERMITTEE_NAME": "Glenn Smith",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1686787200000,
+        "ISSUANCE_DATE": 1754265600000,
+        "EFFECTIVE_DATE": 1754265600000,
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Fentress",
-        "SITE_LOCATION": "5490 Buck Mt Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2307.39",
-        "LATITUDE": 36.550767,
-        "LONGITUDE": -85.02555699999999,
+        "SITE_LOCATION": "3230 Wolf River Loop",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.87",
+        "LATITUDE": 36.5387,
+        "LONGITUDE": -84.9488,
         "permit_status": "Active"
       }
     },
@@ -630,50 +474,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.95527999999996,
-          36.187220000000025
+          -84.94019999999995,
+          36.54710000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR058097",
-        "PERMITTEE_NAME": "Plateau Pallet, L.L.C.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1595116800000,
-        "EFFECTIVE_DATE": 1595203200000,
-        "EXPIRATION_DATE": 1751241600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "1075 Deer Lodge Highway",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058097",
-        "LATITUDE": 36.187219999999996,
-        "LONGITUDE": -84.95528,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.97849999999994,
-          36.54990000000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2607.65",
-        "PERMITTEE_NAME": "Ryan Reed- Fentress County Highway Department",
+        "PERMIT_NUMBER": "NR2507.88",
+        "PERMITTEE_NAME": "Theresa Williams Prendergast",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1794873600000,
-        "EFFECTIVE_DATE": 1794873600000,
-        "EXPIRATION_DATE": 1905033600000,
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Fentress",
-        "SITE_LOCATION": "SR-28 Bridge Repair over Wolf River",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.65",
-        "LATITUDE": 36.5499,
-        "LONGITUDE": -84.97850000000001,
+        "SITE_LOCATION": "2334 Rotten Fork Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.88",
+        "LATITUDE": 36.5471,
+        "LONGITUDE": -84.9402,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.03599999999994,
+          36.273100000000056
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS18.139",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1527552000000,
+        "EXPIRATION_DATE": 1617667200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "SR-85, Fentress County",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS18.139",
+        "LATITUDE": 36.2731,
+        "LONGITUDE": -85.036,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.96249999999998,
+          36.48250000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "257004",
+        "PERMITTEE_NAME": "Whispering Winds Lake Association, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1745280000000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1807747200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "115nw Big Dry Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:257004",
+        "LATITUDE": 36.4825,
+        "LONGITUDE": -84.9625,
         "permit_status": "Active"
       }
     },
@@ -708,24 +578,76 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.02109999999999,
-          36.16910000000007
+          -84.93833299999994,
+          36.39861100000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2307.29",
-        "PERMITTEE_NAME": "Jones Bros. Contractors, LLC ",
+        "PERMIT_NUMBER": "TNR054268",
+        "PERMITTEE_NAME": "ACME Block and Brick, Inc.",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1763596800000,
+        "EFFECTIVE_DATE": 1763596800000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "1252 Old Highway 127 South",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR054268",
+        "LATITUDE": 36.398610999999995,
+        "LONGITUDE": -84.938333,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.82934399999994,
+          36.439764000000025
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172785",
+        "PERMITTEE_NAME": "Neil Coyle- Raven Homes -Welp Property Ventures",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1682380800000,
+        "EFFECTIVE_DATE": null,
         "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Fentress",
-        "SITE_LOCATION": "160 Old Wright Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2307.29",
-        "LATITUDE": 36.1691,
-        "LONGITUDE": -85.0211,
+        "SITE_LOCATION": "785 Bluebird Ridge Rd",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172785",
+        "LATITUDE": 36.439764,
+        "LONGITUDE": -84.82934399999999,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.93241999999998,
+          36.406310000000076
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2607.02",
+        "PERMITTEE_NAME": "Josh Neil- Amazing Grace Baptist Church",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1775606400000,
+        "EFFECTIVE_DATE": 1775606400000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "1570 McBroom Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.02",
+        "LATITUDE": 36.40631,
+        "LONGITUDE": -84.93242,
         "permit_status": "Active"
       }
     },
@@ -750,6 +672,84 @@
         "COUNTY": "Fentress",
         "SITE_LOCATION": "N/A",
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.126",
+        "LATITUDE": 36.38427,
+        "LONGITUDE": -85.09234,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.09233999999998,
+          36.38427000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2507.128",
+        "PERMITTEE_NAME": "Ryan Reed- Fentress County Highway Department",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1764028800000,
+        "EFFECTIVE_DATE": 1764028800000,
+        "EXPIRATION_DATE": 1905033600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "N/A",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.128",
+        "LATITUDE": 36.38427,
+        "LONGITUDE": -85.09234,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.00576899999999,
+          36.23329300000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR058913",
+        "PERMITTEE_NAME": "Pritchetts LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1766448000000,
+        "EFFECTIVE_DATE": 1766448000000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "1017 FRANKLIN LOOP",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058913",
+        "LATITUDE": 36.233292999999996,
+        "LONGITUDE": -85.005769,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.09233999999998,
+          36.38427000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2507.127",
+        "PERMITTEE_NAME": "Ryan Reed- Fentress County Highway Department",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1764028800000,
+        "EFFECTIVE_DATE": 1764028800000,
+        "EXPIRATION_DATE": 1906329600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "N/A",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.127",
         "LATITUDE": 36.38427,
         "LONGITUDE": -85.09234,
         "permit_status": "Active"
@@ -812,13 +812,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.93550999999997,
-          36.41470000000004
+          -84.93619999999999,
+          36.42253000000005
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172615",
-        "PERMITTEE_NAME": "Dr. Chris Whaley",
+        "PERMIT_NUMBER": "TNR172644",
+        "PERMITTEE_NAME": "Kristi Hall - Fentress Co. Board of Education",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -826,10 +826,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Fentress",
-        "SITE_LOCATION": "823 Old Highway 127 South",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172615",
-        "LATITUDE": 36.4147,
-        "LONGITUDE": -84.93551,
+        "SITE_LOCATION": "218 School Avenue",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172644",
+        "LATITUDE": 36.42253,
+        "LONGITUDE": -84.9362,
         "permit_status": "Active"
       }
     },
@@ -864,24 +864,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.01858599999997,
-          36.18543900000003
+          -85.22917999999999,
+          36.058530000000076
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172597",
-        "PERMITTEE_NAME": "Jones Bros",
+        "PERMIT_NUMBER": "NR2407.19",
+        "PERMITTEE_NAME": "Dustin Wills",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
+        "PERMIT_TYPE": "ARAP",
         "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "EFFECTIVE_DATE": 1714089600000,
+        "EXPIRATION_DATE": null,
         "TERMINATION_DATE": null,
         "COUNTY": "Fentress",
-        "SITE_LOCATION": "South York Hwy",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172597",
-        "LATITUDE": 36.185438999999995,
-        "LONGITUDE": -85.018586,
+        "SITE_LOCATION": "570 Leistner Dr",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2407.19",
+        "LATITUDE": 36.05853,
+        "LONGITUDE": -85.22918,
         "permit_status": "Active"
       }
     },
@@ -916,6 +916,188 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.02109999999999,
+          36.16910000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172444",
+        "PERMITTEE_NAME": "Jones Bros. Contractors, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "160 Old Wright Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172444",
+        "LATITUDE": 36.1691,
+        "LONGITUDE": -85.0211,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.02109999999999,
+          36.16910000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2307.29",
+        "PERMITTEE_NAME": "Jones Bros. Contractors, LLC ",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1682380800000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "160 Old Wright Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2307.29",
+        "LATITUDE": 36.1691,
+        "LONGITUDE": -85.0211,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.01858599999997,
+          36.18543900000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172597",
+        "PERMITTEE_NAME": "Jones Bros",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "South York Hwy",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172597",
+        "LATITUDE": 36.185438999999995,
+        "LONGITUDE": -85.018586,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.93550999999997,
+          36.41470000000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR172615",
+        "PERMITTEE_NAME": "Dr. Chris Whaley",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "823 Old Highway 127 South",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172615",
+        "LATITUDE": 36.4147,
+        "LONGITUDE": -84.93551,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.02555699999994,
+          36.550767000000064
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2307.39",
+        "PERMITTEE_NAME": "Glenn Smith",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1686787200000,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "5490 Buck Mt Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2307.39",
+        "LATITUDE": 36.550767,
+        "LONGITUDE": -85.02555699999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.94327699999997,
+          36.57548900000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS22.258",
+        "PERMITTEE_NAME": "Brett Patton",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1670457600000,
+        "EXPIRATION_DATE": 1743984000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "Near 3002 Rotten Fork Rd ",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.258",
+        "LATITUDE": 36.575489,
+        "LONGITUDE": -84.943277,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.93179799999996,
+          36.38913800000006
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR050335",
+        "PERMITTEE_NAME": "Jamestown Auto Salvage",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1752710400000,
+        "EFFECTIVE_DATE": 1752710400000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Fentress",
+        "SITE_LOCATION": "299 Spring St",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR050335",
+        "LATITUDE": 36.389137999999996,
+        "LONGITUDE": -84.931798,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.05389999999994,
           36.26830000000007
         ]
@@ -942,180 +1124,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.93619999999999,
-          36.42253000000005
+          -84.97849999999994,
+          36.54990000000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR172644",
-        "PERMITTEE_NAME": "Kristi Hall - Fentress Co. Board of Education",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "218 School Avenue",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172644",
-        "LATITUDE": 36.42253,
-        "LONGITUDE": -84.9362,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.82934399999994,
-          36.439764000000025
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR172785",
-        "PERMITTEE_NAME": "Neil Coyle- Raven Homes -Welp Property Ventures",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "785 Bluebird Ridge Rd",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR172785",
-        "LATITUDE": 36.439764,
-        "LONGITUDE": -84.82934399999999,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.94019999999995,
-          36.54710000000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2507.88",
-        "PERMITTEE_NAME": "Theresa Williams Prendergast",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "2334 Rotten Fork Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.88",
-        "LATITUDE": 36.5471,
-        "LONGITUDE": -84.9402,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.93833299999994,
-          36.39861100000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR054268",
-        "PERMITTEE_NAME": "ACME Block and Brick, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1763596800000,
-        "EFFECTIVE_DATE": 1763596800000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "1252 Old Highway 127 South",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR054268",
-        "LATITUDE": 36.398610999999995,
-        "LONGITUDE": -84.938333,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.00576899999999,
-          36.23329300000006
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR058913",
-        "PERMITTEE_NAME": "Pritchetts LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1766448000000,
-        "EFFECTIVE_DATE": 1766448000000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "1017 FRANKLIN LOOP",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058913",
-        "LATITUDE": 36.233292999999996,
-        "LONGITUDE": -85.005769,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.96249999999998,
-          36.48250000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "257004",
-        "PERMITTEE_NAME": "Whispering Winds Lake Association, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1745280000000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1807747200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "115nw Big Dry Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:257004",
-        "LATITUDE": 36.4825,
-        "LONGITUDE": -84.9625,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.09233999999998,
-          36.38427000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NR2507.128",
+        "PERMIT_NUMBER": "NR2607.65",
         "PERMITTEE_NAME": "Ryan Reed- Fentress County Highway Department",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1764028800000,
-        "EFFECTIVE_DATE": 1764028800000,
+        "ISSUANCE_DATE": 1794873600000,
+        "EFFECTIVE_DATE": 1794873600000,
         "EXPIRATION_DATE": 1905033600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Fentress",
-        "SITE_LOCATION": "N/A",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.128",
-        "LATITUDE": 36.38427,
-        "LONGITUDE": -85.09234,
+        "SITE_LOCATION": "SR-28 Bridge Repair over Wolf River",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2607.65",
+        "LATITUDE": 36.5499,
+        "LONGITUDE": -84.97850000000001,
         "permit_status": "Active"
       }
     },
@@ -1124,50 +1150,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -84.94879999999995,
-          36.53870000000006
+          -84.95527999999996,
+          36.187220000000025
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2507.87",
-        "PERMITTEE_NAME": "Amanda Lang",
+        "PERMIT_NUMBER": "TNR058097",
+        "PERMITTEE_NAME": "Plateau Pallet, L.L.C.",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1754265600000,
-        "EFFECTIVE_DATE": 1754265600000,
-        "EXPIRATION_DATE": null,
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1595116800000,
+        "EFFECTIVE_DATE": 1595203200000,
+        "EXPIRATION_DATE": 1751241600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Fentress",
-        "SITE_LOCATION": "3230 Wolf River Loop",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2507.87",
-        "LATITUDE": 36.5387,
-        "LONGITUDE": -84.9488,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.03599999999994,
-          36.273100000000056
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS18.139",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1527552000000,
-        "EXPIRATION_DATE": 1617667200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Fentress",
-        "SITE_LOCATION": "SR-85, Fentress County",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS18.139",
-        "LATITUDE": 36.2731,
-        "LONGITUDE": -85.036,
+        "SITE_LOCATION": "1075 Deer Lodge Highway",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR058097",
+        "LATITUDE": 36.187219999999996,
+        "LONGITUDE": -84.95528,
         "permit_status": "Active"
       }
     }

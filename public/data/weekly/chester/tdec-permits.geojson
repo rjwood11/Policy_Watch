@@ -6,24 +6,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.66620599999999,
-          35.456315000000075
+          -88.66742999999997,
+          35.43133000000006
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR053677",
-        "PERMITTEE_NAME": "SSW Premier",
+        "PERMIT_NUMBER": "NRS22.062",
+        "PERMITTEE_NAME": "Tennessee Valley Authority (TVA)",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1756944000000,
-        "EFFECTIVE_DATE": 1756944000000,
-        "EXPIRATION_DATE": 1909008000000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1654214400000,
+        "EFFECTIVE_DATE": 1653782400000,
+        "EXPIRATION_DATE": 1811894400000,
         "TERMINATION_DATE": null,
         "COUNTY": "Chester",
-        "SITE_LOCATION": "867 PREMIER WAY",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053677",
-        "LATITUDE": 35.456315,
-        "LONGITUDE": -88.666206,
+        "SITE_LOCATION": "West Main Street",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.062",
+        "LATITUDE": 35.431329999999996,
+        "LONGITUDE": -88.66743,
         "permit_status": "Active"
       }
     },
@@ -32,24 +32,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.64618599999994,
-          35.43411100000003
+          -88.60421699999995,
+          35.44900000000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122520",
-        "PERMITTEE_NAME": "David Hunt",
+        "PERMIT_NUMBER": "NRS23.194",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1747958400000,
+        "EFFECTIVE_DATE": 1701043200000,
+        "EXPIRATION_DATE": 1858809600000,
         "TERMINATION_DATE": null,
         "COUNTY": "Chester",
-        "SITE_LOCATION": "Eric Bell Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122520",
-        "LATITUDE": 35.434111,
-        "LONGITUDE": -88.646186,
+        "SITE_LOCATION": "SR-100 (LM 14.16)",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.194",
+        "LATITUDE": 35.449000000000005,
+        "LONGITUDE": -88.60421699999999,
         "permit_status": "Active"
       }
     },
@@ -188,6 +188,84 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.49794099999997,
+          35.47916800000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "SOP-15024",
+        "PERMITTEE_NAME": "Industrial Paint Cleaning Services",
+        "PERMITTING_ACTION": "Incomplete",
+        "PERMIT_TYPE": "SOP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "1550 Hurt Cemetery Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOP-15024",
+        "LATITUDE": 35.479168,
+        "LONGITUDE": -88.497941,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.66027799999995,
+          35.31444400000004
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "127014",
+        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1744070400000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1805155200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "12asw Sheffield Branch",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:127014",
+        "LATITUDE": 35.314444,
+        "LONGITUDE": -88.66027799999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.58388899999994,
+          35.49222200000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "127015",
+        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "Dams",
+        "ISSUANCE_DATE": 1776729600000,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": 1868054400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "12ane Clark's Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:127015",
+        "LATITUDE": 35.492222,
+        "LONGITUDE": -88.583889,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.77277799999996,
           35.388333000000046
         ]
@@ -318,84 +396,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.66027799999995,
-          35.31444400000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "127014",
-        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1744070400000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1805155200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "12asw Sheffield Branch",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:127014",
-        "LATITUDE": 35.314444,
-        "LONGITUDE": -88.66027799999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.58388899999994,
-          35.49222200000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "127015",
-        "PERMITTEE_NAME": "West Tennessee River Basin Authority",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "Dams",
-        "ISSUANCE_DATE": 1776729600000,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": 1868054400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "12ane Clark's Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:127015",
-        "LATITUDE": 35.492222,
-        "LONGITUDE": -88.583889,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.49794099999997,
-          35.47916800000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "SOP-15024",
-        "PERMITTEE_NAME": "Industrial Paint Cleaning Services",
-        "PERMITTING_ACTION": "Incomplete",
-        "PERMIT_TYPE": "SOP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "1550 Hurt Cemetery Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:SOP-15024",
-        "LATITUDE": 35.479168,
-        "LONGITUDE": -88.497941,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.66944399999994,
           35.450000000000045
         ]
@@ -414,58 +414,6 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:127012",
         "LATITUDE": 35.45,
         "LONGITUDE": -88.669444,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.66201999999998,
-          35.45263700000004
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122211.01",
-        "PERMITTEE_NAME": "Henderson Stamping & Production, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "760 Highway 45N",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122211.01",
-        "LATITUDE": 35.452636999999996,
-        "LONGITUDE": -88.66202,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.63724299999996,
-          35.45278100000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122223",
-        "PERMITTEE_NAME": "Duane Rushing",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "Mason Drive and Hill Avenue",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122223",
-        "LATITUDE": 35.452781,
-        "LONGITUDE": -88.637243,
         "permit_status": "Active"
       }
     },
@@ -526,65 +474,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.66742999999997,
-          35.43133000000006
+          -88.66201999999998,
+          35.45263700000004
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS22.062",
-        "PERMITTEE_NAME": "Tennessee Valley Authority (TVA)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1654214400000,
-        "EFFECTIVE_DATE": 1653782400000,
-        "EXPIRATION_DATE": 1811894400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "West Main Street",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.062",
-        "LATITUDE": 35.431329999999996,
-        "LONGITUDE": -88.66743,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.64618599999994,
-          35.43411100000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS22.135",
-        "PERMITTEE_NAME": "Hunt Properties GP",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1683504000000,
-        "EFFECTIVE_DATE": 1683504000000,
-        "EXPIRATION_DATE": 1841270400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "Eric Bell Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.135",
-        "LATITUDE": 35.434111,
-        "LONGITUDE": -88.646186,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.72095999999999,
-          35.443580000000054
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR121027",
-        "PERMITTEE_NAME": "Joe N Cox",
+        "PERMIT_NUMBER": "TNR122211.01",
+        "PERMITTEE_NAME": "Henderson Stamping & Production, Inc.",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -592,10 +488,62 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Chester",
-        "SITE_LOCATION": "080 Dry Creek Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121027",
-        "LATITUDE": 35.44358,
-        "LONGITUDE": -88.72095999999999,
+        "SITE_LOCATION": "760 Highway 45N",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122211.01",
+        "LATITUDE": 35.452636999999996,
+        "LONGITUDE": -88.66202,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.63724299999996,
+          35.45278100000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122223",
+        "PERMITTEE_NAME": "Duane Rushing",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "Mason Drive and Hill Avenue",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122223",
+        "LATITUDE": 35.452781,
+        "LONGITUDE": -88.637243,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.50949999999995,
+          35.49450000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122987",
+        "PERMITTEE_NAME": "SCP Jacks Creek, LLC.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "Nobles Road and Benson Lane",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122987",
+        "LATITUDE": 35.4945,
+        "LONGITUDE": -88.5095,
         "permit_status": "Active"
       }
     },
@@ -609,8 +557,8 @@
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR192445",
-        "PERMITTEE_NAME": "Tennessee Valley Authority (TVA)",
+        "PERMIT_NUMBER": "TNR123066",
+        "PERMITTEE_NAME": "Southwest Tennessee Electric Membership Corporation",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -619,7 +567,7 @@
         "TERMINATION_DATE": null,
         "COUNTY": "Chester",
         "SITE_LOCATION": "Linear Project - Near Intersection of SR-100 and Stewart Avenue",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192445",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123066",
         "LATITUDE": 35.436122,
         "LONGITUDE": -88.62249399999999,
         "permit_status": "Active"
@@ -630,232 +578,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.37324899999999,
-          35.47885400000007
+          -88.69292299999995,
+          35.47497600000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS26.094",
-        "PERMITTEE_NAME": "Center Point Investments, LLC",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1785196800000,
-        "EFFECTIVE_DATE": 1785196800000,
-        "EXPIRATION_DATE": 1942963200000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "SR-22",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS26.094",
-        "LATITUDE": 35.478854,
-        "LONGITUDE": -88.373249,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.58923999999996,
-          35.508170000000064
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123228",
-        "PERMITTEE_NAME": "Richard Duane Rushing",
-        "PERMITTING_ACTION": "Pending",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": null,
-        "EXPIRATION_DATE": null,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "Greystone Cove",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123228",
-        "LATITUDE": 35.50817,
-        "LONGITUDE": -88.58923999999999,
-        "permit_status": "Pending"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.63878099999994,
-          35.42166600000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR051630",
-        "PERMITTEE_NAME": "Shaw Concrete",
+        "PERMIT_NUMBER": "TNR051126",
+        "PERMITTEE_NAME": "ASC-Engineered Solutions",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1789603200000,
-        "EFFECTIVE_DATE": 1789603200000,
+        "ISSUANCE_DATE": 1761696000000,
+        "EFFECTIVE_DATE": 1761696000000,
         "EXPIRATION_DATE": 1909008000000,
         "TERMINATION_DATE": null,
         "COUNTY": "Chester",
-        "SITE_LOCATION": "737 US HWY 45 SOUTH",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051630",
-        "LATITUDE": 35.421666,
-        "LONGITUDE": -88.638781,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.59157399999998,
-          35.411357000000066
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR192276",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "Talley Store Road - Jacks Creek",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192276",
-        "LATITUDE": 35.411356999999995,
-        "LONGITUDE": -88.591574,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.57338299999998,
-          35.45796000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR192303",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "SR-100 Bridge over Dry Branch, LM 16.03 (IA)",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192303",
-        "LATITUDE": 35.45796,
-        "LONGITUDE": -88.57338299999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.78227399999997,
-          35.38695100000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122927",
-        "PERMITTEE_NAME": "State of Tennessee Real Estate Asset Management",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "Chickasaw State Park",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122927",
-        "LATITUDE": 35.386950999999996,
-        "LONGITUDE": -88.782274,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.60421699999995,
-          35.44900000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR192284",
-        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "SR-100 (LM 14.16)",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192284",
-        "LATITUDE": 35.449000000000005,
-        "LONGITUDE": -88.60421699999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.64562899999999,
-          35.43369700000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "NRS24.203",
-        "PERMITTEE_NAME": "Casey's General Stores, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1740873600000,
-        "EFFECTIVE_DATE": 1740873600000,
-        "EXPIRATION_DATE": 1898553600000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "US 45 & Eric Bell Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.203",
-        "LATITUDE": 35.433696999999995,
-        "LONGITUDE": -88.645629,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.64562899999999,
-          35.43369700000005
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR123003",
-        "PERMITTEE_NAME": "Casey\u2019s General Stores, Inc.",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "US 45 & Eric Bell Drive",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123003",
-        "LATITUDE": 35.433696999999995,
-        "LONGITUDE": -88.645629,
+        "SITE_LOCATION": "2870 Old Jackson Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051126",
+        "LATITUDE": 35.474976,
+        "LONGITUDE": -88.692923,
         "permit_status": "Active"
       }
     },
@@ -890,6 +630,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -88.60421699999995,
+          35.44900000000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NR2502.053",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1751500800000,
+        "EFFECTIVE_DATE": 1751500800000,
+        "EXPIRATION_DATE": 1782950400000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "SR-100 (LM 14.16)",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.053",
+        "LATITUDE": 35.449000000000005,
+        "LONGITUDE": -88.60421699999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.78227399999997,
+          35.38695100000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122826",
+        "PERMITTEE_NAME": "State of Tennessee, Department of General Services",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "Chickasaw State Park",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122826",
+        "LATITUDE": 35.386950999999996,
+        "LONGITUDE": -88.782274,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -88.70509999999996,
           35.41130000000004
         ]
@@ -908,6 +700,84 @@
         "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192417",
         "LATITUDE": 35.411300000000004,
         "LONGITUDE": -88.7051,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.63878099999994,
+          35.42166600000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR051630",
+        "PERMITTEE_NAME": "Shaw Concrete",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1789603200000,
+        "EFFECTIVE_DATE": 1789603200000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "737 US HWY 45 SOUTH",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051630",
+        "LATITUDE": 35.421666,
+        "LONGITUDE": -88.638781,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.66620599999999,
+          35.456315000000075
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR053677",
+        "PERMITTEE_NAME": "SSW Premier",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "TMSP",
+        "ISSUANCE_DATE": 1756944000000,
+        "EFFECTIVE_DATE": 1756944000000,
+        "EXPIRATION_DATE": 1909008000000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "867 PREMIER WAY",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR053677",
+        "LATITUDE": 35.456315,
+        "LONGITUDE": -88.666206,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.64618599999994,
+          35.43411100000003
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122520",
+        "PERMITTEE_NAME": "David Hunt",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "Eric Bell Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122520",
+        "LATITUDE": 35.434111,
+        "LONGITUDE": -88.646186,
         "permit_status": "Active"
       }
     },
@@ -994,65 +864,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.60421699999995,
-          35.44900000000007
+          -88.57338299999998,
+          35.45796000000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NR2502.053",
+        "PERMIT_NUMBER": "TNR192303",
         "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1751500800000,
-        "EFFECTIVE_DATE": 1751500800000,
-        "EXPIRATION_DATE": 1782950400000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "SR-100 (LM 14.16)",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NR2502.053",
-        "LATITUDE": 35.449000000000005,
-        "LONGITUDE": -88.60421699999999,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.69292299999995,
-          35.47497600000003
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR051126",
-        "PERMITTEE_NAME": "ASC-Engineered Solutions",
-        "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "TMSP",
-        "ISSUANCE_DATE": 1761696000000,
-        "EFFECTIVE_DATE": 1761696000000,
-        "EXPIRATION_DATE": 1909008000000,
-        "TERMINATION_DATE": null,
-        "COUNTY": "Chester",
-        "SITE_LOCATION": "2870 Old Jackson Road",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR051126",
-        "LATITUDE": 35.474976,
-        "LONGITUDE": -88.692923,
-        "permit_status": "Active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.50949999999995,
-          35.49450000000007
-        ]
-      },
-      "properties": {
-        "PERMIT_NUMBER": "TNR122987",
-        "PERMITTEE_NAME": "SCP Jacks Creek, LLC.",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1060,10 +878,88 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Chester",
-        "SITE_LOCATION": "Nobles Road and Benson Lane",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122987",
-        "LATITUDE": 35.4945,
-        "LONGITUDE": -88.5095,
+        "SITE_LOCATION": "SR-100 Bridge over Dry Branch, LM 16.03 (IA)",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192303",
+        "LATITUDE": 35.45796,
+        "LONGITUDE": -88.57338299999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.78227399999997,
+          35.38695100000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR122927",
+        "PERMITTEE_NAME": "State of Tennessee Real Estate Asset Management",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "Chickasaw State Park",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122927",
+        "LATITUDE": 35.386950999999996,
+        "LONGITUDE": -88.782274,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.64562899999999,
+          35.43369700000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS24.203",
+        "PERMITTEE_NAME": "Casey's General Stores, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1740873600000,
+        "EFFECTIVE_DATE": 1740873600000,
+        "EXPIRATION_DATE": 1898553600000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "US 45 & Eric Bell Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS24.203",
+        "LATITUDE": 35.433696999999995,
+        "LONGITUDE": -88.645629,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.64562899999999,
+          35.43369700000005
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123003",
+        "PERMITTEE_NAME": "Casey\u2019s General Stores, Inc.",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "US 45 & Eric Bell Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123003",
+        "LATITUDE": 35.433696999999995,
+        "LONGITUDE": -88.645629,
         "permit_status": "Active"
       }
     },
@@ -1098,13 +994,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.78227399999997,
-          35.38695100000007
+          -88.60421699999995,
+          35.44900000000007
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR122826",
-        "PERMITTEE_NAME": "State of Tennessee, Department of General Services",
+        "PERMIT_NUMBER": "TNR192284",
+        "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
         "PERMIT_TYPE": "CGP",
         "ISSUANCE_DATE": null,
@@ -1112,10 +1008,10 @@
         "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Chester",
-        "SITE_LOCATION": "Chickasaw State Park",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR122826",
-        "LATITUDE": 35.386950999999996,
-        "LONGITUDE": -88.782274,
+        "SITE_LOCATION": "SR-100 (LM 14.16)",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192284",
+        "LATITUDE": 35.449000000000005,
+        "LONGITUDE": -88.60421699999999,
         "permit_status": "Active"
       }
     },
@@ -1124,24 +1020,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.62249399999996,
-          35.43612200000007
+          -88.64618599999994,
+          35.43411100000003
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "TNR123066",
-        "PERMITTEE_NAME": "Southwest Tennessee Electric Membership Corporation",
+        "PERMIT_NUMBER": "NRS22.135",
+        "PERMITTEE_NAME": "Hunt Properties GP",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "CGP",
-        "ISSUANCE_DATE": null,
-        "EFFECTIVE_DATE": 1790812800000,
-        "EXPIRATION_DATE": 1948492800000,
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1683504000000,
+        "EFFECTIVE_DATE": 1683504000000,
+        "EXPIRATION_DATE": 1841270400000,
         "TERMINATION_DATE": null,
         "COUNTY": "Chester",
-        "SITE_LOCATION": "Linear Project - Near Intersection of SR-100 and Stewart Avenue",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123066",
-        "LATITUDE": 35.436122,
-        "LONGITUDE": -88.62249399999999,
+        "SITE_LOCATION": "Eric Bell Drive",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS22.135",
+        "LATITUDE": 35.434111,
+        "LONGITUDE": -88.646186,
         "permit_status": "Active"
       }
     },
@@ -1176,24 +1072,128 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.60421699999995,
-          35.44900000000007
+          -88.59157399999998,
+          35.411357000000066
         ]
       },
       "properties": {
-        "PERMIT_NUMBER": "NRS23.194",
+        "PERMIT_NUMBER": "TNR192276",
         "PERMITTEE_NAME": "Tennessee Department of Transportation (TDOT)",
         "PERMITTING_ACTION": "Active",
-        "PERMIT_TYPE": "ARAP",
-        "ISSUANCE_DATE": 1747958400000,
-        "EFFECTIVE_DATE": 1701043200000,
-        "EXPIRATION_DATE": 1858809600000,
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
         "TERMINATION_DATE": null,
         "COUNTY": "Chester",
-        "SITE_LOCATION": "SR-100 (LM 14.16)",
-        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS23.194",
-        "LATITUDE": 35.449000000000005,
-        "LONGITUDE": -88.60421699999999,
+        "SITE_LOCATION": "Talley Store Road - Jacks Creek",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192276",
+        "LATITUDE": 35.411356999999995,
+        "LONGITUDE": -88.591574,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.58923999999996,
+          35.508170000000064
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR123228",
+        "PERMITTEE_NAME": "Richard Duane Rushing",
+        "PERMITTING_ACTION": "Pending",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": null,
+        "EXPIRATION_DATE": null,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "Greystone Cove",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR123228",
+        "LATITUDE": 35.50817,
+        "LONGITUDE": -88.58923999999999,
+        "permit_status": "Pending"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.72095999999999,
+          35.443580000000054
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR121027",
+        "PERMITTEE_NAME": "Joe N Cox",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "080 Dry Creek Road",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR121027",
+        "LATITUDE": 35.44358,
+        "LONGITUDE": -88.72095999999999,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.37324899999999,
+          35.47885400000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "NRS26.094",
+        "PERMITTEE_NAME": "Center Point Investments, LLC",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "ARAP",
+        "ISSUANCE_DATE": 1785196800000,
+        "EFFECTIVE_DATE": 1785196800000,
+        "EXPIRATION_DATE": 1942963200000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "SR-22",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:NRS26.094",
+        "LATITUDE": 35.478854,
+        "LONGITUDE": -88.373249,
+        "permit_status": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.62249399999996,
+          35.43612200000007
+        ]
+      },
+      "properties": {
+        "PERMIT_NUMBER": "TNR192445",
+        "PERMITTEE_NAME": "Tennessee Valley Authority (TVA)",
+        "PERMITTING_ACTION": "Active",
+        "PERMIT_TYPE": "CGP",
+        "ISSUANCE_DATE": null,
+        "EFFECTIVE_DATE": 1790812800000,
+        "EXPIRATION_DATE": 1948492800000,
+        "TERMINATION_DATE": null,
+        "COUNTY": "Chester",
+        "SITE_LOCATION": "Linear Project - Near Intersection of SR-100 and Stewart Avenue",
+        "URL": "https://dataviewers.tdec.tn.gov/dataviewers/f?p=2005:34051::::34051:P34051_PERMIT_NUMBER:TNR192445",
+        "LATITUDE": 35.436122,
+        "LONGITUDE": -88.62249399999999,
         "permit_status": "Active"
       }
     }
